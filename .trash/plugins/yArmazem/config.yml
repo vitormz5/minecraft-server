@@ -1,0 +1,153 @@
+Database:
+  Tipo: MYSQL #Tipos: MYSQL, SQLITE
+  IP: us5.strawberry.urubuhost.com:3306
+  DB: s1161_rankup
+  User: u1161_3DbmOXifBH
+  Pass: '@6B=nJ.R@Xh3f!TAGgKPz4pG'
+  Debug: true
+# Comandos e aliases do plugin
+Comando:
+  Comando: 'armazem'
+  Aliases: [ ]
+# Tipo de formatos de quantia disponíveis: LETRA (K,M,B,T...) e NUMERO (100,00)
+Formatacao: 'LETRA'
+# Mundos que irá funcionar o armazem
+Mundos plot:
+  - 'terrenos'
+
+# Este limite serve para recolher recompensas
+# Desativar ou aumentar o limite pode gerar lag
+# e em alguns casos crashar o servidor.
+limit:
+  enabled: true
+  # Máximo que irá recolher por vez
+  max: 1000
+
+# Opções gerais
+Opcoes:
+  # Ativar o sistema de bolsa
+  Bolsa: false
+  # Ativar a coleta de plantações
+  Coletar: false
+  # Ativar a venda de plantações
+  Vender: true
+  # Ativar a venda de tudo
+  Vender tudo: true
+  # A opção vender tudo ignorar o limite
+  # false = ignorar o limite
+  Tudo limite: true
+  # Armazenar mesmo com o jogador offline
+  Armazenar off: false
+  # Acumular os bônus que tiver permissão
+  Acumular bonus: false
+  # Acesso para quem está com add na plot
+  Plot add: true
+  # Acesso para quem está com trust na plot
+  Plot trust: true
+  # Ativar o sistema de atualizar o menu do armazém automaticamente enquanto estiver aberto
+  MenuUpdater: true
+  # Coletar o disponível no inventário (sem ter que digitar no chat)
+  ColetarDisponivel: false
+  # Armazenar itens com meta? (nome e/ou lore, nbt)
+  Armazenar meta: false
+  # Ativar a coleta usando o botão Q para coletar o disponível no inventário
+  Botao Q: false
+  # Aparecer a plantação no armazém mesmo sem ter uma unidade
+  Aparecer sem: false
+  # Ativar o sistema de recompensas
+  Recompensas: false
+  # Tempo para depositar as recompensas pendentes
+  Recompensas tempo: 180
+  # Fechar menu ao vender uma plantação
+  Fechar vender: false
+  # Fechar menu ao vender todas as plantações
+  Fechar vender todos: false
+  # Fechar menu ao coletar uma plantação
+  Fechar coletar: false
+  # Delay do auto-sell
+  # em segundos
+  AutoSell-delay: 5
+
+# Sistema de auto-break quando crescer um bloco
+AutoBreak:
+  Ativar: true
+  Blocos:
+    bloco1:
+      Tipo: 'CACTUS'
+      Drop: 'CACTUS'
+
+Title:
+  Vendeu: ''
+  Vendeu tudo: ''
+  Coletou: ''
+Actionbar:
+  Vendeu: ''
+  Vendeu tudo: ''
+  Coletou: ''
+Mensagens:
+  Permissao: '&4&lEPA! &cVocê não tem permissão para isto.'
+  Terreno permissao: '&4&lEPA! &cVocê não tem permissão neste terreno.'
+  Sem dono: '&4&lOPS! &cEste terreno não tem dono.'
+  Terreno nulo: '&4&lOPS! &cVocê não está em um terreno.'
+  Mundo: '&4&lEPA! &cEste mundo não está cadastrado.'
+  Nao encontrado: '&4&lOPS! &cJogador não encontrado.'
+  Nao e numero: '&4&lOPS! &cO argumento não é um número.'
+  Deu: ''
+  Converteu: ''
+  Max limite: ''
+  Ativou: ''
+  Vendeu: '&2&lARMAZEM! &7Você vendeu &ax{quantia} &2&lCACTOS&7 e ganhou &6{money} Ouro&7!'
+  Vendeu tudo: '&2&lARMAZEM! &7Você vendeu &ax{quantia} &2&lCACTOS&7 e ganhou &6{money} Ouro&7!'
+  Coletou: ''
+  Inv cheio: ''
+  Slot: ''
+  Cancelou: '&4&lOPS! &cVocê cancelou a operação.'
+  Suficiente: '&4&lOPS! &cEsta plantação não possui quantia suficiente.'
+  Alterou: ''
+  Coletar:
+    - ''
+  reward-collected: '&eItem recolhido com sucesso.'
+  reward-collected-all: '&eTodas as recompensas possíveis foram recolhidas com sucesso.'
+  Ajuda:
+    - '&aComandos do armazem:'
+    - ''
+    - '&e/armazem'
+    - '&e/armazem ajuda'
+    - '&e/armazem reload'
+Formatador:
+  Bonus tem: '&7Bônus: &f{bonus}%&7 ({display}&7).'
+  Bonus nao tem: ''
+Setas:
+  Anterior:
+    CustomSkull: true
+    URL: 'dfa605e25f4fc2cea5a766d79a8bfa290313e45d8f5e957d958a0f33fcb16'
+    ID: 262
+    Data: 0
+    Glow: true
+    Name: '&cAnterior'
+    Lore:
+      - '&7Clique para voltar à página anterior.'
+  Proximo:
+    CustomSkull: true
+    URL: '5a92ad456f76ec7caa3595922d5fcc38dca928dc6715f752e74c8ddde344e'
+    ID: 262
+    Data: 0
+    Glow: true
+    Name: '&aPróxima'
+    Lore:
+      - '&7Clique para ir à próxima página.'
+# Formatos de money e quantia
+Formats:
+  - ''
+  - ''
+  - 'K'
+  - 'M'
+  - 'B'
+  - 'T'
+  - 'Q'
+  - 'QQ'
+  - 'S'
+  - 'SS'
+  - 'O'
+  - 'N'
+  - 'D'

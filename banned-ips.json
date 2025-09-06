@@ -1,0 +1,16 @@
+[
+  {
+    "ip": "187.6.134.254",
+    "created": "2025-08-23 22:24:32 +0000",
+    "source": "ManoSlower",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "ip": "213.13.248.67",
+    "created": "2025-08-24 15:25:51 +0000",
+    "source": "ManoSlower",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  }
+]

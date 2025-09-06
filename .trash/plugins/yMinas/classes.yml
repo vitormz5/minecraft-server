@@ -1,0 +1,1687 @@
+Classes:
+  class1:
+    Ordem: 0
+    Display: '&6Traje &6&l01'
+    Cor: '255:255:255'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 1.0
+      Blocos: 1.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 0.0
+      price2:
+        provider: 'yminas'
+        price: 0.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l01'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l01'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l01'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l01'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:255'
+        Name: '&6Traje &6&l01'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:255'
+        Name: '&6Traje &6&l01'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:255'
+        Name: '&6Traje &6&l01'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:255'
+        Name: '&6Traje &6&l01'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:255'
+        Name: '&6Traje &6&l01'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+  class2:
+    Ordem: 1
+    Display: '&6Traje &6&l02'
+    Cor: '255:0:0'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 2.0
+      Blocos: 2.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 1000000.0
+      price2:
+        provider: 'yminas'
+        price: 300000.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l02'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l02'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l02'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l02'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:0'
+        Name: '&6Traje &6&l02'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:0'
+        Name: '&6Traje &6&l02'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:0'
+        Name: '&6Traje &6&l02'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:0'
+        Name: '&6Traje &6&l02'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:0'
+        Name: '&6Traje &6&l02'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+  class3:
+    Ordem: 2
+    Display: '&6Traje &6&l03'
+    Cor: '0:255:0'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 3.0
+      Blocos: 3.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 2000000.0
+      price2:
+        provider: 'yminas'
+        price: 600000.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l03'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l03'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l03'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l03'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:0'
+        Name: '&6Traje &6&l03'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:0'
+        Name: '&6Traje &6&l03'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:0'
+        Name: '&6Traje &6&l03'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:0'
+        Name: '&6Traje &6&l03'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:0'
+        Name: '&6Traje &6&l03'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+  class4:
+    Ordem: 3
+    Display: '&6Traje &6&l04'
+    Cor: '0:0:255'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 4.0
+      Blocos: 4.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 3000000.0
+      price2:
+        provider: 'yminas'
+        price: 900000.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l04'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l04'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l04'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l04'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:0:255'
+        Name: '&6Traje &6&l04'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:0:255'
+        Name: '&6Traje &6&l04'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:0:255'
+        Name: '&6Traje &6&l04'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:0:255'
+        Name: '&6Traje &6&l04'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:0:255'
+        Name: '&6Traje &6&l04'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+  class5:
+    Ordem: 4
+    Display: '&6Traje &6&l05'
+    Cor: '255:255:0'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 5.0
+      Blocos: 5.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 4000000.0
+      price2:
+        provider: 'yminas'
+        price: 1200000.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l05'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l05'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l05'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l05'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:0'
+        Name: '&6Traje &6&l05'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:0'
+        Name: '&6Traje &6&l05'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:0'
+        Name: '&6Traje &6&l05'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:0'
+        Name: '&6Traje &6&l05'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:255:0'
+        Name: '&6Traje &6&l05'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+  class6:
+    Ordem: 5
+    Display: '&6Traje &6&l06'
+    Cor: '0:255:255'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 6.0
+      Blocos: 6.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 5000000.0
+      price2:
+        provider: 'yminas'
+        price: 1500000.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l06'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l06'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l06'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l06'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:255'
+        Name: '&6Traje &6&l06'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:255'
+        Name: '&6Traje &6&l06'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:255'
+        Name: '&6Traje &6&l06'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:255'
+        Name: '&6Traje &6&l06'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '0:255:255'
+        Name: '&6Traje &6&l06'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+  class7:
+    Ordem: 6
+    Display: '&6Traje &6&l07'
+    Cor: '255:0:255'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 7.0
+      Blocos: 7.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 6000000.0
+      price2:
+        provider: 'yminas'
+        price: 1800000.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l07'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l07'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l07'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l07'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:255'
+        Name: '&6Traje &6&l07'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:255'
+        Name: '&6Traje &6&l07'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:255'
+        Name: '&6Traje &6&l07'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:255'
+        Name: '&6Traje &6&l07'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:0:255'
+        Name: '&6Traje &6&l07'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+  class8:
+    Ordem: 7
+    Display: '&6Traje &6&l08'
+    Cor: '128:128:128'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 8.0
+      Blocos: 8.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 7000000.0
+      price2:
+        provider: 'yminas'
+        price: 2100000.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l08'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l08'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l08'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l08'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:128:128'
+        Name: '&6Traje &6&l08'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:128:128'
+        Name: '&6Traje &6&l08'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:128:128'
+        Name: '&6Traje &6&l08'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:128:128'
+        Name: '&6Traje &6&l08'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:128:128'
+        Name: '&6Traje &6&l08'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+  class9:
+    Ordem: 8
+    Display: '&6Traje &6&l09'
+    Cor: '128:0:128'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 9.0
+      Blocos: 9.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 8000000.0
+      price2:
+        provider: 'yminas'
+        price: 2400000.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l09'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l09'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l09'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l09'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:0:128'
+        Name: '&6Traje &6&l09'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:0:128'
+        Name: '&6Traje &6&l09'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:0:128'
+        Name: '&6Traje &6&l09'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '153:50:204'
+        Name: '&6Traje &6&l09'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:165:0'
+        Name: '&6Traje &6&l09'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+  class10:
+    Ordem: 9
+    Display: '&6Traje &6&l10'
+    Cor: '255:105:180'
+    Permissao: ''
+    Efeitos: ['']
+    Bonus:
+      Drops: 10.0
+      Blocos: 10.0
+    Custos:
+      price1:
+        provider: 'money'
+        price: 10000000.0
+      price2:
+        provider: 'yminas'
+        price: 3000000.0
+    Armaduras:
+      Capacete:
+        Material: LEATHER_HELMET
+        Name: '&6Traje &6&l10'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Peitoral:
+        Material: LEATHER_CHESTPLATE
+        Name: '&6Traje &6&l10'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Calca:
+        Material: LEATHER_LEGGINGS
+        Name: '&6Traje &6&l10'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+      Botas:
+        Material: LEATHER_BOOTS
+        Name: '&6Traje &6&l10'
+        Lore:
+          - '&7Usando este traje, você tem um'
+          - '&7bônus em &fcoins &7e &fminerais&7.'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ Minerais&f: &7x{blocos}'
+          - '&2  $ Coins&f: &7x{drops}'
+          - ''
+
+    Menu:
+      Comprar:
+        Material: LEATHER_CHESTPLATE
+        Cor: '255:105:180'
+        Name: '&6Traje &6&l10'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&6Clique para adquirir!'
+      Possui:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:0:128'
+        Name: '&6Traje &6&l10'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aClique para equipar.'
+      Equipado:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:0:128'
+        Name: '&6Traje &6&l10'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&aVocê está usando este.'
+      Requisitos:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:0:128'
+        Name: '&6Traje &6&l10'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui os requisitos.'
+      Anterior:
+        Material: LEATHER_CHESTPLATE
+        Cor: '128:0:128'
+        Name: '&6Traje &6&l10'
+        Lore:
+          - '&7Ao adquirir este traje, você'
+          - '&7é recompensado com um bônus'
+          - '&7de &fcoins &7e &fminerais&7, e também um'
+          - '&7pouco de estilo!'
+          - ''
+          - '&6⬇ Vantagens de adquirir o traje:'
+          - '&e  ❂ &fMinerais&f: &7x{blocos}'
+          - '&2  $ &fCoins&f: &7x{drops}'
+          - ''
+          - ' &6Requisitos para desbloquear:'
+          - ' &2$&f{money} Money &8▸ &e❂{yminas} Minerais'
+          - ''
+          - '&cVocê não possui a classe anterior.'
+classNovato:
+  Ordem: 10
+  Display: '&6Traje &6&lNovato'
+  Cor: '123:234:45'
+  Permissao: ''
+  Efeitos: ['']
+  Bonus:
+    Drops: 25.0
+    Blocos: 25.0
+  Custos:
+    price1:
+      provider: 'money'
+      price: 13000000.0
+    price2:
+      provider: 'joias'
+      price: 500000.0
+    price3:
+      provider: 'cash'
+      price: 2000.0
+  Armaduras:
+    Capacete:
+      Material: LEATHER_HELMET
+      Name: '&6Traje &6&lNovato'
+      Lore:
+        - '&7Usando este traje, você tem um'
+        - '&7bônus em &fdrops &7e &fblocos&7.'
+        - ''
+        - '&6⬇ Vantagens de adquirir o traje:'
+        - '&e  ❂ Minerais&f: &7x{blocos}'
+        - '&2  $ Coins&f: &7x{drops}'
+        - ''
+    Peitoral:
+      Material: LEATHER_CHESTPLATE
+      Name: '&6Traje &6&lNovato'
+      Lore:
+        - '&7Usando este traje, você tem um'
+        - '&7bônus em &fdrops &7e &fblocos&7.'
+        - ''
+        - '&6⬇ Vantagens de adquirir o traje:'
+        - '&e  ❂ Minerais&f: &7x{blocos}'
+        - '&2  $ Coins&f: &7x{drops}'
+        - ''
+    Calca:
+      Material: LEATHER_LEGGINGS
+      Name: '&6Traje &6&lNovato'
+      Lore:
+        - '&7Usando este traje, você tem um'
+        - '&7bônus em &fdrops &7e &fblocos&7.'
+        - ''
+        - '&6⬇ Vantagens de adquirir o traje:'
+        - '&e  ❂ Minerais&f: &7x{blocos}'
+        - '&2  $ Coins&f: &7x{drops}'
+        - ''
+    Botas:
+      Material: LEATHER_BOOTS
+      Name: '&6Traje &6&lNovato'
+      Lore:
+        - '&7Usando este traje, você tem um'
+        - '&7bônus em &fdrops &7e &fblocos&7.'
+        - ''
+        - '&6⬇ Vantagens de adquirir o traje:'
+        - '&e  ❂ Minerais&f: &7x{blocos}'
+        - '&2  $ Coins&f: &7x{drops}'
+        - ''
+
+  Menu:
+    Comprar:
+      Material: LEATHER_CHESTPLATE
+      Cor: '123:234:45'
+      Name: '&6Traje &6&lNovato'
+      Lore:
+        - '&7Ao adquirir este traje, você'
+        - '&7é recompensado com um bônus'
+        - '&7de &fdrops &7e &fblocos&7, e também um'
+        - '&7pouco de estilo!'
+        - ''
+        - '&6⬇ Vantagens de adquirir o traje:'
+        - '&e  ❂ &fMinerais&f: &7x{blocos}'
+        - '&2  $ &fCoins&f: &7x{drops}'
+        - ''
+        - ' &6Requisitos para desbloquear:'
+        - ' &2$&f{money} Money &8▸ &e❂{joias} Minerais'
+        - ''
+        - '&6Clique para adquirir!'
+    Possui:
+      Material: LEATHER_CHESTPLATE
+      Cor: '123:234:45'
+      Name: '&6Traje &6&lNovato'
+      Lore:
+        - '&7Ao adquirir este traje, você'
+        - '&7é recompensado com um bônus'
+        - '&7de &fdrops &7e &fblocos&7, e também um'
+        - '&7pouco de estilo!'
+        - ''
+        - '&6⬇ Vantagens de adquirir o traje:'
+        - '&e  ❂ &fMinerais&f: &7x{blocos}'
+        - '&2  $ &fCoins&f: &7x{drops}'
+        - ''
+        - ' &6Requisitos para desbloquear:'
+        - ' &2$&f{money} Money &8▸ &e❂{joias} Minerais'
+        - ''
+        - '&aClique para equipar.'
+    Equipado:
+      Material: LEATHER_CHESTPLATE
+      Cor: '123:234:45'
+      Name: '&6Traje &6&lNovato'
+      Lore:
+        - '&7Ao adquirir este traje, você'
+        - '&7é recompensado com um bônus'
+        - '&7de &fdrops &7e &fblocos&7, e também um'
+        - '&7pouco de estilo!'
+        - ''
+        - '&6⬇ Vantagens de adquirir o traje:'
+        - '&e  ❂ &fMinerais&f: &7x{blocos}'
+        - '&2  $ &fCoins&f: &7x{drops}'
+        - ''
+        - ' &6Requisitos para desbloquear:'
+        - ' &2$&f{money} Money &8▸ &e❂{joias} Minerais'
+        - ''
+        - '&aVocê está usando este.'
+    Requisitos:
+      Material: LEATHER_CHESTPLATE
+      Cor: '123:234:45'
+      Name: '&6Traje &6&lNovato'
+      Lore:
+        - '&7Ao adquirir este traje, você'
+        - '&7é recompensado com um bônus'
+        - '&7de &fdrops &7e &fblocos&7, e também um'
+        - '&7pouco de estilo!'
+        - ''
+        - '&6⬇ Vantagens de adquirir o traje:'
+        - '&e  ❂ &fMinerais&f: &7x{blocos}'
+        - '&2  $ &fCoins&f: &7x{drops}'
+        - ''
+        - ' &6Requisitos para desbloquear:'
+        - ' &2$&f{money} Money &8▸ &e❂{joias} Minerais'
+        - ''
+        - '&cVocê não possui os requisitos.'
+    Anterior:
+      Material: LEATHER_CHESTPLATE
+      Cor: '123:234:45'
+      Name: '&6Traje &6&lNovato'
+      Lore:
+        - '&7Ao adquirir este traje, você'
+        - '&7é recompensado com um bônus'
+        - '&7de &fdrops &7e &fblocos&7, e também um'
+        - '&7pouco de estilo!'
+        - ''
+        - '&6⬇ Vantagens de adquirir o traje:'
+        - '&e  ❂ &fMinerais&f: &7x{blocos}'
+        - '&2  $ &fCoins&f: &7x{drops}'
+        - ''
+        - ' &6Requisitos para desbloquear:'
+        - ' &2$&f{money} Money &8▸ &e❂{joias} Minerais'
+        - ''
+        - '&cVocê não possui a classe anterior.'

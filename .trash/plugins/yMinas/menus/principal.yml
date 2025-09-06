@@ -1,0 +1,194 @@
+Nome: '&8Mineração'
+Tamanho: 45
+Itens:
+  Top:
+    Slot: 15
+    CustomSkull: false
+    URL: ''
+    ID: SIGN
+    Name: '&6Ranking'
+    Lore:
+      - '&7Veja os jogadores que mais'
+      - '&7se destacam na mineração.'
+      - ''
+      - '&eClique para acessar o ranking.'
+  Skins:
+    Slot: 24
+    CustomSkull: false
+    URL: ''
+    ID: 285
+    Command: 'sudo {player} /mina skins'
+    Name: '&6Skins da Picareta'
+    Lore:
+      - '&7Utilize estas skins para conseguir'
+      - '&7um bônus de coins, ao minerar.'
+      - ''
+      - '&eClique para acessar as skins.'
+  Ir:
+    Slot: 33
+    CustomSkull: false
+    URL: ''
+    ID: 324
+    Name: '&6Entrar na área de mineração!'
+    Lore:
+      - '&7Vá até a sua mina e começa a sua'
+      - '&7jornada como um minerador.'
+      - ''
+      - '&eClique para ir até o mundo da mina.'
+  Sair:
+    Slot: 33
+    CustomSkull: false
+    URL: ''
+    ID: 324
+    Name: '&6Sair da área de mineração!'
+    Lore:
+      - '&7Termine temporariamente a sua'
+      - '&7jornada como um minerador.'
+      - ''
+      - '&eClique para ir de volta para o spawn.'
+  Encantamentos:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: WEB
+    Name: '&c'
+    Lore:
+      - ''
+  Minas:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: WEB
+    Name: '&c'
+    Lore:
+      - ''
+  Classe:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: WEB
+    Name: '&c'
+    Lore:
+      - ''
+  Bombs:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: WEB
+    Name: '&c'
+    Lore:
+      - ''
+  Booster-no:
+    CustomSkull: false
+    URL: ''
+    ID: WEB
+    Name: '&c'
+    Lore:
+      - ''
+  Booster:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: WEB
+    Name: '&c'
+    Lore:
+      - ''
+  Pedra:
+    Slot: 11
+    CustomSkull: false
+    URL: ''
+    ID: 1
+    Command: 'sudo {player} /mina ir pedra'
+    Name: '&6Mina Pedra'
+    Lore:
+      - '&7Esta mina é destinada para jogadores'
+      - '&7que estão entre o nível 0 e 4.'
+      - ''
+      - '&f Coins: &2$&f20'
+      - '&f Minerais: &e5'
+      - ''
+      - '&6Clique com o botão esquerdo para ir!'
+  Carvão:
+    Slot: 12
+    CustomSkull: false
+    URL: ''
+    ID: 16
+    Command: 'sudo {player} /mina ir carvao'
+    Name: '&6Mina Carvão'
+    Lore:
+      - '&7Esta mina é destinada para jogadores'
+      - '&7que estão entre o nível 5 e 9.'
+      - ''
+      - '&f Coins: &2$&f785'
+      - '&f Minerais: &e5'
+      - ''
+      - '&6Clique com o botão esquerdo para ir!'
+  Lapis:
+    Slot: 13
+    CustomSkull: false
+    URL: ''
+    ID: 21
+    Command: 'sudo {player} /mina ir lapis'
+    Name: '&6Mina Lápis'
+    Lore:
+      - '&7Esta mina é destinada para jogadores'
+      - '&7que estão entre o nível 10 e 14.'
+      - ''
+      - '&f Coins: &2$&f2.745'
+      - '&f Minerais: &e5'
+      - ''
+      - '&6Clique com o botão esquerdo para ir!'
+  Ferro:
+    Slot: 20
+    CustomSkull: false
+    URL: ''
+    ID: 15
+    Command: 'sudo {player} /mina ir ferro'
+    Name: '&6Mina Ferro'
+    Lore:
+      - '&7Esta mina é destinada para jogadores'
+      - '&7que estão entre o nível 15 e 19.'
+      - ''
+      - '&f Coins: &2$&f4.975'
+      - '&f Minerais: &e5'
+      - ''
+      - '&6Clique com o botão esquerdo para ir!'
+  Ouro:
+    Slot: 21
+    CustomSkull: false
+    URL: ''
+    ID: 14
+    Command: 'sudo {player} /mina ir ouro'
+    Name: '&6Mina Ouro'
+    Lore:
+      - '&7Esta mina é destinada para jogadores'
+      - '&7que estão entre o nível 20 e 24.'
+      - ''
+      - '&f Coins: &2$&f14.975'
+      - '&f Minerais: &e5'
+      - ''
+      - '&6Clique com o botão esquerdo para ir!'
+  Brevemente1:
+    Slot: 22
+    CustomSkull: false
+    URL: ''
+    ID: BARRIER
+    Name: '&c'
+  Brevemente2:
+    Slot: 29
+    CustomSkull: false
+    URL: ''
+    ID: BARRIER
+    Name: '&c'
+  Brevemente3:
+    Slot: 30
+    CustomSkull: false
+    URL: ''
+    ID: BARRIER
+    Name: '&c'
+  Brevemente4:
+    Slot: 31
+    CustomSkull: false
+    URL: ''
+    ID: BARRIER
+    Name: '&c'

@@ -1,0 +1,66 @@
+debug: false
+lang: 'pt_BR'
+
+channel:
+  show-no-hear-message: true
+  ignore-global-messages: true
+
+  per-world:
+    default: "local"
+
+advanced:
+  async-chat: true
+  spy-on-join: false
+  use-nchat-tell: true
+
+replace-messages:
+  enable: true
+
+  enable-by-default: true
+  fix-message: false
+  fix-message-by-default: true
+  replacers:
+    - "vc,voce,vose,ce->você"
+    - "nois->nós"
+    - "nao->não"
+    - "tmb,tbm->também"
+    - "viajem->viagem"
+    - "viagar->viajar"
+    - "encima,emcima->em cima"
+    - ":christmas:,:natal:->☃"
+    - ":star:,:estrela:->★"
+    - ":music:,:musica:->♪"
+    - ":virus:->☣"
+    - ":urss:->☭"
+    - "<3,s2,S2->❤"
+    - ":smile:->◕‿◕"
+
+capslock:
+  enable: true
+  min-length: 4
+  percentage: 25
+
+  skip-words:
+    - '[CI]VIP'
+    - '[CI]VIP+'
+    - '[CS]Master'
+
+censor:
+  advertising:
+    enable: false
+    punishment-command: ""
+    should-concatenate: false
+    allowed-domains:
+      - 'youtube.com'
+      - 'youtu.be'
+      - 'discord.com'
+      - 'discord.gg'
+      - 'nickuc.com'
+      - 'hastebin.com'
+      - 'imgur.com'
+      - 'prntscr.com'
+      - 'prnt.scr'
+
+  other:
+    blocked-content:
+      - 'ip:'

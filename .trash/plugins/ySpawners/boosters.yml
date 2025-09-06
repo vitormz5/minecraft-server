@@ -1,0 +1,17 @@
+boosters:
+   booster1:
+      time: 1800
+      bonus: 25.0
+      item:
+         material: EXP_BOTTLE
+         glow: true
+         name: '&2&lBOOSTER DE VENDAS'
+         lore: [ '&7Utilize este booster para ganhar', '&7mais &a&lCOINS &7ao vender os &d&lDROPS', '&7de seus spawners.', '', '&2&l│ &fTempo: &2{time}', '&2&l│ &fBônus: &2{bonus}&f%', ]
+   BoosterSpawner50:
+      time: 1800
+      bonus: 50.0
+      item:
+         material: EXP_BOTTLE
+         glow: true
+         name: '&2&lBOOSTER DE VENDAS'
+         lore: [ '&7Utilize este booster para ganhar', '&7mais &a&lCOINS &7ao vender os &d&lDROPS', '&7de seus spawners.', '', '&2&l│ &fTempo: &2{time}', '&2&l│ &fBônus: &2{bonus}&f%', ]

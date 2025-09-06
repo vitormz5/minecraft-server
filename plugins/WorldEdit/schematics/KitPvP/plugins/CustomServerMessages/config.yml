@@ -1,0 +1,79 @@
+Plugin:
+  Updates: true
+  Metrics: true
+Event:
+  Join:
+    Enable: false
+    Message: '&6%Player &9joined the game!'
+  Quit:
+    Enable: false
+    Message: '&6%Player &9left the game!'
+  Whitelist:
+    Enable: true
+    Message: '&4Descupa. &6voce nao esta na whitelist!'
+  ServerFull:
+    Enable: true
+    Message: '&4Sorry. &6The Server is full, try again Later!'
+Server:
+  Motd:
+    Enable: false
+    Messages:
+    - '&bA minecraft server'
+    - '&4A minecraft server'
+    - '&1A minecraft server'
+    - '&7A minecraft server'
+    - '&6A minecraft server'
+    - '&aA minecraft server'
+    - '&2A minecraft server'
+Command:
+  Say:
+    Enable: true
+    Message: '&6[Servidor] >>> &b%Message'
+  Me:
+    Enable: true
+    Message: '&6* %Player &b%Message'
+  Plugins:
+    Enable: true
+    Message: '&4You dont have Permissions to see the Plugins!'
+  Version:
+    Enable: true
+    Message: '&4You dont have Permissions to see the Version!'
+  Seed:
+    Enable: true
+    Message: '&4You dont have Permissions to see the Seed!'
+DeathMessages:
+  Enable: false
+  Messages:
+    Drowned: '&6%Player &9drowned'
+    FallDamage: '&6%Player &9hit the ground too hard'
+    Void: '&6%Player &9fell out of the world'
+    Lava: '&6%Player &9tried to swim in lava'
+    Fire: '&6%Player &9went up in flames'
+    Explosion: '&6%Player &9blew up'
+    Magic: '&6%Player &9was killed by magic'
+    Suffocated: '&6%Player &9suffocated in a wall'
+    Projectile: '&6%Player &9was pricked to death'
+    Starved: '&6%Player &9starved to death'
+    Withered: '&6%Player &9withered away'
+    Died: '&6%Player &9died'
+    Player: '&6%Killer &9killed &6%Killed &9with a %Item'
+    Slain:
+      Pigman: '&6%Player &9was slain by Zombie Pigman'
+      Zombie: '&6%Player &9was slain by Zombie'
+      Spider: '&6%Player &9was slain by Spider'
+      Silverfish: '&6%Player &9was slain by Silverfish'
+      Slime: '&6%Player &9was slain by Slime'
+      Creeper: '&6%Player &9was blown up by Creeper'
+      MagmaCube: '&6%Player &9was slain by Magma Cube'
+      Enderman: '&6%Player &9was slain by Enderman'
+      EnderDragon: '&6%Player &9was slain by EnderDragon'
+      CaveSpider: '&6%Player &9was slain by CaveSpider'
+      IronGolem: '&6%Player &9was slain by IronGolem'
+      Wolf: '&6%Player &9was slain by Wolf'
+      Giant: '&6%Player &9was slain by Giant'
+      Wither: '&6%Player &9was slain by Wither'
+      Skeleton: '&6%Player &9was shot by Skeleton'
+      Blaze: '&6%Player &9was fireballed by Blaze'
+      Ghast: '&6%Player &9was fireballed by Ghast'
+      Witch: '&6%Player &9was slain by Witch'
+      WitherSkeleton: '&6%Player &9was slain by WitherSkeleton'

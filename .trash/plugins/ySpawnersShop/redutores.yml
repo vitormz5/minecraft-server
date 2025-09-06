@@ -1,0 +1,17 @@
+Redutores:
+  5min:
+    Tempo: 300
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: WATCH
+      Data: 0
+      Glow: true
+      Name: '&eMáquina do Tempo'
+      Lore:
+        - '&7Diminuia a sua espera para'
+        - '&7liberar um gerador.'
+        - ''
+        - ' &fTempo: &75 min'
+        - ''
+        - '&cClique para utilizar.'

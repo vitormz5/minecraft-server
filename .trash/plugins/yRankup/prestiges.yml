@@ -1,0 +1,17 @@
+need-rank: 25
+max: 0
+tag: '&3[P{current}]'
+cost-add: 5.0
+prices:
+  price1:
+    provider: 'money'
+    price: 25000000000000000000000.0
+command: []
+specific-rewards: [ '' ]
+messages:
+  chat: |
+
+    &b&lPRESTIGE! &fO jogador &7{player} upou seu prestigio para &b{current}&f.
+
+  actionbar: ''
+  title: ''

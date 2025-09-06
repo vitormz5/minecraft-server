@@ -1,0 +1,124 @@
+prefix: '&7[Chain] &e➔ '
+whitelistCommands:
+- /g
+- /tell
+- /r
+- /.
+- /fome
+- /etell
+- /msg
+mensagens:
+  join:
+    jogadores:
+    - ''
+    - '&a➔ &e{jogador}&f entrou na arena chain'
+    - ''
+    jogador:
+    - ''
+    - '&a➔ &fVocê entrou na arena chain'
+    - '&a➔ &fPara sair use &c/chain sair'
+    - ''
+  quit:
+    jogadores:
+    - ''
+    - '&a➔ &e{jogador}&f saiu da arena chain'
+    - ''
+    jogador:
+    - ''
+    - '&a➔ &fVocê saiu da arena chain'
+    - ''
+  matou: '&7{jogador} &cfoi morto por {killer} &d{kills} kills.'
+  morreuSozinho: '&7{jogador} &cmorreu sozinho'
+  arenaFechada: '&cDesculpe, a arena esta fechada.'
+  jogadorInvalido: '&cVocê não pode fazer isso neste jogador.'
+  noCommands: '&cVocê não pode usar este comando na arena chain'
+  estaNaArena: '&4ERRO &7: &cVocê ja esta na arena chain.'
+  NaoEstaNaArena: '&4ERRO &7: &cVocê não esta na arena chain.'
+  NaoSetado: '&cA arena chain ainda não foi definida.'
+  noTeleport: '&cO teleport e bloqueiado na arena Chain.'
+  noDrop: '&cVocê não pode dropar itens na arena Chain.'
+  invItens: '&cVocê deve retirar os itens do seu inventario antes de entrar na arena
+    Chain.'
+options:
+  teleportDistance: 20
+  removeDeathMessage: true
+  PropriosItens: false
+  DroparItensQ: false
+  DroparItensAoMorrer: false
+  PodePegarItensDropados: true
+locais:
+  entrada:
+    mundo: Spawn
+    X: -1738.8728375656674
+    Y: 168.0
+    Z: -16415.410994704052
+    Pitch: -0.6116712
+    Yaw: 268.83743
+  saida:
+    mundo: Spawn
+    X: -299.7678020969116
+    Y: 81.0
+    Z: -15557.48994405868
+    Pitch: -3.6687708
+    Yaw: 271.7704
+itens:
+  '0':
+    type: IRON_SWORD:0
+    slot: 0
+    quantidade: 1
+    enchants: []
+  '1':
+    type: BOW:0
+    slot: 1
+    quantidade: 1
+    enchants: []
+  '2':
+    type: GOLDEN_APPLE:0
+    slot: 2
+    quantidade: 8
+    enchants: []
+  '9':
+    type: ARROW:0
+    slot: 9
+    quantidade: 64
+    enchants: []
+  '36':
+    type: IRON_BOOTS:0
+    slot: 36
+    quantidade: 1
+    enchants:
+    - PROTECTION_ENVIRONMENTAL:2
+    - DURABILITY:1
+    lore:
+    - ''
+    - '§bForjado por: §fxxGw_§b.'
+  '37':
+    type: IRON_LEGGINGS:0
+    slot: 37
+    quantidade: 1
+    enchants:
+    - PROTECTION_ENVIRONMENTAL:2
+    - DURABILITY:1
+    lore:
+    - ''
+    - '§bForjado por: §fxxGw_§b.'
+  '38':
+    type: IRON_CHESTPLATE:0
+    slot: 38
+    quantidade: 1
+    enchants:
+    - PROTECTION_ENVIRONMENTAL:2
+    - DURABILITY:1
+    lore:
+    - ''
+    - '§bForjado por: §fxxGw_§b.'
+  '39':
+    type: IRON_HELMET:0
+    slot: 39
+    quantidade: 1
+    enchants:
+    - PROTECTION_ENVIRONMENTAL:2
+    - DURABILITY:1
+    lore:
+    - ''
+    - '§bForjado por: §fxxGw_§b.'

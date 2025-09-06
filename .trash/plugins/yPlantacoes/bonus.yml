@@ -1,0 +1,57 @@
+# Você pode criar quantos bônus quiser
+# Será dado o bônus ao vender as platanções.
+Bonus:
+  tier1:
+    Ordem: 1
+    Permissao: 'farm.tier1'
+    Display: ''
+    Bonus: 100.0 # 2 plantas
+    BonusMoeda: 100.0 # 2 cash
+  tier2:
+    Ordem: 2
+    Permissao: 'farm.tier2'
+    Display: ''
+    Bonus: 200.0 # 3 plantas
+    BonusMoeda: 200.0 # 3 cash
+  tier3:
+    Ordem: 3
+    Permissao: 'farm.tier3'
+    Display: ''
+    Bonus: 300.0 # 4 planta
+    BonusMoeda: 300.0 # 4 cash
+  tier4:
+    Ordem: 4
+    Permissao: 'farm.tier4'
+    Display: ''
+    Bonus: 400.0 # 5 plantas
+    BonusMoeda: 400.0 # 5 cash
+  tier5:
+    Ordem: 5
+    Permissao: 'farm.tier5'
+    Display: ''
+    Bonus: 500.0 # 6 plantas
+    BonusMoeda: 500.0 # 6 cash
+  tier6:
+    Ordem: 6
+    Permissao: 'farm.tier6'
+    Display: ''
+    Bonus: 600.0 # 7 planta
+    BonusMoeda: 600.0 # 7 cash
+  tier7:
+    Ordem: 7
+    Permissao: 'farm.tier7'
+    Display: ''
+    Bonus: 700.0 # 8 planta
+    BonusMoeda: 700.0 # 8 cash
+  tier8:
+    Ordem: 8
+    Permissao: 'farm.tier8'
+    Display: ''
+    Bonus: 800.0 # 9 planta
+    BonusMoeda: 800 # 9 cash
+  tier9:
+    Ordem: 9
+    Permissao: 'farm.tier9'
+    Display: ''
+    Bonus: 900.0 # 10 planta
+    BonusMoeda: 900.0 # 10 cash

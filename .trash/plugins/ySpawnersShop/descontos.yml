@@ -1,0 +1,16 @@
+Descontos:
+  vip:
+    Ordem: 1
+    Permissao: 'vip.vip'
+    Display: '&a&lVIP'
+    Desconto: 3.0
+  mvp:
+    Ordem: 2
+    Permissao: 'vip.mvp'
+    Display: '&b&lMVP'
+    Desconto: 6.0
+  tempest:
+    Ordem: 3
+    Permissao: 'vip.tempest'
+    Display: '&2&lTEMPEST'
+    Desconto: 9.0

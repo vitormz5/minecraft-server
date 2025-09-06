@@ -1,0 +1,209 @@
+Comando: ''
+Permissao: ''
+ComandoIgual: true
+Tamanho: 27
+Nome: '&7Shop > Especiais'
+Quantia chat: false
+Confirmacao: true
+Itens:
+   Item1:
+      Slot: 12
+      InvStackVerify: 64
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 288
+         Data: 0
+         Glow: false
+         Name: '&a/fly (terrenos)'
+         Lore:
+            - ''
+            - '&fPreço: &6✪4.5B'
+            - '&fQuantia: &a1'
+            - ''
+            - '&aClique para comprar.'
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'NextCash'
+            Custo: 4500000000.0
+      Acao: '[comprar]'
+      Comprar:
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar Comandos: false
+         Comandos:
+         - 'lp user {player} permission set yessentials.fly'
+         - 'lp user {player} permission set yessentials.fly.terrenos'
+         Itens:
+            Pedra:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''
+   Item2:
+      Slot: 13
+      InvStackVerify: 64
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 351
+         Data: 10
+         Glow: false
+         Name: '&aFalar Colorido'
+         Lore:
+            - ''
+            - '&fPreço: &6✪1B'
+            - '&fQuantia: &a1'
+            - ''
+            - '&aClique para comprar.'
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'NextCash'
+            Custo: 1000000000.0
+      Acao: '[comprar]'
+      Comprar:
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar Comandos: false
+         Comandos:
+         - 'lp user {player} permission set nchat.allcolors'
+         Itens:
+            Pedra:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''
+   Item3:
+      Slot: 14
+      InvStackVerify: 64
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 323
+         Data: 0
+         Glow: false
+         Name: '&aAcesso ao [item]'
+         Lore:
+            - ''
+            - '&fPreço: &6✪500M'
+            - '&fQuantia: &a1'
+            - ''
+            - '&aClique para comprar.'
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'NextCash'
+            Custo: 500000000.0
+      Acao: '[comprar]'
+      Comprar:
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar Comandos: false
+         Comandos:
+         - 'lp user {player} permission set nchat.channel.global.item'
+         - 'lp user {player} permission set nchat.channel.local.item'
+         Itens:
+            Pedra:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''
+   Item10:
+      Slot: 15
+      InvStackVerify: 64
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 403
+         Data: 0
+         Glow: false
+         Name: '&b&lLIVRO DE LOOTING'
+         Lore:
+            - ''
+            - '&fPreço: &6✪1M'
+            - '&fQuantia: &b1'
+            - ''
+            - '&aClique para comprar.'
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'NextCash'
+            Custo: 1000000.0
+      Acao: '[comprar]'
+      Comprar:
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar Comandos: false
+         Comandos:
+         - 'espada givebook {player} 1'
+         Itens:
+            Pedra:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''
+   ItemBack:
+      InvStackVerify: 64
+      Slot: 18
+      Display:
+         CustomSkull: true
+         URL: '7437346d8bda78d525d19f540a95e4e79daeda795cbc5a13256236312cf'
+         ID: 383
+         Data: 0
+         Glow: false
+         Name: '&cVoltar'
+         Lore:
+         - '&7Clique para voltar á página anterior.'
+      Acao:
+      - '[abrir]shop-principal.yml'
+      Acao direito:
+      - '[abrir]shop-principal.yml'
+      Comprar:
+         Usar itens: false
+         Usar comandos: false
+         Contabilizar comandos: false
+         Comandos:
+         - ''
+         Itens:
+            Pedra preciosa:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''

@@ -1,0 +1,37 @@
+#
+#    /\/\   ___  ___ ___  __ _  __ _  ___  ___
+#   /    \ / _ \/ __/ __|/ _` |/ _` |/ _ \/ __|
+#  / /\/\ \  __/\__ \__ \ (_| | (_| |  __/\__ \
+#  \/    \/\___||___/___/\__,_|\__, |\___||___/
+#                              |___/
+#
+# Mensagens a serem enviadas pelo plugin.
+
+chat:
+  syntax: '&cUse: /{command} {syntax}'
+  target: '&cJogador {player} não encontrado.'
+  permission: '&cVocê não tem permissão para fazer isto.'
+  number: '&cO argumento não é um número.'
+  list: |
+    &cEspada não encontrada
+    &7Disponíveis: {list}
+  help: |
+    <nl>
+    &a/espada &8- &7Abre o menu principal.
+    &a/espada give &8- &7Dar uma espada para um jogador.
+    &a/espada givebook &8- &7Dar um item ativável com looting para um jogador.
+    <nl>
+  give: ''
+  received: ''
+  no-has-looting: ''
+  no-has-permission: ''
+  no-has: ''
+  bought: ''
+  give-book: ''
+  received-book: '&3&lPILHAGEM! &fVocê recebeu &71x Livro de Pilhagem {looting}&f.'
+  maximum: ''
+  latest: ''
+  enchanted: '&3&LPILHAGEM! &fVocê adicionou mais pilhagem em sua espada.'
+  attack: '&4&lEPA! &cVocê não pode bater em players com essa espada.'
+  converted: '&3&lPILHAGEM! &fVocê compactou todos seus livros em 1.'
+  need-sword: '&cVocê precisa de uma espada-farm para atacar este mob.'

@@ -1,0 +1,26 @@
+# Item da espada
+sword:
+  material: 268
+  name: '&c&lMATADORA DE BOSSES'
+  lore: [ '&7Utilize essa espada para', '&7causar dano aos bosses!', '', '&fDano: &c{damage}❤', '&fStack: &bx{stack}', '', '&4&l│ &cShift &7+&c Direito para evoluir&f.' ]
+display: '&c&lMATADORA DE BOSSES'
+bosses-blacklist: []
+evolute: true
+hit-kill: false
+enchants:
+  damage:
+    default: 2
+    add-per-level: 50
+    max: 1000
+    prices:
+      price1:
+        provider: 'money'
+        price: 1000.0
+  stack:
+    default: 1
+    add-per-level: 1
+    max: 50
+    prices:
+      price1:
+        provider: 'money'
+        price: 10000.0

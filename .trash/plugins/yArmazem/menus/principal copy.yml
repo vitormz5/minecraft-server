@@ -1,0 +1,77 @@
+Nome: '&7Seu armazem:'
+Tamanho: 45
+Slots: [ 13, 14, 15, 16 ]
+AnteriorSlot: 18
+ProximoSlot: 26
+Plantacao:
+  Nome: '&2&lSEUS CACTOS'
+  Lore:
+    - '&7Venda seus &2&lCACTOS &7para conseguir'
+    - '&7muitos &6&lOUROS &7para ser o mais rico!'
+    - ''
+    - ' &8▸ &fQuantia: &2{quantia}&f.'
+    - ' &8▸ &fPreço unitário: &2{unitario}&f.'
+    - ' &8▸ &fPreço total: &2{total}&f.'
+    - ''
+    - '&aClique com &2&lESQUERDO &apara vender.'
+Itens:
+  Informacoes:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: 386
+    Data: 0
+    Glow: false
+    Name: '&aInformações'
+    Lore:
+      - '&fItens armazenados: &b{itens}&f.'
+      - '&fQuantia de tipos: &b{tipos}&f.'
+      - ''
+      - '&fSeu limite: &a{limite_venda}&f.'
+      - '&fLimite do armazem: &a{limite_armazem}&f.'
+      - '&fPlantações armazenadas: &a{armazenado}&f.'
+      - '&fSeu bonus: &b{bonus}%&f.'
+      - '&fValor da bolsa: &a{bolsa}%&f.'
+  Vender:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: 371
+    Data: 0
+    Glow: false
+    Name: '&2&lVENDA TUDO!'
+    Lore:
+      - '&cBah'
+    Lore perm:
+      - '&7Clique aqui para vender todos'
+      - '&7os seus &2&lCACTOS&7.'
+  Recompensas:
+    Slot: 29
+    material: 130
+    name: '&2&lRECOMPENSAS'
+    lore:
+      - '&7Clique aqui para abrir o menu de'
+      - '&7recompensas e colete todas elas!'
+      - ''
+      - ' &fRecompensas: &2{rewards}&f.'
+      - ''
+      - '&aClique para gerenciar.'
+  AutoSell:
+    Slot: 33
+    material: 266
+    name: '&2&lAUTO VENDER'
+    lore:
+      - '&7Venda automaticamente seus &2&lCACTOS'
+      - '&7enquanto você estiver dentro da plot.'
+      - ''
+      - ' &fAtivado: &a{status}&f.'
+      - ''
+      - '&aClique para alternar.'
+  AutoSell permissao:
+    material: 266
+    name: '&aAuto-Sell'
+    lore:
+      - '&7Venda automaticamente enquanto'
+      - '&7você estiver dentro do plot.'
+      - ''
+      - '&cVocê não tem permissão.'

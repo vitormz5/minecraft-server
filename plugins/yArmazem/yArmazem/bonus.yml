@@ -1,0 +1,48 @@
+# Você pode criar quantos bônus quiser
+# Será dado o bônus ao vender as platanções.
+Bonus:
+  Vip:
+    Ordem: 1
+    # Permissão para ser reconhecido
+    Permissao: 'yarmazem.bonus.Vip'
+    # Nome que irá aparecer nas mensagens
+    Display: '&6[Vip]'
+    # Quantia do bônus em %
+    Bonus: 1.0
+    BonusMoeda: 1.0
+  Vip+:
+    Ordem: 2
+    Permissao: 'yarmazem.bonus.Vip'
+    Display: '&6[Vip&c+&6]'
+    Bonus: 4.0
+    BonusMoeda: 4.0
+  Mvp:
+    Ordem: 3
+    Permissao: 'yarmazem.bonus.Mvp'
+    Display: '&b[Mvp]'
+    Bonus: 5.0
+    BonusMoeda: 5.0
+  Mvp+:
+    Ordem: 4
+    Permissao: 'yarmazem.bonus.Mvp+'
+    Display: '&b[Mvp&c+&b]'
+    Bonus: 6.0
+    BonusMoeda: 6.0
+  Premium:
+    Ordem: 5
+    Permissao: 'yarmazem.bonus.Premium'
+    Display: '&e[Premium]'
+    Bonus: 7.0
+    BonusMoeda: 7.0
+  Premium+:
+    Ordem: 6
+    Permissao: 'yarmazem.bonus.Premium+'
+    Display: '&e[Premium&c+&e]'
+    Bonus: 8.0
+    BonusMoeda: 8.0 
+  Silex:
+    Ordem: 7
+    Permissao: 'yarmazem.bonus.silex'
+    Display: '&9[Sílex]'
+    Bonus: 10.0
+    BonusMoeda: 10.0

@@ -1,0 +1,54 @@
+Nome: ferro
+Icone: rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAlsABGtleXN0ABNbTGphdmEvbGFuZy9PYmplY3Q7WwAGdmFsdWVzcQB+AAR4cHVyABNbTGphdmEubGFuZy5PYmplY3Q7kM5YnxBzKWwCAAB4cAAAAAJ0AAI9PXQABHR5cGV1cQB+AAYAAAACdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrdAAHQkFSUklFUg==
+Display: §f§lFERRO
+SpawnLocal: minas;3000.5;105.0;3000.5;-90.79355;1.462938
+Pos1: minas;3028.0;102.0;3043.0;0.0;0.0
+Pos2: minas;3115.0;2.0;2956.0;0.0;0.0
+HologramaLocal: none
+Visibilidade: true
+VendaAutomatica: true
+Tempo: -1
+HologramLines:
+- '[item]{icone}'
+- §f{mina}
+- ''
+- '§7Blocos quebrados: §f{bloco_atual} / §f{bloco_total}'
+- '§7Porcentagem minerada: §f{porcentagem_atual}% / {porcentagem_reset}%'
+- ''
+- '&7Próximo reset: &f{reset}'
+Porcentagem: 0
+Prioridade: 1
+Nivel: 0
+Permissao: yminas.ferro
+LuckyBlockChance: 0.0
+PVP: false
+CustomPickaxe: true
+ServerMode: false
+Server: ''
+ServerAliases: []
+BlocosToReset:
+- COBBLESTONE:0,50.0
+- IRON_ORE:0,40.0
+- IRON_BLOCK:0,10.0
+BlocosPrecos:
+- COBBLESTONE:0,0.0
+- IRON_ORE:0,0.0
+- IRON_BLOCK:0,0.0
+LuckyBlockRecompensas: []
+BlocosXp: []
+BlocosLucky: []
+BlocosMcmmo: []
+Prices: []
+Dropar: false
+InvVazio: true
+ArmaduraVazia: true
+Dano: false
+MenuOrdem: 1
+TeleportarReset: true
+Fly: false
+Haste: true
+Speed: true
+Ferramenta: ''
+Classes: false
+TeleportDelay: 0.0
+MenuIcone: true

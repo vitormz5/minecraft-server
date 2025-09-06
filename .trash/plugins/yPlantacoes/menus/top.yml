@@ -1,0 +1,15 @@
+Nome: '&8TOP Orions'
+Tamanho: 36
+Slots: [ 10, 11, 12, 13, 14, 15, 16 ]
+BackSlot: 31
+AnteriorSlot: 9
+ProximoSlot: 17
+# Item do top Moedas
+Item moedas:
+  CustomSkull: true
+  URL: '{player}'
+  ID: 0
+  Data: 0
+  Name: '&8#{pos} &a({player})'
+  Lore:
+    - '&fQuantia: &a&l✧&a{moedas}'

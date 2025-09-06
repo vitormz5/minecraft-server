@@ -1,0 +1,52 @@
+enchantments:
+  damage:
+    name: '&c&lDANO&7'
+    identifier: DANO
+    item-id: '331:0'
+    lore:
+    - '&7Use este livro para dar mais'
+    - §7dano nos mobs da caverna!
+    - §f
+    - §aColoque-o na espada.
+    slot: 11
+    maxLevel: 300
+    chance: 1.5
+  marauder:
+    name: '&c&lSAQUEADOR&7'
+    identifier: SAQUEADOR
+    item-id: '266:0'
+    lore:
+    - §7Este encantamento faz ter a
+    - §7chance de ganhar itens!
+    - §f
+    - §aColoque-o na espada.
+    slot: 12
+    maxLevel: 60
+    chance: 1.0
+    commands:
+    - money give {player} 10
+    - alerta Saqueador ativo.
+  greed:
+    name: '&c&lGANANCIA&7'
+    identifier: GANANCIA
+    item-id: '1:0'
+    lore:
+    - §7Este encantamento faz
+    - §7ganhar mais cristal!
+    - §f
+    - §aColoque-o na espada.
+    slot: 13
+    maxLevel: 100
+    chance: 1.0
+  explosion:
+    name: '&c&lEXPLOSAO&7'
+    identifier: EXPLOSAO
+    item-id: '3:0'
+    lore:
+    - §7Este encantamento faz
+    - §7explodir os monstros!
+    - §f
+    - §aColoque-o na espada.
+    slot: 14
+    maxLevel: 40
+    chance: 1.0

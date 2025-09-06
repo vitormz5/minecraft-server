@@ -1,0 +1,165 @@
+#   ____                            _
+# |  _ \ _____      ____ _ _ __ __| |___
+# | |_) / _ \ \ /\ / / _` | '__/ _` / __|
+# |  _ <  __/\ V  V / (_| | | | (_| \__ \
+# |_| \_\___| \_/\_/ \__,_|_|  \__,_|___/
+#
+
+rewards:
+  reward1:
+    # Item que aparecerá no preview.
+    preview:
+      CustomSkull: false
+      URL: '9bceb683f0cc2ff2ca79526bb254834769efce57c96526db84d76e52f09a2989'
+      material: '349:1'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: []
+      enchants: []
+    # Item que aparecerá para coletar.
+    collect:
+      CustomSkull: false
+      URL: '9bceb683f0cc2ff2ca79526bb254834769efce57c96526db84d76e52f09a2989'
+      material: '349:1'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: [ '&ePeixe Cru', '', ' &7> &fQuantidade: &7{amount}', '', '&eClique esquerdo para receber', '&eClique direito para deletar' ]
+      enchants: []
+    # Item que será dado ao player
+    item:
+      give: true
+      material: '349:1'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: [ '&aEu valho muito!' ]
+      enchants: []
+    # Comandos que será dado ao player
+    command:
+      give: false
+      # quantia padrão da placeholder {amount} no comando (valor base)
+      placeholder-amount: 1
+      # multiplicar a placeholder {amount} pela quantia de recompensas do mesmo tipo
+      multiply-placeholder: true
+      list: [ 'fragmentos give Vip {player} {amount}' ]
+    # Mensagens que serão enviadas ao receber a recompensa
+    messages:
+      # Quantia que irá multiplicar na placeholder de recompensas no chat
+      amount-placeholder: 1
+      title: ''
+      actionbar: ''
+      chat: ''
+  reward2:
+    preview:
+      material: '351:12'
+      name: '&bPó Azul'
+      amount: 1
+      lore: []
+      enchants: []
+    collect:
+      material: '351:12'
+      name: '&b● Pó Azul &8[Fique rico Afk]'
+      amount: 1
+      lore: [ '&6● &7Venda e ganha muita prata!', '&6● &7Este item serve para você lucrar afk!', '', ' &7> &fQuantidade: &7{amount}', '', '&eClique esquerdo para receber', '&eClique direito para deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'itemgive {player} 351:12 {amount}' ]
+    messages:
+      amount-placeholder: 1
+      title: '&a+1 Tinta Azul'
+      actionbar: ''
+      chat: '&a+{amount} Azul'
+  reward3:
+    preview:
+      material: '349:0'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: []
+      enchants: []
+    collect:
+      material: '349:0'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: [ '&a● &&Venda e fique rico!', '', ' &7> &fQuantidade: &7{amount}', '', '&eClique esquerdo para receber', '&eClique direito para deletar' ]
+      enchants: []
+    item:
+      give: true
+      material: '349:0'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: [ '&aEu valho muito!' ]
+      enchants: []
+    messages:
+      amount-placeholder: 1
+      title: '&a+1 Peixe'
+      actionbar: ''
+      chat: '&a+{amount} Peixe'
+  reward4:
+    preview:
+      material: '349:1'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: []
+      enchants: []
+    collect:
+      material: '349:0'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: [ '&a● &7Venda e fique rico!', '', ' &7> &fQuantidade: &7{amount}', '', '&eClique esquerdo para receber', '&eClique direito para deletar' ]
+      enchants: []
+    item:
+      give: true
+      material: '349:1'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: [ '&aEu valho muito!' ]
+      enchants: []
+    messages:
+      amount-placeholder: 1
+      title: '&a+1 Peixe'
+      actionbar: ''
+      chat: '&a+{amount} Peixe'
+  reward5:
+    # Item que aparecerá no preview.
+    preview:
+      CustomSkull: true
+      URL: '9bceb683f0cc2ff2ca79526bb254834769efce57c96526db84d76e52f09a2989'
+      material: '349:1'
+      name: '&bCaixa misteriosa'
+      amount: 1
+      lore: []
+      enchants: []
+    # Item que aparecerá para coletar.
+    collect:
+      CustomSkull: true
+      URL: '9bceb683f0cc2ff2ca79526bb254834769efce57c96526db84d76e52f09a2989'
+      material: '349:1'
+      name: '&bCaixa misteriosa'
+      amount: 1
+      lore: [ '&bCaixa misteriosa', '', ' &7> &fQuantidade: &7{amount}', '', '&eClique esquerdo para receber', '&eClique direito para deletar' ]
+      enchants: []
+    # Item que será dado ao player
+    item:
+      give: false
+      material: '349:1'
+      name: '&ePeixe Cru'
+      amount: 1
+      lore: [ '&aEu valho muito!' ]
+      enchants: []
+    # Comandos que será dado ao player
+    command:
+      give: true
+      # quantia padrão da placeholder {amount} no comando (valor base)
+      placeholder-amount: 1
+      # multiplicar a placeholder {amount} pela quantia de recompensas do mesmo tipo
+      multiply-placeholder: true
+      list: [ 'caixasmisteriosas:givecaixa 05 {amount} {player}' ]
+    # Mensagens que serão enviadas ao receber a recompensa
+    messages:
+      # Quantia que irá multiplicar na placeholder de recompensas no chat
+      amount-placeholder: 1
+      title: ''
+      actionbar: ''
+      chat: ''

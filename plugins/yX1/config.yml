@@ -1,0 +1,66 @@
+Mensagens:
+  Console: '&cApenas jogadores podem utilizar isso.'
+  Perm: '&cVocê não tem permissão para isso.'
+  Perm target: '&cEste jogador não tem permissão para aceitar o x1.'
+  Ja tem: '&cEste jogador já tem solicitações pendentes.'
+  Sem duelo: '&cNão há solicitações ocorrendo.'
+  Sem duelo Player: '&cNão há solicitações para ti.'
+  Local nao setado: '&cO local não foi setado.'
+  Nao ocorrendo: '&cO X1 não está ocorrendo.'
+  Ja ocorrendo: '&cO X1 já está ocorrendo.'
+  Teleportado: '&aTeleportado para o local.'
+  Local setado: '&aLocal setado com sucesso.'
+  Aguarde: '&aAguarde 10 segundos para começar o pvp.'
+  Offline: '&cEste jogador está offline.'
+  Liberado: '&aO pvp foi liberado.'
+  Colete: '&aVocê tem 30 segundos para coletar os itens.'
+  Sem money: '&cUm dos dois jogadores não tem money suficiente.'
+  Mito recusou p: '&cVocê era o mito e recusou o x1, portanto perdeu sua tag.'
+  Mito recusou:
+  - ''
+  - '&4[MITO] &cO jogador &e{player}&c era o mito e recusou o x1, portanto a tag irá
+    ser sorteada.'
+  - ''
+  Desafiou:
+  - ''
+  - '&3[X1] &fO jogador &e{player1} &fDesafiou &c{player2}&f para um combate.'
+  - ''
+  Recusou:
+  - ''
+  - '&3[X1] &fO jogador &e{player1} &fRecusou o &cX1 &fcontra o jogador &c{player2}&c.'
+  - ''
+  Aceitou:
+  - ''
+  - '&3[X1] &fO jogador &e{player1} &fAceitou o &cX1 &fcontra o jogador &c{player2}&c.'
+  - ''
+  Ganhou:
+  - ''
+  - '&3[X1] &fO jogador &a{player1} &fGanhou o X1 &fcontra &e{player2} &fparabéns..'
+  - ''
+  Help:
+  - '&aComandos:'
+  - ''
+  - '&f &8-> &7/x1 &adesafiar &7<player>'
+  - '&f &8-> &7/x1 &aaceitar'
+  - '&f &8-> &7/x1 &anegar'
+  - '&f &8-> &7/x1 &acamarote'
+  Help admin:
+  - '&aComandos:'
+  - ''
+  - '&f &8-> &7/x1 &adesafiar &7<player>'
+  - '&f &8-> &7/x1 &aaceitar'
+  - '&f &8-> &7/x1 &anegar'
+  - '&f &8-> &7/x1 &acamarote'
+  - '&f &8-> &7/x1 &asetsaida'
+  - '&f &8-> &7/x1 &asetcamarote'
+  - '&f &8-> &7/x1 &asetpos1'
+  - '&f &8-> &7/x1 &asetpos2'
+Money: 50000.0
+Tempo para pvp: 10
+Tempo recolher: 30
+Tempo expirar: 10
+Locais:
+  Saida: Spawn;-299.5;81.0;-15557.5;243.20027;-7.750202
+  Camarote: Spawn;-2184.3478550404498;26.0;-17323.909603815802;-270.04938;8.841275
+  Pos1: Spawn;-2207.0605795935626;22.0;-17346.203582773334;-359.78702;1.0333931
+  Pos2: Spawn;-2207.022891207579;22.0;-17300.22661929541;-179.72498;0.76716435

@@ -1,0 +1,23 @@
+mine:
+  ==: com.koletar.jj.mineresetlite.Mine
+  resetDelay: 10
+  surface: ''
+  maxZ: -14961
+  maxY: 180
+  maxX: -1743
+  ignoreLadders: false
+  fillMode: false
+  world: Spawn
+  minY: 162
+  resetWarnings: []
+  minX: -1786
+  composition:
+    '21:0': 0.997
+    '56:0': 0.003
+  name: Global
+  resetClock: 3
+  minZ: -14991
+  isSilent: true
+  tpY: 162
+  tpX: -1765
+  tpZ: -14998

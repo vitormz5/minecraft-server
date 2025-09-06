@@ -1,0 +1,265 @@
+Armors:
+  1:
+    activeItem:
+      Name: "&c&lTRAJE DE FARM &8▸ &7[Tier 1]"
+      Lore:
+        - '&7Ao ativar este traje, você irá'
+        - '&7adquirir um bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&c▸ &fRaridade: &7Comum'
+        - '&c▸ &fNível: &71'
+        - ''
+        - '&e Bônus:'
+        - '&c▸ &fCash: &c2x'
+        - '&c▸ &fPlantas: &c2x'
+        - ''
+      Material: "351"
+      Data: 1
+      URL: ''
+      Command: 'lp user {player} permission set farm.tier1'
+      CommandRemove: 'lp user {player} permission unset farm.tier1'
+    helmet:
+      Name: "&c&lCAPACETE DE FARM &8▸ &7[Tier 1]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&c▸ &fRaridade: &7Comum'
+        - '&c▸ &fNível: &71'
+        - ''
+        - '&e Bônus:'
+        - '&c▸ &fCash: &c2x'
+        - '&c▸ &fPlantas: &c2x'
+        - ''
+      Material: "LEATHER_HELMET"
+      Data: 0
+      Color: '255,0,0'
+    chestplate:
+      Name: "&c&lPEITORAL DE FARM &8▸ &7[Tier 1]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&c▸ &fRaridade: &7Comum'
+        - '&c▸ &fNível: &71'
+        - ''
+        - '&e Bônus:'
+        - '&c▸ &fCash: &c2x'
+        - '&c▸ &fPlantas: &c2x'
+        - ''
+      Material: "LEATHER_CHESTPLATE"
+      Data: 0
+      Color: '255,0,0'
+    leggings:
+      Name: "&c&lCALÇA DE FARM &8▸ &7[Tier 1]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&c▸ &fRaridade: &7Comum'
+        - '&c▸ &fNível: &71'
+        - ''
+        - '&e Bônus:'
+        - '&c▸ &fCash: &c2x'
+        - '&c▸ &fPlantas: &c2x'
+        - ''
+      Material: "LEATHER_LEGGINGS"
+      Data: 0
+      Color: '255,0,0'
+    boots:
+      Name: "&c&lBOTA DE FARM &8▸ &7[Tier 1]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&c▸ &fRaridade: &7Comum'
+        - '&c▸ &fNível: &71'
+        - ''
+        - '&e Bônus:'
+        - '&c▸ &fCash: &c2x'
+        - '&c▸ &fPlantas: &c2x'
+        - ''
+      Material: "LEATHER_BOOTS"
+      Data: 0
+      Color: '255,0,0'
+  2:
+    activeItem:
+      Name: "&d&lTRAJE DE FARM &8▸ &7[Tier 2]"
+      Lore:
+        - '&7Ao ativar este traje, você irá'
+        - '&7adquirir um bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&d▸ &fRaridade: &7Comum'
+        - '&d▸ &fNível: &72'
+        - ''
+        - '&e Bônus:'
+        - '&d▸ &fCash: &d3x'
+        - '&d▸ &fPlantas: &d3x'
+        - ''
+      Material: "351"
+      Data: 13
+      URL: ''
+      Command: 'lp user {player} permission set farm.tier2'
+      CommandRemove: 'lp user {player} permission unset farm.tier2'
+    helmet:
+      Name: "&d&lCAPACETE DE FARM &8▸ &7[Tier 2]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&d▸ &fRaridade: &7Comum'
+        - '&d▸ &fNível: &72'
+        - ''
+        - '&e Bônus:'
+        - '&d▸ &fCash: &d3x'
+        - '&d▸ &fPlantas: &d3x'
+        - ''
+      Material: "LEATHER_HELMET"
+      Data: 0
+      Color: '255,0,255'
+    chestplate:
+      Name: "&d&lPEITORAL DE FARM &8▸ &7[Tier 2]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&d▸ &fRaridade: &7Comum'
+        - '&d▸ &fNível: &72'
+        - ''
+        - '&e Bônus:'
+        - '&d▸ &fCash: &d3x'
+        - '&d▸ &fPlantas: &d3x'
+        - ''
+      Material: "LEATHER_CHESTPLATE"
+      Data: 0
+      Color: '255,0,255'
+    leggings:
+      Name: "&d&lCALÇA DE FARM &8▸ &7[Tier 2]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&d▸ &fRaridade: &7Comum'
+        - '&d▸ &fNível: &72'
+        - ''
+        - '&e Bônus:'
+        - '&d▸ &fCash: &d3x'
+        - '&d▸ &fPlantas: &d3x'
+        - ''
+      Material: "LEATHER_LEGGINGS"
+      Data: 0
+      Color: '255,0,255'
+    boots:
+      Name: "&d&lBOTA DE FARM &8▸ &7[Tier 2]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&d▸ &fRaridade: &7Comum'
+        - '&d▸ &fNível: &72'
+        - ''
+        - '&e Bônus:'
+        - '&d▸ &fCash: &d3x'
+        - '&d▸ &fPlantas: &d3x'
+        - ''
+      Material: "LEATHER_BOOTS"
+      Data: 0
+      Color: '255,0,255'
+  3:
+    activeItem:
+      Name: "&1&lTRAJE DE FARM &8▸ &7[Tier 3]"
+      Lore:
+        - '&7Ao ativar este traje, você irá'
+        - '&7adquirir um bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&1▸ &fRaridade: &7Comum'
+        - '&1▸ &fNível: &73'
+        - ''
+        - '&e Bônus:'
+        - '&1▸ &fCash: &d4x'
+        - '&1▸ &fPlantas: &d4x'
+        - ''
+      Material: "351"
+      Data: 4
+      URL: ''
+      Command: 'lp user {player} permission set farm.tier3'
+      CommandRemove: 'lp user {player} permission unset farm.tier3'
+    helmet:
+      Name: "&1&lCAPACETE DE FARM &8▸ &7[Tier 3]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&1▸ &fRaridade: &7Comum'
+        - '&1▸ &fNível: &73'
+        - ''
+        - '&e Bônus:'
+        - '&1▸ &fCash: &d4x'
+        - '&1▸ &fPlantas: &d4x'
+        - ''
+      Material: "LEATHER_HELMET"
+      Data: 0
+      Color: '0,0,255'
+    chestplate:
+      Name: "&1&lPEITORAL DE FARM &8▸ &7[Tier 3]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&1▸ &fRaridade: &7Comum'
+        - '&1▸ &fNível: &73'
+        - ''
+        - '&e Bônus:'
+        - '&1▸ &fCash: &d4x'
+        - '&1▸ &fPlantas: &d4x'
+        - ''
+      Material: "LEATHER_CHESTPLATE"
+      Data: 0
+      Color: '0,0,255'
+    leggings:
+      Name: "&1&lCALÇA DE FARM &8▸ &7[Tier 3]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&1▸ &fRaridade: &7Comum'
+        - '&1▸ &fNível: &73'
+        - ''
+        - '&e Bônus:'
+        - '&1▸ &fCash: &d4x'
+        - '&1▸ &fPlantas: &d4x'
+        - ''
+      Material: "LEATHER_LEGGINGS"
+      Data: 0
+      Color: '0,0,255'
+    boots:
+      Name: "&1&lBOTA DE FARM &8▸ &7[Tier 3]"
+      Lore:
+        - '&7Parabéns! com este traje esta'
+        - '&7ganhando bônus nas plantações.'
+        - ''
+        - '&e Informações:'
+        - '&1▸ &fRaridade: &7Comum'
+        - '&1▸ &fNível: &73'
+        - ''
+        - '&e Bônus:'
+        - '&1▸ &fCash: &d4x'
+        - '&1▸ &fPlantas: &d4x'
+        - ''
+      Material: "LEATHER_BOOTS"
+      Data: 0
+      Color: '0,0,255'

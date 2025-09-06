@@ -1,0 +1,91 @@
+Plantacoes:
+  batata:
+    Plantacao: 'POTATO'
+    Replantar:
+      Ativar: true
+      ApenasTer: false
+      Planta: 'POTATO'
+    QuebrarCrescido: true
+    NivelMaximo: 7
+    FarmDelay: 0
+    FortunaBonus: 1.0
+    Permissao: ''
+    XP:
+      Vanilla: 1.0
+      Mcmmo: 1.0
+    Drops:
+      membro:
+        Ordem: 1
+        Drop: 'POTATO'
+        Permissao: ''
+        Minimo: 1
+        Maximo: 1
+        Title: ''
+        Actionbar: ''
+        Chat: ''
+        Moedas:
+          Min: 1
+          Max: 1
+        AutoSell:
+          Ativar: true
+          DarMoney: true
+          BasePrice: 1.0
+          Currencies:
+            preco1:
+              Provider: 'NextCash'
+              Amount: 1.0
+          Mensagem:
+            Actionbar: '&6&l+&6✪{nextcash} &a&l+✧&a{moedas}'
+            Chat: ''
+          Comando:
+            Ativar: false
+            UsarQuantia: true
+            MultiplicarQuantiaPreco: true
+            InvBypass: true
+            Comandos:
+              - ''
+  cenoura:
+    Plantacao: 'CARROT'
+    Replantar:
+      Ativar: true
+      ApenasTer: false
+      Planta: 'CARROT'
+    QuebrarCrescido: true
+    NivelMaximo: 7
+    FarmDelay: 0
+    FortunaBonus: 0.0
+    Permissao: ''
+    XP:
+      Vanilla: 1.0
+      Mcmmo: 1.0
+    Drops:
+      membro:
+        Ordem: 1
+        Drop: 'CARROT'
+        Permissao: ''
+        Minimo: 2
+        Maximo: 2
+        Title: ''
+        Actionbar: ''
+        Chat: ''
+        Moedas:
+          Min: 2
+          Max: 2
+        AutoSell:
+          Ativar: true
+          DarMoney: true
+          BasePrice: 1.0
+          Currencies:
+            preco1:
+              Provider: 'NextCash'
+              Amount: 0.1
+          Mensagem:
+            Actionbar: '&6&l+&6✪{nextcash} &a&l+✧&a{moedas}'
+            Chat: ''
+          Comando:
+            Ativar: false
+            UsarQuantia: true
+            MultiplicarQuantiaPreco: true
+            InvBypass: true
+            Comandos:
+              - ''

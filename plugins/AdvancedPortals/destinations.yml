@@ -1,0 +1,96 @@
+# 
+#  ExampleDestination:
+#    world: it will be the world name
+#    pos:
+#      X:
+#      Y:
+#      Z:
+
+mina:
+  world: Spawn
+  pos:
+    X: -1764.5770923862556
+    Y: 162.0
+    Z: -15020.450404722409
+    pitch: -4.316641
+    yaw: -0.7940979
+test:
+  world: Spawn
+  pos:
+    X: -299.5457057125524
+    Y: 80.0
+    Z: -15512.190928553344
+    pitch: 13.9878435
+    yaw: 183.80646
+spawn:
+  world: Spawn
+  pos:
+    X: -298.9460898691047
+    Y: 80.0
+    Z: -15509.605780501723
+    pitch: -3.074486
+    yaw: 181.67789
+minapvp:
+  world: Spawn
+  pos:
+    X: -1764.4259958369698
+    Y: 162.0
+    Z: -15044.38811636011
+    pitch: -4.822304
+    yaw: 182.03596
+spawn2:
+  world: Spawn
+  pos:
+    X: -255.31733199195457
+    Y: 80.0
+    Z: -15557.895690790298
+    pitch: -7.92766
+    yaw: 89.84509
+spawn3:
+  world: Spawn
+  pos:
+    X: -299.48216774052673
+    Y: 80.0
+    Z: -15603.44533951461
+    pitch: -0.32393134
+    yaw: 358.38333
+portal:
+  world: Spawn
+  pos:
+    X: -250.0041857024658
+    Y: 99.5
+    Z: -17297.310453521553
+    pitch: -1.613421
+    yaw: 179.20778
+terrenos:
+  world: Plotmes
+  pos:
+    X: 0.5
+    Y: 66.0
+    Z: 0.5
+    pitch: -2.5420923
+    yaw: -8.783951
+pesca:
+  world: Spawn
+  pos:
+    X: -306.1002173902487
+    Y: 80.0
+    Z: -15581.592505794893
+    pitch: -1.9829556
+    yaw: 90.377106
+iron:
+  world: Spawn
+  pos:
+    X: -367.56620480461373
+    Y: 93.0
+    Z: -14611.308200451916
+    pitch: 0.5901201
+    yaw: 2.5731137
+arena:
+  world: Spawn
+  pos:
+    X: -1691.9632621366522
+    Y: 163.0
+    Z: -16411.150148149114
+    pitch: -0.7004045
+    yaw: 271.233

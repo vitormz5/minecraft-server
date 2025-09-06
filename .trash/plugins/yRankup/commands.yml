@@ -1,0 +1,7 @@
+commands:
+  rank: 'rank|nivel'
+  ranks: 'ranks|niveis'
+  rankup: 'rankup|levelup'
+  coin: 'gemas|gems|gem'
+  prestige: ''
+  head: ''

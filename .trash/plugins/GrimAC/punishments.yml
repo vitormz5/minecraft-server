@@ -1,0 +1,125 @@
+# %check_name% - name of the check
+# %vl% - violations
+# %verbose% - extra information
+# %player% - player name
+# [alert] - special command to alert
+# [webhook] - special command to alert to discord webhook
+# [proxy] - special command to alert to other servers connected to your proxy (BungeeCord/Velocity)
+
+Punishments:
+  Simulation:
+    remove-violations-after: 1
+    checks:
+      - "Simulation"
+    commands:
+      - "5:1 [alert]"
+  Simulated:
+    remove-violations-after: 180
+    checks:
+      - "!NegativeTimer"
+      - "Timer"
+      - "EntityControl"
+    commands:
+      - "1:1 [alert]"
+      - "10:0 kick %player% Movimento Incorreto."
+      - "10:5 [proxy]"
+  Ground:
+    remove-violations-after: 360
+    checks:
+      - "NoFall"
+      - "GroundSpoof"
+    commands:
+      - "3:1 [alert]"
+      - "15:0 kick %player% Movimento Incorreto."
+      - "3:1 [proxy]"
+  Knockback:
+    remove-violations-after: 480
+    checks:
+      - "Knockback"
+      - "Explosion"
+    commands:
+      - "1:1 [alert]"
+      - "4:0 kick %player% Movimento Incorreto."
+      - "1:1 [proxy]"
+  Post:
+    remove-violations-after: 600
+    checks:
+      - "Post"
+    commands:
+      - "1:1 [alert]"
+      - "4:0 kick %player% Abuso de Pacotes."
+      - "1:1 [proxy]"
+  BadPackets:
+    remove-violations-after: 400
+    checks:
+      - "BadPackets"
+      - "Crash"
+    commands:
+      - "1:1 [alert]"
+      - "8:0 kick %player% Abuso de Pacotes."
+      - "1:1 [proxy]"
+  Reach:
+    remove-violations-after: 1200
+    checks:
+      - "Reach"
+    commands:
+      - "1:1 [alert]"
+      - "3:0 kick %player% Modificações de Combate."
+      - "1:1 [proxy]"
+  TransactionOrder:
+    remove-violations-after: 1200
+    checks:
+      - "TransactionOrder"
+    commands: 
+      - "1:1 [alert]"
+      - "1:0 kick %player% Ordem de Transações Inválida."
+      - "1:1 [proxy]"
+  FastBreak:
+    remove-violations-after: 120
+    checks:
+      - "FastBreak"
+    commands: 
+      - "30:0 [alert]"
+      - "15:0 grim sendalert %player% Praticou 15 Interações Suspeitas."
+      - "1:1 [proxy]"
+  Baritone:
+    remove-violations-after: 480
+    checks:
+      - "Baritone"
+    commands: 
+      - "1:1 [alert]"
+      - "15:0 kick %player% Detecção de Automação."
+      - "1:1 [proxy]"
+  NoSlow:
+    remove-violations-after: 600
+    checks:
+      - "NoSlow"
+    commands: 
+      - "1:1 [alert]"
+      - "4:0 kick %player% Movimento Incorreto."
+      - "1:1 [proxy]"
+  Placement:
+    remove-violations-after: 400
+    checks:
+      - "Place"
+    commands:
+      - "3:1 [alert]"
+      - "5:0 kick %player% Interação Suspeita."
+      - "3:1 [proxy]"
+  Combat:
+    remove-violations-after: 600
+    checks:
+      - "Killaura"
+      - "Aim"
+    commands:
+      - "2:1 [alert]"
+      - "4:0 kick %player% Modificações de Combate."
+      - "2:1 [proxy]"
+  Autoclicker:
+    remove-violations-after: 480
+    checks:
+      - "Autoclicker"
+    commands:
+      - "1:1 [alert]"
+      - "20:0 kick %player% Modificações de Combate."
+      - "1:1 [proxy]"

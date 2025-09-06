@@ -1,0 +1,9 @@
+Nome: '&8Skins'
+Tamanho: 36
+Slots: [13, 14, 15, 22, 23, 24]
+BackSlot: 20
+AnteriorSlot: 18
+ProximoSlot: 26
+# Slot onde ficará a picareta do jogador
+FerramentaSlot: 11
+Itens: {}

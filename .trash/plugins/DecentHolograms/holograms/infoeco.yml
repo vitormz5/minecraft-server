@@ -1,0 +1,24 @@
+location: world:0.446:113.000:10.580
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lENTENDA UM POUCO MAIS SOBRE A NOSSA ECONOMIA.'
+    height: 0.6
+  - content: '&e&l1K &f- 1e6 &7(3 zeros) &8: &e&l1M &f- 1e6 &7(6 zeros)'
+    height: 0.3
+  - content: '&e&l1B &f- 1e9 &7(9 zeros) &8: &e&l1T &f- 1e12 &7(12 zeros)'
+    height: 0.3
+  - content: '&e&l1Q &f- 1e15 &7(15 zeros) &8: &e&l1QQ &f- 1e18 &7(18 zeros)'
+    height: 0.3
+  - content: '&e&l1S &f- 1e21 &7(21 zeros) &8: &e&l1SS &f- 1e24 &7(24 zeros)'
+    height: 0.3
+  - content: '&e&l1OC &f- 1e27 &7(27 zeros) &8: &e&l1N &f- 1e30 &7(30 zeros)'
+    height: 0.3
+  - content: '&e&l1D &f- 1e33 &7(33 zeros)'
+    height: 0.3
+  actions: {}

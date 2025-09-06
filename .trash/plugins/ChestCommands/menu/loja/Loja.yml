@@ -1,0 +1,104 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  name: 'Loja Virtual'
+
+  rows: 4
+  
+  type: CHEST
+
+  command: 'loja'
+ 
+  open-action: ''
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+ferramentas:
+  LEFT-CLICK-COMMAND: 'open: ferramentas.yml'
+  RIGHT-CLICK-COMMAND: 'open: ferramentas.yml'
+  NAME: '&aFerramentas'
+  LORE:
+    - '&7Clique para abrir o menu'
+    - '&7da loja de ferramentas!'
+  ID: 397
+  SKULL-URL: 'http://textures.minecraft.net/texture/a8832c1466c841cc79d5f10295d464279967975a2451c7a533c7996897408bea'  
+  DATA-VALUE: 3
+  SLOT: 11
+pocoes:
+  LEFT-CLICK-COMMAND: 'open: pocoes.yml'
+  RIGHT-CLICK-COMMAND: 'open: pocoes.yml'
+  NAME: '&cPocoes'
+  LORE:
+    - '&7Clique para abrir o menu'
+    - '&7da pocoes de ferramentas!'  
+  ID: 397
+  SKULL-URL: 'http://textures.minecraft.net/texture/6c7a857906bbd01d2c42808e4878cb110ba16a273738bd875191cc4705597b99'  
+  DATA-VALUE: 3
+  SLOT: 12
+  HIDE-ATTRIBUTES: true
+farm:
+  LEFT-CLICK-COMMAND: 'open: farm.yml'
+  RIGHT-CLICK-COMMAND: 'open: farm.yml'
+  NAME: '&aFarm'
+  LORE:
+    - '&7Clique para abrir o menu'
+    - '&7da loja de farm!'  
+  ID: 296
+  SKULL-URL: 'http://textures.minecraft.net/texture/612de3c19542473b7b3441dfe7dd360d242ed30da76b4853d8a2417b85523ffc'  
+  DATA-VALUE: 0
+  SLOT: 14
+utilitarios:
+  LEFT-CLICK-COMMAND: 'open: utilitarios.yml'
+  RIGHT-CLICK-COMMAND: 'open: utilitarios.yml'
+  NAME: '&dUtilitarios'
+  LORE:
+    - '&7Clique para abrir o menu'
+    - '&7da loja de utilitarios!'    
+  ID: 397
+  SKULL-URL: 'http://textures.minecraft.net/texture/edc36c9cb50a527aa55607a0df7185ad20aabaa903e8d9abfc78260705540def'  
+  DATA-VALUE: 3
+  SLOT: 13
+corantes:
+  LEFT-CLICK-COMMAND: 'open: corantes.yml'
+  RIGHT-CLICK-COMMAND: 'open: corantes.yml'
+  NAME: '&cCorantes'
+  LORE:
+    - '&7Clique para abrir o menu'
+    - '&7da loja de corantes!'  
+  ID: 397
+  SKULL-URL: 'http://textures.minecraft.net/texture/3925032ef96cc075d4c989a6240b6a97631fc7e93f5b40ad6e77e4b3b258ef21'  
+  DATA-VALUE: 3
+  SLOT: 15
+blocos:
+  LEFT-CLICK-COMMAND: 'open: Blocos1.yml'
+  RIGHT-CLICK-COMMAND: 'open: Blocos1.yml'
+  NAME: '&bBlocos'
+  LORE:
+    - '&7Clique para abrir o menu'
+    - '&7da loja de blocos!'    
+  ID: 397
+  SKULL-URL: 'http://textures.minecraft.net/texture/d4965fd69dd67203b46812f42319f43a24837ef3a2476ed0401ed3ff96cc33ab'  
+  DATA-VALUE: 3
+  SLOT: 22
+shop:
+  LEFT-CLICK-COMMAND: 'open: shop.yml'
+  RIGHT-CLICK-COMMAND: 'open: shop.yml'
+  NAME: '&eLoja de Ouro'
+  LORE:
+    - '&7Clique para abrir o menu'
+    - '&7da loja de ouro!'    
+  ID: 397
+  SKULL-URL: 'http://textures.minecraft.net/texture/2eb4357edae429fbad95f32812625c6112cf17ad9646a6e8e7e03666eb954ac8'  
+  DATA-VALUE: 3
+  SLOT: 35

@@ -1,0 +1,753 @@
+groups:
+  Membro:
+    options:
+      default: true
+    permissions:
+    - essentials.help
+    - essentials.helpop
+    - essentials.list
+    - essentials.motd
+    - essentials.rules
+    - essentials.spawn
+    - essentials.jail.allow.help
+    - essentials.jail.allow.helpop
+    - essentials.jail.allow.rules
+    - tag.normal
+    - kit.PvP
+    - kit.Kangaroo
+    - vipzero.user
+    - kit.Fisherman
+    - kit.Sonic
+    - kit.Berserker
+    - kit.Anchor
+    - kit.Grappler
+    - essentials.msg
+    - kit.ninja
+    - essentials.rules
+    - ffa.join
+    - skinsrestorer.playercmds
+    - ffa.leave
+  Dono:
+    options:
+      default: false
+      prefix: '&4DONO &7'
+    permissions:
+    - mycommand.cmd.cc
+    - '*'
+    - mycommand.*
+  Admin:
+    options:
+      default: false
+      prefix: '&cADMIN &7'
+    permissions:
+    - aas.admin
+    - mycommand.cmd.all
+    - essentials.*
+    - darkantihax.recive
+    - mycommand.*
+    - darkantihax.silent
+    - darkantihax.cancel
+    - skinsrestorer.playercmds
+    - essentials.joinfullserver
+    - vipzero.user
+    - vipzero.*
+    - essentials.msg
+    - essentials.afk
+    - essentials.afk.auto
+    - maxbans.*
+    - essentials.back
+    - essentials.back.ondeath
+    - essentials.balance
+    - essentials.balance.others
+    - essentials.balancetop
+    - essentials.book
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.shout
+    - essentials.chat.question
+    - essentials.compass
+    - essentials.delhome
+    - essentials.depth
+    - essentials.exp
+    - essentials.getpos
+    - essentials.hat
+    - essentials.home
+    - essentials.ignore
+    - essentials.itemdb
+    - essentials.kit
+    - essentials.kits.tools
+    - essentials.mail
+    - essentials.mail.send
+    - essentials.me
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.nick
+    - essentials.pay
+    - essentials.ping
+    - essentials.powertool
+    - essentials.powertooltoggle
+    - essentials.protect
+    - essentials.recipe
+    - essentials.seen
+    - essentials.sethome
+    - essentials.sethome.bed
+    - essentials.sethome.multiple
+    - essentials.signs.use.*
+    - essentials.signs.create.disposal
+    - essentials.signs.create.mail
+    - essentials.signs.create.protection
+    - essentials.signs.create.trade
+    - essentials.signs.break.disposal
+    - essentials.signs.break.mail
+    - essentials.signs.break.protection
+    - essentials.signs.break.trade
+    - essentials.suicide
+    - essentials.time
+    - essentials.tpa
+    - essentials.tpaccept
+    - essentials.tpahere
+    - essentials.tpdeny
+    - essentials.warp
+    - essentials.warp.list
+    - essentials.worth
+    - essentials.jail.allow.mail
+    - essentials.jail.allow.ping
+    - essentials.jail.allow.seen
+    - aas.bypass
+    - aas.notifications
+    - worldedit.*
+    - report.ver
+    - guikits.ban
+    - guikits.banip
+    - report.info
+    - essentials.chat.color
+    - essentials.tempban
+    - maxbans.lockdown.use
+    - maxbans.lockdown.bypass
+    - maxbans.kick.*
+    - tag.admin
+    - guikits.admin
+    - guikits.gm
+    - guikits.gamemode
+    - guikits.fly
+    - essentials.gamemode
+    - essentials.god
+    - essentials.speed.fly
+    - essentials.afk
+    - essentials.afk.auto
+    - essentials.repair.all
+    - kit.*
+    - essentials.clearinventory.all
+    - essentials.clearinventory
+    - essentials.ban
+    - essentials.gc
+    - essentials.banip
+    - essentials.kick
+    - essentials.mute
+    - essentials.unban
+    - essentials.unbanip
+    - essentials.top
+    - essentials.tpall
+    - Reservations.VIP
+    - zbuild.command.build
+    - guikits.report
+    - guikits.bc
+    - guikits.ban
+    - guikits.banip
+    - guikits.tempban
+    - guikits.kick
+    - guikits.chat
+    - guikits.say
+    - guikits.sc
+    - ffa.join
+    - ffa.leave
+  Vip:
+    options:
+      default: false
+      prefix: '&aVIP &7'
+    permissions:
+    - essentials.msg
+    - modifyworld.*
+    - vipzero.user
+    - Kit.*
+    - Reservations.VIP
+    - guikits.fly
+    - essentials.chat.color
+    - tag.vip
+    - essentials.joinfullserver
+    - skinsrestorer.playercmds
+    - essentials.rules
+    - ffa.join
+    - ffa.leave
+  Pro:
+    options:
+      default: false
+      prefix: '&6PRO &7'
+    permissions:
+    - Kit.*
+    - essentials.chat.color
+    - guikits.fly
+    - essentials.msg
+    - tag.pro
+    - Reservations.VIP
+    - essentials.joinfullserver
+    - modifyworld.*
+    - ffa.join
+    - vipzero.user
+    - skinsrestorer.playercmds
+    - ffa.leave
+  YT:
+    options:
+      defalt: false
+      prefix: '&bYT &7'
+    permissions:
+    - rgyoutubers.youtubers
+    - Kit.*
+    - guikits.fly
+    - vipzero.user
+    - tag.youtuber
+    - essentials.joinfullserver
+    - troll.open
+    - essentials.msg
+    - skinsrestorer.playercmds
+    - lfake.use
+    - Reservations.VIP
+    - iDisguise.player
+    - essentials.chat.color
+    - tag.normal
+    - modifyworld.*
+    - guikits.bc
+    - ffa.join
+    - ffa.leave
+  Fake:
+    options:
+      defalt: false
+      prefix: '&2[Vip] &7'
+    permissions:
+    - Kit.*
+    - guikits.fly
+    - troll.open
+    - essentials.msg
+    - lfake.use
+    - iDisguise.player
+    - vipzero.user
+    - tag.vip
+    - modifyworld.*
+    - essentials.chat.color
+    - Reservations.VIP
+    - ffa.join
+    - ffa.leave
+  Mod:
+    options:
+      defalt: false
+      prefix: '&5MOD &7'
+    permissions:
+    - guikits.ban
+    - maxbans.*
+    - essentials.ban
+    - essentials.spawner.enderdragon
+    - essentials.afk.kickexempt
+    - essentials.ban
+    - skinsrestorer.playercmds
+    - essentials.ban.notify
+    - essentials.banip
+    - essentials.book.title
+    - essentials.book.others
+    - essentials.broadcast
+    - essentials.chat.url
+    - essentials.chat.magic
+    - guikits.ban
+    - guikits.banip
+    - guikits.tempban
+    - guikits.kick
+    - mycommand.cmd.all
+    - essentials.clearinventory
+    - essentials.delwarp
+    - mycommand.*
+    - essentials.eco.loan
+    - essentials.exp.others
+    - essentials.ext
+    - essentials.fly
+    - essentials.fly.safelogin
+    - essentials.getpos
+    - essentials.getpos.others
+    - essentials.helpop.receive
+    - essentials.home.others
+    - essentials.invsee
+    - essentials.jails
+    - essentials.jump
+    - essentials.kick
+    - essentials.kick.notify
+    - essentials.kill
+    - essentials.kits.*
+    - essentials.msg.magic
+    - essentials.mute
+    - essentials.mute.notify
+    - essentials.nick.color
+    - essentials.nick.others
+    - essentials.realname
+    - essentials.seen.banreason
+    - essentials.seen.extra
+    - essentials.setwarp
+    - essentials.signs.create.*
+    - essentials.signs.break.*
+    - essentials.spawner
+    - essentials.spawner.*
+    - essentials.thunder
+    - essentials.time
+    - essentials.time.set
+    - essentials.protect.alerts
+    - essentials.protect.admin
+    - essentials.protect.ownerinfo
+    - essentials.ptime
+    - essentials.ptime.others
+    - essentials.togglejail
+    - essentials.top
+    - essentials.tp
+    - essentials.tp.others
+    - essentials.tphere
+    - essentials.tppos
+    - essentials.tptoggle
+    - essentials.unban
+    - essentials.unbanip
+    - essentials.vanish
+    - essentials.vanish.effect
+    - essentials.warps.*
+    - essentials.weather
+    - essentials.whois
+    - essentials.workbench
+    - essentials.world
+    - essentials.worlds.*
+    - essentials.jail.allow.jails
+    - essentials.jail.allow.togglejail
+    - darkantihax.recive
+    - darkantihax.silent
+    - darkantihax.cancel
+    - guikits.chat
+    - essentials.msg
+    - vipzero.user
+    - bukkit.command.ban
+    - bukkit.command.ban.ip
+    - bukkit.command.ban.player
+    - bukkit.command.gamemode
+    - bukkit.command.kick
+    - bukkit.command.unban
+    - bukkit.command.unban.ip
+    - bukkit.command.unban.player
+    - aas.admin
+    - aas.bypass
+    - essentials.chat.color
+    - aas.notifications
+    - report.ver
+    - report.info
+    - modifyworld.*
+    - maxbans.lockdown.use
+    - maxbans.lockdown.bypass
+    - maxbans.kick.*
+    - tag.mod
+    - guikits.gm
+    - guikits.admin
+    - guikits.fly
+    - essentials.gamemode
+    - essentials.god
+    - essentials.speed.fly
+    - essentials.afk
+    - essentials.afk.auto
+    - essentials.repair.all
+    - kit.*
+    - essentials.clearinventory.all
+    - essentials.clearinventory
+    - essentials.gc
+    - essentials.banip
+    - essentials.kick
+    - essentials.mute
+    - essentials.unban
+    - essentials.unbanip
+    - essentials.top
+    - essentials.tpall
+    - essentials.tempban
+    - Reservations.VIP
+    - guikits.report
+    - guikits.bc
+    - guikits.chat
+    - guikits.say
+    - guikits.sc
+    - ffa.join
+    - ffa.leave
+    - zbuild.command.build
+    - essentials.joinfullserver
+  Builder:
+    options:
+      defalt: false
+      prefix: '&2BUILDER &7'
+    permissions:
+    - aas.admin
+    - guikits.ban
+    - guikits.banip
+    - guikits.tempban
+    - guikits.kick
+    - darkantihax.recive
+    - darkantihax.silent
+    - darkantihax.cancel
+    - essentials.joinfullserver
+    - mycommand.cmd.all
+    - vipzero.user
+    - essentials.msg
+    - essentials.afk
+    - essentials.afk.auto
+    - maxbans.*
+    - essentials.back
+    - essentials.back.ondeath
+    - essentials.balance
+    - essentials.balance.others
+    - essentials.balancetop
+    - essentials.book
+    - essentials.chat.color
+    - essentials.chat.format
+    - mycommand.*
+    - skinsrestorer.playercmds
+    - essentials.chat.shout
+    - essentials.chat.question
+    - essentials.compass
+    - essentials.delhome
+    - essentials.depth
+    - essentials.exp
+    - essentials.getpos
+    - essentials.hat
+    - essentials.home
+    - essentials.ignore
+    - essentials.itemdb
+    - essentials.kit
+    - essentials.kits.tools
+    - essentials.mail
+    - essentials.mail.send
+    - essentials.me
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.nick
+    - essentials.pay
+    - essentials.ping
+    - essentials.powertool
+    - essentials.powertooltoggle
+    - essentials.protect
+    - essentials.recipe
+    - essentials.seen
+    - essentials.sethome
+    - essentials.sethome.bed
+    - essentials.sethome.multiple
+    - essentials.signs.use.*
+    - essentials.signs.create.disposal
+    - essentials.signs.create.mail
+    - essentials.signs.create.protection
+    - essentials.signs.create.trade
+    - essentials.signs.break.disposal
+    - essentials.signs.break.mail
+    - essentials.signs.break.protection
+    - essentials.signs.break.trade
+    - essentials.suicide
+    - essentials.time
+    - essentials.tpa
+    - essentials.tpaccept
+    - essentials.tpahere
+    - essentials.tpdeny
+    - essentials.warp
+    - essentials.warp.list
+    - essentials.worth
+    - essentials.jail.allow.mail
+    - essentials.jail.allow.ping
+    - essentials.jail.allow.seen
+    - aas.bypass
+    - aas.notifications
+    - worldedit.*
+    - report.ver
+    - guikits.ban
+    - guikits.banip
+    - report.info
+    - essentials.chat.color
+    - essentials.tempban
+    - maxbans.lockdown.use
+    - maxbans.lockdown.bypass
+    - maxbans.kick.*
+    - tag.builder
+    - guikits.admin
+    - guikits.gm
+    - guikits.gamemode
+    - guikits.fly
+    - essentials.gamemode
+    - essentials.god
+    - essentials.speed.fly
+    - essentials.afk
+    - essentials.afk.auto
+    - essentials.repair.all
+    - kit.*
+    - essentials.clearinventory.all
+    - essentials.clearinventory
+    - essentials.ban
+    - essentials.gc
+    - essentials.banip
+    - essentials.kick
+    - essentials.mute
+    - essentials.unban
+    - essentials.unbanip
+    - essentials.top
+    - essentials.tpall
+    - Reservations.VIP
+    - zbuild.command.build
+    - guikits.report
+    - guikits.bc
+    - guikits.chat
+    - guikits.say
+    - guikits.sc
+    - ffa.join
+    - ffa.leave
+  Trial:
+    options:
+      defalt: false
+      prefix: '&dTRIAL &7'
+    permissions:
+    - essentials.ban
+    - essentials.gc
+    - essentials.banip
+    - essentials.kick
+    - essentials.mute
+    - essentials.unban
+    - essentials.unbanip
+    - essentials.spawner.enderdragon
+    - essentials.afk.kickexempt
+    - mycommand.cmd.all
+    - essentials.ban
+    - essentials.ban.notify
+    - essentials.banip
+    - essentials.book.title
+    - essentials.book.others
+    - mycommand.*
+    - essentials.broadcast
+    - essentials.chat.url
+    - essentials.chat.magic
+    - essentials.clearinventory
+    - essentials.delwarp
+    - guikits.ban
+    - guikits.banip
+    - guikits.tempban
+    - guikits.kick
+    - essentials.eco.loan
+    - essentials.exp.others
+    - essentials.ext
+    - essentials.fly
+    - essentials.fly.safelogin
+    - essentials.getpos
+    - essentials.getpos.others
+    - essentials.helpop.receive
+    - essentials.home.others
+    - essentials.invsee
+    - essentials.jails
+    - skinsrestorer.playercmds
+    - essentials.jump
+    - essentials.kick
+    - essentials.kick.notify
+    - essentials.kill
+    - essentials.kits.*
+    - essentials.msg.magic
+    - essentials.mute
+    - essentials.mute.notify
+    - essentials.nick.color
+    - essentials.nick.others
+    - essentials.realname
+    - essentials.seen.banreason
+    - essentials.seen.extra
+    - essentials.setwarp
+    - essentials.signs.create.*
+    - essentials.signs.break.*
+    - essentials.spawner
+    - essentials.spawner.*
+    - essentials.thunder
+    - essentials.time
+    - essentials.time.set
+    - essentials.protect.alerts
+    - essentials.protect.admin
+    - essentials.protect.ownerinfo
+    - essentials.ptime
+    - essentials.ptime.others
+    - essentials.togglejail
+    - essentials.top
+    - essentials.tp
+    - essentials.tp.others
+    - essentials.tphere
+    - essentials.tppos
+    - essentials.tptoggle
+    - essentials.unban
+    - essentials.unbanip
+    - essentials.vanish
+    - essentials.vanish.effect
+    - essentials.warps.*
+    - essentials.weather
+    - essentials.whois
+    - essentials.workbench
+    - essentials.world
+    - essentials.worlds.*
+    - essentials.jail.allow.jails
+    - essentials.jail.allow.togglejail
+    - guikits.ban
+    - guikits.banip
+    - aas.admin
+    - darkantihax.recive
+    - darkantihax.silent
+    - darkantihax.cancel
+    - aas.bypass
+    - aas.notifications
+    - minecraft.help
+    - maxbans.*
+    - vipzero.user
+    - essentials.chat.color
+    - report.ver
+    - report.info
+    - essentials.msg
+    - modifyworld.*
+    - essentials.tempban
+    - maxbans.lockdown.use
+    - maxbans.lockdown.bypass
+    - maxbans.kick.*
+    - tag.trialmod
+    - guikits.admin
+    - guikits.gamemode
+    - guikits.fly
+    - essentials.joinfullserver
+    - essentials.gamemode
+    - essentials.god
+    - essentials.speed.fly
+    - essentials.afk
+    - essentials.afk.auto
+    - essentials.repair.all
+    - guikits.gm
+    - kit.*
+    - essentials.clearinventory.all
+    - essentials.clearinventory
+    - essentials.ban
+    - essentials.gc
+    - essentials.banip
+    - essentials.kick
+    - essentials.mute
+    - essentials.unban
+    - essentials.unbanip
+    - essentials.top
+    - essentials.tpall
+    - Reservations.VIP
+    - guikits.report
+    - essentials.rules
+    - guikits.bc
+    - guikits.chat
+    - guikits.say
+    - guikits.sc
+    - ffa.join
+    - ffa.leave
+schema-version: 1
+users:
+  62741e71-6588-36ef-ab16-34b4f727ef91:
+    group:
+    - Membro
+    options:
+      name: HelixPlayerGM
+    worlds:
+      world:
+        group:
+        - default
+  d1ad7d42-278c-31ec-af15-c798f45bab6d:
+    group:
+    - Pro
+    options:
+      name: ArtzFX
+    worlds:
+      world:
+        group:
+        - default
+  38dedba7-d8a5-3686-9da5-7d5eda7e9a32:
+    group:
+    - YT
+    options:
+      name: TotalYT
+  f061b108-36cb-30f7-a4a4-aa75ee9d2f49:
+    group:
+    - Builder
+    options:
+      name: yDociinh
+  765e1656-3d24-351d-9b73-f11e61570e09:
+    group:
+    - Pro
+    options:
+      name: PVPMestre1
+    worlds:
+      world:
+        group:
+        - default
+  cd84c423-4fcc-3c87-98e0-4785c34874cd:
+    group:
+    - Vip
+    options:
+      name: LeandroGamer01
+    worlds:
+      world:
+        group:
+        - default
+  2978ca13-41a9-38b4-8720-a13e0c3855a1:
+    group:
+    - Membro
+    options:
+      name: CaioCraft96
+  fc17b7fa-c634-32e3-b6ee-05438654be56:
+    group:
+    - Vip
+    options:
+      name: madara1569
+    worlds:
+      world:
+        group:
+        - default
+  61c59404-8b1e-318a-9019-361cd030ce57:
+    group:
+    - Mod
+    options:
+      name: WilseVentara
+    worlds:
+      world:
+        group:
+        - trial
+  6d0ebceb-ce4a-3f2d-9ba9-a26285a8ab57:
+    worlds:
+      world:
+        group:
+        - vip
+    options:
+      name: RoLu_Gamers
+  69066b0f-1d80-35d2-bef1-d30275a2914d:
+    group:
+    - YT
+    options:
+      name: yNeoxy
+  43fa99ee-d643-364f-b45b-1fcfed0d115f:
+    group:
+    - YT
+    options:
+      name: LiihPlays
+  60e793f6-2a2d-36c7-b1bf-0914640fe146:
+    worlds:
+      world:
+        group:
+        - pro
+    options:
+      name: _miTico_Gamer_
+  2cbeaa1d-0e7d-37df-ba75-be558aeafffa:
+    group:
+    - Trial
+    options:
+      name: rodrigogamer2008
+  0b134c93-af42-3ab1-8010-304cd67a21b1:
+    group:
+    - Pro
+    options:
+      name: henrique35
+    worlds:
+      world:
+        group:
+        - default

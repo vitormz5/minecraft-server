@@ -1,0 +1,154 @@
+Database:
+  Tipo: MYSQL #Tipos: MYSQL, SQLITE
+  IP: us5.strawberry.urubuhost.com:3306
+  DB: s1161_rankup
+  User: u1161_3DbmOXifBH
+  Pass: '@6B=nJ.R@Xh3f!TAGgKPz4pG'
+  Debug: false
+# Comandos e aliases do plugin
+Comando:
+  Farm:
+    Comando: 'farm'
+    Aliases: [ 'farmer' ]
+# Tipo de formatos de quantia disponíveis: LETRA (K,M,B,T...) e NUMERO (100,00)
+Formatacao: 'LETRA'
+# Opções gerais do plugin
+Opcoes:
+  # Pode conflitar com plugins de armazém
+  AutoPickup: false
+  # Subcomando de moedas
+  Moedas subcomandos: [ 'slamano', 'slacara' ]
+  # Mundos blacklistados
+  MundoBlacklist:
+    - 'Minas'
+    - 'Spawn'
+    - 'Pescaria'
+  # Ao quebrar com uma enxada no shift não executar o evento do plugin
+  ShiftEnxadaBypass: false
+  # Ao quebrar no modo criativo não executar o evento do plugin
+  CriativoBypass: false
+  # Fazer com que a Enxada nunca quebre
+  EnxadaUnbreakable: true
+  # Valor da enxada no menu principal
+  EnxadaValor: 100000.0
+  # Quebrar as plantações apenas com a enxada custom
+  QuebrarSoCustom: true
+  # Abrir menu de evolução ao interagir com a enxada (Shift+Botão direito)
+  InteragirMenu: true
+    # Materiais que irão ser reconhecidos na skin
+  Skin-materiais:
+    - 'WOOD'
+    - 'STONE'
+    - 'IRON'
+    - 'GOLD'
+    - 'DIAMOND'
+  # Item da enxada
+  Enxada:
+    CustomSkull: false
+    URL: ''
+    ID: 290
+    Data: 0
+    Name: '&bFoice'
+    Lore:
+      - '&7Quebre plantações usando'
+      - '&7essa ferramenta.'
+      - ''
+      - '&bEncantamentos:'
+      - '{enchants}'
+# Mensagens gerais do plugin
+Mensagens:
+  Permissao: '&cVocê não tem permissão para isto.'
+  Segurando: '&cVocê deve estar segurando seu machado.'
+  Evoluido: '&a&lWOW! &aO encantamento {encantamento} foi evoluido para o nível &l{nivel}&a.'
+  Numero: '&cO argumento não é um número.'
+  Jogador: '&cEste jogador não foi encontrado.'
+  SiMesmo: '&cVocê não pode realizar esta ação à si mesmo.'
+  Moedas: '&bVocê possui &f{moedas} de plantas&b.'
+  Moedas player: '&bO jogador &f{player}&b possui &f{moedas} de plantas&b.'
+  Adicionou: '&bVocê adicionou &f{moedas} plantas&b ao jogador &f{player}&b.'
+  Removeu: '&bVocê removeu &f{moedas} plantas&b do jogador &f{player}&b.'
+  Setou: '&bVocê setou &f{moedas} plantas&b para o jogador &f{player}&b.'
+  Enviou: '&bVocê enviou &f{moedas} plantas&b para o jogador &f{player}&b.'
+  Recebeu: '&bVocê recebeu &f{moedas} plantas&b do jogador &f{player}&b.'
+  Possui: '&cVocê não possui a quantia de &f{moedas}&c plantas.'
+  Deu: '&bVocê deu machado farm para o jogador &f{player}&b.'
+  Custo: '&cVocê não possui 100000 coins.'
+  Comprou: '&aVocê comprou machado farm por 100000 coins.'
+  PermPlanta: '&cVocê não possui a permissão deste tipo de planta.'
+  Enxada: '&cVocê não está usando um machado farm!'
+  Cancelou: '&cOperação cancelada.'
+  Excede: '&cEstes níveis excedem o nível máximo do encantamento.'
+  Skin encontrada: '&cEsta skin não existe. Disponíveis: &7{list}'
+  Deu skin: '&bVocê deu uma skin para o jogador &f{player}&b.'
+  Skin possui: '&aA ferramenta já possui esta skin ativada.'
+  Skin ativou: '&aSkin ativada com sucesso.'
+  Digite encantamento:
+    - ''
+    - '&b Digite a quantia de níveis que você quer adquirir ao encantamento &f{encantamento}&b.'
+    - '&b para cancelar digite &c&ncancelar&b.'
+    - ''
+  Farm help:
+    - ''
+    - '&a/farm &8- &7Abre o menu principal.'
+    - '&a/farm moedas &8- &7Vê as suas moedas.'
+    - '&a/farm <player> &8- &7Ver as moedas de alguém.'
+    - '&a/farm enviar <player> <quantia> &8- &7Envia suas moedas para alguém.'
+    - '&a/farm darenxada <player> &8- &7Dá enxada para um jogador.'
+    - '&a/farm add <player> <quantia> &8- &7Adiciona moedas a alguém.'
+    - '&a/farm set <player> <quantia> &8- &7Remove moedas de alguém.'
+    - '&a/farm remove <player> <quantia> &8- &7Seta moedas a alguém.'
+    - ''
+# Setas dos menus
+Setas:
+  Voltar:
+    CustomSkull: true
+    URL: 'edf5c2f893bd3f89ca40703ded3e42dd0fbdba6f6768c8789afdff1fa78bf6'
+    ID: ARROW
+    Data: 0
+    Glow: true
+    Name: '&c◀'
+    Lore: []
+  Anterior:
+    CustomSkull: true
+    URL: '&c◀'
+    ID: ARROW
+    Data: 0
+    Glow: true
+    Name: '&c◀'
+    Lore: []
+  Proximo:
+    CustomSkull: false
+    URL: ''
+    ID: ARROW
+    Data: 0
+    Glow: true
+    Name: '&aPróxima'
+    Lore:
+      - '&7Clique para ir à próxima página.'
+# Formatos de quantia e money
+Formats:
+  - ''
+  - ''
+  - 'K'
+  - 'M'
+  - 'B'
+  - 'T'
+  - 'Q'
+  - 'QQ'
+  - 'S'
+  - 'SS'
+  - 'OC'
+  - 'N'
+  - 'D'
+  - 'UN'
+  - 'DD'
+  - 'TR'
+  - 'QT'
+  - 'QN'
+  - 'SD'
+  - 'SPD'
+  - 'OD'
+  - 'ND'
+  - 'VG'
+  - 'UVG'
+  - 'DVG'

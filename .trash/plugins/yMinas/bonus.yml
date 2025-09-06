@@ -1,0 +1,27 @@
+# Você pode criar quantos bônus quiser
+# Será dado o bônus ao vender as platanções.
+Bonus:
+  ametista:
+    Ordem: 1
+    Permissao: 'vip.ametista'
+    Display: ''
+    Bonus: 2.0
+    BonusBloco: 2.0
+  safira:
+    Ordem: 2
+    Permissao: 'vip.safira'
+    Display: ''
+    Bonus: 5.0
+    BonusBloco: 5.0
+  rubi:
+    Ordem: 3
+    Permissao: 'vip.rubi'
+    Display: ''
+    Bonus: 7.0
+    BonusBloco: 7.0
+  esmeralda:
+    Ordem: 4
+    Permissao: 'vip.esmeralda'
+    Display: ''
+    Bonus: 10.0
+    BonusBloco: 10.0

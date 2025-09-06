@@ -1,0 +1,240 @@
+crates:
+  miner:
+    order: 1
+    display: '&e&lKEY MINER'
+    usable:
+      material: 'TRIPWIRE_HOOK'
+      name: '&e&lKEY MINER'
+      lore: [ '&7Você possui uma chave, para ativar', '&7clique com o botão direito.', '&7Veja suas crates em &f/crates&7.' ]
+    menu:
+      has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&e&lKEY MINER'
+        lore: [ '&fQuantidade: &7{amount}', '', '&7Clique com o botão esquerdo para abrir', '&7e com o botão direito para visualizar.' ]
+      no-has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&e&lKEY MINER'
+        lore: [ '&cVocê não possui essa chave.' ]
+    rewards:
+      amount: 1
+      list:
+        - '25.0,minerais100'
+        - '20.0,minerais250'
+        - '15.0,minerais500'
+        - '10.0,minerais750'
+        - '5.0,minerais1000'
+        - '10.0,limitecompra1'
+        - '4.0,limitecompra5'
+        - '1.0,keybooster'
+        - '10.0,keyboss'
+        - '5.0,keylimite'
+        - '20.0,nada'
+        
+        
+  farm:
+    order: 2
+    display: '&2&lKEY FARM'
+    usable:
+      material: 'TRIPWIRE_HOOK'
+      name: '&2&lKEY FARM'
+      lore: [ '&7Você possui uma chave, para ativar', '&7clique com o botão direito.', '&7Veja suas crates em &f/crates&7.' ]
+    menu:
+      has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&2&lKEY FARM'
+        lore: [ '&fQuantidade: &7{amount}', '', '&7Clique com o botão esquerdo para abrir', '&7e com o botão direito para visualizar.' ]
+      no-has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&2&lKEY FARM'
+        lore: [ '&cVocê não possui essa chave.' ]
+    rewards:
+      amount: 1
+      list:
+        - '30.0,nada'
+        - '20.0,money5k'
+        - '10.0,money25k'
+        - '5.0,money50k'
+        - '3.0,money75k'
+        - '1.0,money100k'
+        - '1.0,money100k'
+        - '15.0,cash100'
+        - '5.0,cash1000'
+        - '2.0,cash2500'
+        - '10.0,plantas10'
+  boss:
+    order: 3
+    display: '&c&lKEY BOSS'
+    usable:
+      material: 'TRIPWIRE_HOOK'
+      name: '&c&lKEY BOSS'
+      lore: [ '&7Você possui uma chave, para ativar', '&7clique com o botão direito.', '&7Veja suas crates em &f/crates&7.' ]
+    menu:
+      has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&c&lKEY BOSS'
+        lore: [ '&fQuantidade: &7{amount}', '', '&7Clique com o botão esquerdo para abrir', '&7e com o botão direito para visualizar.' ]
+      no-has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&c&lKEY BOSS'
+        lore: [ '&cVocê não possui essa chave.' ]
+    rewards:
+      amount: 1
+      list:
+        - '30.0,nada'
+        - '30.0,bosszumbi'
+        - '25.0,bossskeleton'
+        - '20.0,bossaranha'
+        - '10.0,bosscreeper'
+        - '5.0,bossslime'
+        
+  pesca:
+    order: 4
+    display: '&b&lKEY PESCA'
+    usable:
+      material: 'TRIPWIRE_HOOK'
+      name: '&b&lKEY PESCA'
+      lore: [ '&7Você possui uma chave, para ativar', '&7clique com o botão direito.', '&7Veja suas crates em &f/crates&7.' ]
+    menu:
+      has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&b&lKEY PESCA'
+        lore: [ '&fQuantidade: &7{amount}', '', '&7Clique com o botão esquerdo para abrir', '&7e com o botão direito para visualizar.' ]
+      no-has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&b&lKEY PESCA'
+        lore: [ '&cVocê não possui essa chave.' ]
+    rewards:
+      amount: 1
+      list:
+        - '50.0,nada'
+        - '10.0,cash1000'
+        - '5.0,cash2500'
+        - '3.0,cash5000'
+        - '1.0,cash7500'
+        - '0.01,vipamenista'
+        - '0.005,vipsafira'
+        - '30.0,limitecompra15'
+        - '20.0,limitecompra25'
+  booster:
+    order: 5
+    display: '&a&lKEY BOOSTER'
+    usable:
+      material: 'TRIPWIRE_HOOK'
+      name: '&a&lKEY BOOSTER'
+      lore: [ '&7Você possui uma chave, para ativar', '&7clique com o botão direito.', '&7Veja suas crates em &f/crates&7.' ]
+    menu:
+      has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&a&lKEY BOOSTER'
+        lore: [ '&fQuantidade: &7{amount}', '', '&7Clique com o botão esquerdo para abrir', '&7e com o botão direito para visualizar.' ]
+      no-has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&a&lKEY BOOSTER'
+        lore: [ '&cVocê não possui essa chave.' ]
+    rewards:
+      amount: 1
+      list:
+        - '85.0,nada'
+        - '5.0,boosterblocos'
+        - '5.0,boostercoins'
+        - '5.0,boostervenda'
+        - '1.0,boostersupremo'
+  caverna:
+    order: 6
+    display: '&5&lKEY DA CAVERNA'
+    usable:
+      material: 'TRIPWIRE_HOOK'
+      name: '&5&lKEY CAVERNA'
+      lore: [ '&7Você possui uma chave, para ativar', '&7clique com o botão direito.', '&7Veja suas crates em &f/crates&7.' ]
+    menu:
+      has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&5&lKEY CAVERNA'
+        lore: [ '&fQuantidade: &7{amount}', '', '&7Clique com o botão esquerdo para abrir', '&7e com o botão direito para visualizar.' ]
+      no-has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&5&lKEY CAVERNA'
+        lore: [ '&cVocê não possui essa chave.' ]
+    rewards:
+      amount: 1
+      list:
+        - '50.0,nada'
+        - '30.0,cristais5'
+        - '25.0,cristais10'
+        - '20.0,cristais25'
+        - '10.0,cristais30'
+        - '5.0,cristais50'
+        - '30.0,cash100'
+        - '25.0,cash1000'
+        - '10.0,cash2500'
+        - '5.0,cash5000'
+        - '2.0,cash7500'
+  vip:
+    order: 7
+    display: '&7&lKEY MINER'
+    usable:
+      material: 'TRIPWIRE_HOOK'
+      name: '&6&lKEY VIP'
+      lore: [ '&7Você possui uma chave, para ativar', '&7clique com o botão direito.', '&7Veja suas crates em &f/crates&7.' ]
+    menu:
+      has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&6&lKEY VIP'
+        lore: [ '&fQuantidade: &7{amount}', '', '&7Clique com o botão esquerdo para abrir', '&7e com o botão direito para visualizar.' ]
+      no-has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&6&lKEY VIP'
+        lore: [ '&cVocê não possui essa chave.' ]
+    rewards:
+      amount: 1
+      list:
+        - '50.0,reward1'
+        - '30.0,reward2'
+        - '10.0,reward3'
+  limite:
+    order: 8
+    display: '&b&lKEY LIMITE'
+    usable:
+      material: 'TRIPWIRE_HOOK'
+      name: '&b&lKEY LIMITE'
+      lore: [ '&7Você possui uma chave, para ativar', '&7clique com o botão direito.', '&7Veja suas crates em &f/crates&7.' ]
+    menu:
+      has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&b&lKEY LIMITE'
+        lore: [ '&fQuantidade: &7{amount}', '', '&7Clique com o botão esquerdo para abrir', '&7e com o botão direito para visualizar.' ]
+      no-has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&b&lKEY LIMITE'
+        lore: [ '&cVocê não possui essa chave.' ]
+    rewards:
+      amount: 1
+      list:
+        - '30.0,limitecompracem'
+        - '30.0,limitearmazem'
+        - '40.0,nada'
+  perdida:
+    order: 9
+    display: '&7&lKEY PERDIDA'
+    usable:
+      material: 'TRIPWIRE_HOOK'
+      name: '&8&lKEY PERDIDA'
+      lore: [ '&7Você possui uma chave, para ativar', '&7clique com o botão direito.', '&7Veja suas crates em &f/crates&7.' ]
+    menu:
+      has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&8&lKEY PERDIDA'
+        lore: [ '&fQuantidade: &7{amount}', '', '&7Clique com o botão esquerdo para abrir', '&7e com o botão direito para visualizar.' ]
+      no-has:
+        material: 'TRIPWIRE_HOOK'
+        name: '&8&lKEY PERDIDA'
+        lore: [ '&cVocê não possui essa chave.' ]
+    rewards:
+      amount: 1
+      list:
+        - '85.0,nada'
+        - '5.0,ganancia'
+        - '3.0,saqueador'
+        - '2.0,explosao'
+        - '5.0,dano'
+        - '0.001,viprubi'

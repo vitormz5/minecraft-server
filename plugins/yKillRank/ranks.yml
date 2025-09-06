@@ -1,0 +1,35 @@
+Ranks:
+   Noob:
+      Ordem: 0
+      Tag: '&fNoob'
+      Kills: 0
+   Aprendiz:
+      Ordem: 1
+      Tag: '&7&fAprendiz&7'
+      Kills: 20
+   Guerreiro:
+      Ordem: 2
+      Tag: '&7&fGuerreiro&7'
+      Kills: 60
+   Pro:
+      Ordem: 3
+      Tag: '&7&fPro&7'
+      Kills: 100
+   Lenda:
+      Ordem: 4
+      Tag: '&7&FLenda&7'
+      Kills: 140
+   Mistico:
+      Ordem: 5
+      Tag: '&7&fMistico&7'
+      Kills: 180
+   God:
+      Ordem: 6
+      Tag: '&7&fGod&7'
+      Kills: 200
+      
+      
+      
+      
+      
+      

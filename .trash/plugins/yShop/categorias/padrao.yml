@@ -1,0 +1,136 @@
+Comando: 'shop111' #comando para abrir (deixe vazio para não usar)
+Permissao: '' #permissao para abrir
+# false = abre o shop se o comando começar com /shop -> exemplo: /shop aa
+# true = só abre o shop se o comando for igual a /shop
+ComandoIgual: false
+#
+Tamanho: 27 #tamanho do inventário
+Nome: '&7Loja padrão' #nome do inventário
+# Ativar a compra de uma quantia customizada via chat
+# Só afeta esta categoria
+Quantia chat: true
+# Ativar a confirmação da compra no menu
+Confirmacao: true
+#
+Itens:
+   Item1:
+      # necessário para verificar a quantia disponível no inv
+      InvStackVerify: 64
+      Slot: 10
+      Display:
+         CustomSkull: false #se colocar true, coloque o URL
+         URL: ''
+         ID: 45
+         Data: 0
+         Glow: false
+         Name: '&cCategoria de blocos'
+         Lore:
+         - '&7Clique para comprar blocos'
+      #
+      # Ação com botão esquerdo
+      Acao:
+      - '[abrir]blocos.yml'
+      # Ação com botão direito
+      Acao direito:
+      - '[nenhuma]'
+      ## Ações: [comprar], [cmd], [cmd_console], [abrir], [nenhuma]
+      Comprar:
+         # Permitir que os usuários comprem com desconto
+         # Padrão: true, mesmo se não estiver definido na config
+         # se quiser false, defina aqui.
+         Permitir desconto: true
+         Usar itens: true
+         Usar comandos: true
+         # Ao ativar, cada comando será 1 slot
+         # Ele poderá comprar só a quantia de slots disponíveis.
+         Contabilizar comandos: true
+         # Se essa opção estiver true, ele irá executar o comando pela quantidade que o player escolheu na hora na compra, se estiver false, irá adicionar a placeholder {quantia} no comando.
+         Repetir comandos: true
+         Comandos:
+         - 'alerta {player} é bonito'
+         Itens:
+            Pedra preciosa:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 64
+               Name: '&cPedra preciosa'
+               Glow: true
+               Lore:
+               - '&aVocê é um mago'
+               Enchants:
+               - '' #deixe vazio para não usar
+   #
+   Item2:
+      Slot: 11
+      # necessário para verificar a quantia disponível no inv
+      InvStackVerify: 64
+      Display:
+         CustomSkull: false #se colocar true, coloque o URL
+         URL: ''
+         ID: 265
+         Data: 0
+         Glow: false
+         Name: '&fAlerta de beleza'
+         Lore:
+            - '&7Seu desconto: {desconto}&7.'
+            - '&7Seu bônus: {bonus}&7.'
+      #
+      Custos: #não aplicado para ação de [abrir]
+         Custo1:
+            Display: 'Money'
+            Tipo: 'Money' #tipos: Money, plugin de pontos
+            Custo: 1000.0
+         Custo2:
+            Display: 'Pontos'
+            Tipo: 'PlayerPoints'
+            Custo: 10.0
+      #
+      # Apenas yFragmentos
+      # fragmento:quantia
+      Custos fragmentos:
+         - 'Fragmento1:32'
+         - 'Fragmento2:10'
+      Acao: '[comprar]' #ao clicar no item.
+      ## Acao: '[abrir]blocos.yml'
+      Comprar:
+         Usar itens: false
+         Usar comandos: true
+         # Ao ativar, cada comando será 1 slot
+         # Ele poderá comprar só a quantia de slots disponíveis.
+         Contabilizar Comandos: true
+         Comandos:
+         - 'alerta {player} é bonito'
+         Itens:
+            Pedra preciosa:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 64
+               Name: '&cPedra preciosa'
+               Glow: true
+               Lore:
+               - '&aVocê é um mago'
+               Enchants:
+               - '' #deixe vazio para não usar
+      Vender:
+         Quantia: 1
+         Depositos:
+            Deposito1:
+               Tipo: 'Money' #tipos: Money, plugin de pontos
+               Deposito: 100.0
+         Item:
+            CustomSkull: false
+            URL: ''
+            ID: 1
+            Data: 0
+            Amount: 1
+            Name: '&cPedra preciosa'
+            Glow: true
+            Lore:
+               - '&aVocê é um mago'
+            Enchants:
+               - '' #deixe vazio para não usar
+   #

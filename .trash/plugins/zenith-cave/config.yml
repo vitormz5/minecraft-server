@@ -1,0 +1,36 @@
+blocks:
+  DIAMOND_ORE:
+    value-block: 6.0
+    bonus-active-pvp: 2.0
+    delay-regeneration: 5.0
+    permission-required: 'rank.10'
+    no-permission-error: '&cApenas jogadores do Rank &l10 &cou superior consegue quebrar este bloco.'
+  GOLD_ORE:
+    value-block: 5.0
+    bonus-active-pvp: 2.0
+    delay-regeneration: 5.0
+    permission-required: 'rank.9'
+    no-permission-error: ''
+  IRON_ORE:
+    value-block: 4.0
+    bonus-active-pvp: 2.0
+    delay-regeneration: 5.0
+    permission-required: 'rank.8'
+    no-permission-error: ''
+  LAPIS_ORE:
+    value-block: 3.0
+    bonus-active-pvp: 2.0
+    delay-regeneration: 5.0
+    permission-required: 'rank.7'
+    no-permission-error: ''
+  COAL_ORE:
+    value-block: 1.0
+    bonus-active-pvp: 2.0
+    delay-regeneration: 5.0
+    permission-required: ''
+    no-permission-error: ''
+cave-saida: world@0.38149734635936294@109.0@0.5476929307462343@-179.66692@1.2180057
+cave-entrada: caverna@-23.51554692285455@210.0@-4.491146753394405@179.95432@-0.06196535
+cave-world: caverna
+database:
+  sqlite: {}

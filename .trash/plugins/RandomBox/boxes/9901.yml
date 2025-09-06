@@ -1,0 +1,108 @@
+boxItem: LEATHER_CHESTPLATE
+
+boxName: '&e&lTRAJE ALEATÓRIO'
+
+lore:
+  - '&7Abra esta caixa e tenha a chance'
+  - '&7de ganhar um &f&lTRAJE &7que vai te'
+  - '&7dar um bônus aleatório.'
+  - '&f'
+  - '&e Trajes dispóniveis:'
+  - '&2 ● &aTraje de Farm &8- &71.2x'
+  - '&2 ● &aTraje de Farm &8- &71.5x'
+  - '&2 ● &aTraje de Farm &8- &71.8x'
+  - '&5 ● &dTraje de Spawners &8- &71.2x'
+  - '&5 ● &dTraje de Spawners &8- &71.5x'
+  - '&5 ● &dTraje de Spawners &8- &71.8x'
+  - '&f'
+  - '&e Informações:'
+  - '&d▸ &fRaridade: &7Comum'   
+  - '&d▸ &fNível: &71'
+  - '&f'
+
+addGlow: false
+unstackable: false
+checkPermission: false
+openWhenClicked: true
+itemsToSelectCount: 1
+
+limits:
+  - interval: 1m
+    message: '&cYou can open this box only after %remains[s.,m.,h.,day(s)]%!'
+    permissions:
+      check: 'some.permission.to.bypass'
+      bypass: 'some.permission.to.bypass2'
+
+gui:
+  enabled: true
+  rolling:
+    - {period: 1, iterations: 50}
+    - {period: 2, iterations: 20}
+    - {period: 3, iterations: 10}
+    - {period: 4, iterations: 5}
+  window:
+    type: CHEST
+    format:
+      - '@@@@#@@@@'
+      - 'abcdEfghi'
+      - '@@@@#@@@@'
+    fillers:
+      '@':
+        item: {id: STAINED_GLASS_PANE, data: 15, period: 20}
+        onStop:
+          item: {id: AIR}
+      '#':
+        animated:
+          - {id: STAINED_GLASS_PANE, data: 4, period: 10}
+          - {id: STAINED_GLASS_PANE, data: 5, period: 10}
+
+effects:
+  open:
+    sound:
+      sound: BLOCK_CHEST_OPEN
+      volume: 1.0
+      pitch: 1.0
+  move:
+    sound: {sound: UI_BUTTON_CLICK}
+  drop:
+    sound: {sound: BLOCK_ANVIL_LAND}
+    firework:
+      type: STAR
+      colors: ['RED']
+  close:
+    sound: {sound: BLOCK_CHEST_CLOSE}
+
+items:
+  item6:
+    commands:
+      command1:
+        line: 'armaduras give %player% 1 1'
+        fromConsole: true
+    dontGiveItem: true
+    inBoxLoreFormat: '&7%ordinal%. %name%'
+    item: LEATHER_CHESTPLATE
+    name: '&a&lTRAJE DE FARM &8- &72x'
+    amount: 1
+    chance: 70
+  item7:
+    commands:
+      command1:
+        line: 'armaduras give %player% 2 1'
+        fromConsole: true
+    dontGiveItem: true
+    inBoxLoreFormat: '&7%ordinal%. %name%'
+    item: LEATHER_CHESTPLATE
+    name: '&a&lTRAJE DE FARM &8- &73x'
+    amount: 1
+    chance: 25
+  item8:
+    commands:
+      command1:
+        line: 'armaduras give %player% 3 1'
+        fromConsole: true
+    dontGiveItem: true
+    inBoxLoreFormat: '&7%ordinal%. %name%'
+    item: LEATHER_CHESTPLATE
+    name: '&a&lTRAJE DE FARM &8- &74x'
+    amount: 1
+    chance: 5

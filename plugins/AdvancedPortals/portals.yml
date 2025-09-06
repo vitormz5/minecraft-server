@@ -1,0 +1,210 @@
+# 
+#  ExamplePortal:
+#    world: it will be the world name
+#    triggerblock: LAVA # will only be used if the hastriggerblock is true and can be id or text
+#    pos1: # dont mess with the data here, if you do it may stop the portal from working.
+#      X:
+#      Y:
+#      Z:
+#    pos2:
+#      X:
+#      Y:
+#      Z:
+#    destination:
+#      issetpoint: true # if this was false point name would not be used and the coordinates would be saved here, it just adds more customisation.
+#      pointname: examplepoint # if issetpoint is false this wont be here and tppos will be.
+#      tppos:
+#        X:
+#        Y:
+#        Z:
+
+mina1:
+  world: Spawn
+  triggerblock: PORTAL
+  pos1:
+    X: -294
+    Y: 103
+    Z: -15508
+  pos2:
+    X: -307
+    Y: 79
+    Z: -15508
+mina2:
+  world: Spawn
+  triggerblock: PORTAL
+  pos1:
+    X: -1760
+    Y: 175
+    Z: -15025
+  pos2:
+    X: -1768
+    Y: 161
+    Z: -15025
+Spawn:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: mina
+  pos1:
+    X: -294
+    Y: 103
+    Z: -15508
+  pos2:
+    X: -307
+    Y: 79
+    Z: -15508
+mina:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: spawn
+  pos1:
+    X: -1760
+    Y: 175
+    Z: -15025
+  pos2:
+    X: -1768
+    Y: 161
+    Z: -15025
+Spawn2:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: minapvp
+  pos1:
+    X: -250
+    Y: 100
+    Z: -15551
+  pos2:
+    X: -250
+    Y: 79
+    Z: -15564
+minapvp:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: spawn2
+  pos1:
+    X: -1759
+    Y: 186
+    Z: -15039
+  pos2:
+    X: -1772
+    Y: 161
+    Z: -15039
+Spawn3:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: portal
+  pos1:
+    X: -293
+    Y: 104
+    Z: -15607
+  pos2:
+    X: -306
+    Y: 80
+    Z: -15609
+  portalArgs:
+    command:
+      '1': '# Warp portal'
+Portal:
+  world: Spawn
+  triggerblock: PORTAL
+  destination: spawn3
+  pos1:
+    X: -245
+    Y: 125
+    Z: -17291
+  pos2:
+    X: -258
+    Y: 100
+    Z: -17294
+  portalArgs:
+    command:
+      '1': '# Warp portal'
+Portal1:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: terrenos
+  pos1:
+    X: -209
+    Y: 121
+    Z: -17350
+  pos2:
+    X: -218
+    Y: 98
+    Z: -17360
+  portalArgs:
+    command:
+      '1': '# Warp'
+Portal2:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: pesca
+  pos1:
+    X: -210
+    Y: 120
+    Z: -17337
+  pos2:
+    X: -218
+    Y: 98
+    Z: -17346
+  portalArgs:
+    command:
+      '1': '# Warp'
+Portal3:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: iron
+  pos1:
+    X: -210
+    Y: 118
+    Z: -17321
+  pos2:
+    X: -218
+    Y: 98
+    Z: -17332
+  portalArgs:
+    command:
+      '1': '# Warp'
+Portal4:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: minapvp
+  pos1:
+    X: -211
+    Y: 117
+    Z: -17308
+  pos2:
+    X: -218
+    Y: 98
+    Z: -17318
+  portalArgs:
+    command:
+      '1': '# Warp'
+Portal5:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: mina
+  pos1:
+    X: -284
+    Y: 119
+    Z: -17311
+  pos2:
+    X: -292
+    Y: 98
+    Z: -17321
+  portalArgs:
+    command:
+      '1': '# Warp'
+Spaw5:
+  world: Spawn
+  triggerblock: STATIONARY_WATER
+  destination: arena
+  pos1:
+    X: -350
+    Y: 111
+    Z: -15552
+  pos2:
+    X: -353
+    Y: 79
+    Z: -15566
+  portalArgs:
+    command:
+      '1': '# hey#'

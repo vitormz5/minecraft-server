@@ -1,0 +1,72 @@
+menu-settings:
+
+  name: '&8Kits'
+
+  rows: 3
+
+  type: CHEST
+
+  command: 'kit;kits'
+
+
+  auto-refresh: 5
+
+  open-action: ''
+
+  open-with-item:
+    id: wool:1
+    left-click: false
+    right-click: true
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+1:
+  LEFT-CLICK-COMMAND: 'open:KitsBasicos.yml'
+  RIGHT-CLICK-COMMAND: 'open:kitsbasicos.yml'
+  NAME: '&aKits Membros'
+  LORE:
+    - '&fAcesse essa categoria para'
+    - '&fcoletar os kits básicos do'
+    - '&fservidor, disponíveis para'
+    - '&ftodos os jogadores.'
+    - ''
+    - '&aClique para acessar.'
+  ID: 285
+  SLOT: 11
+  KEEP-OPEN: true
+2:
+  LEFT-CLICK-COMMAND: 'open:kitsvips.yml'
+  RIGHT-CLICK-COMMAND: 'open:kitsvips.yml'
+  NAME: '&bKits VIPs'
+  LORE:
+    - '&fAcesse essa categoria para'
+    - '&fpegar os kits VIPs.'
+    - ''
+    - '&7Adquira o seu &eVIP &7acessando:'
+    - '&aloja.hyraxmc.net'
+    - ''
+    - '&bClique para acessar.'
+  ID: 399
+  SLOT: 13
+  KEEP-OPEN: true
+3:
+  LEFT-CLICK-COMMAND: 'shop'
+  RIGHT-CLICK-COMMAND: 'shop'
+  NAME: '&eLoja de Cash'
+  LORE:
+    - '&fAcesse a loja de cash para'
+    - '&fadquirir itens especiais.'
+    - ''
+    - '&7Adquira o seu &6CASH &7acessando:'
+    - '&aloja.hyraxmc.net'
+    - ''
+    - '&eClique para acessar.'
+  ID: 385
+  SLOT: 15
+  KEEP-OPEN: true

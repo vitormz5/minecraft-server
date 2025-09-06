@@ -1,0 +1,168 @@
+menu-settings:
+  name: '&8Menu de Ajuda'
+  rows: 6
+  type: CHEST
+  command: 'ajuda; help; iniciante; tutorial'
+  auto-refresh: 5
+  open-action: ''
+1:
+  NAME: '&aMineração &7(/mina)'
+  LORE:
+    - '&fO começo da sua jornada no'
+    - '&fservidor é aqui.'
+    - ''
+    - '&fNa mina você ganha dinheiro e gemas!'
+  ID: 278
+  KEEP-OPEN: true
+  SLOT: 11
+2:
+  NAME: '&aFarm &7(/farm)'
+  LORE:
+    - '&fEm nossa &6farm &fvocê consegue'
+    - '&ecash &fque servem para evoluir'
+    - '&fa sua matadora de bosses.'
+  ID: 296
+  KEEP-OPEN: true
+  SLOT: 12
+3:
+  NAME: '&aPesca &7(/pesca)'
+  LORE:
+    - '&fA nossa pesca é uma fonte de'
+    - '&fdiversas recompensas.'
+    - ''
+    - '&fLimite de contas: &a8'
+  ID: 346
+  KEEP-OPEN: true
+  SLOT: 13
+4:
+  NAME: '&aMatadoras'
+  LORE:
+    - '&fAs &4matadoras &fservem para matar'
+    - '&fos bosses, para evoluir-la você'
+    - '&fdeve farmar &6cash &fna farm.'
+  ID: 268
+  KEEP-OPEN: true
+  SLOT: 14
+6:
+  NAME: '&aChaves &7(/crates)'
+  LORE:
+    - '&fAo abrir chaves você pode conseguir'
+    - '&fdiversas recompensas incríveis.'
+    - ''
+    - '&fAs chaves são conseguidas minerando!'
+  ID: 131
+  KEEP-OPEN: true
+  SLOT: 15
+7:
+  NAME: '&aNíveis &7(/niveis)'
+  LORE:
+    - '&fTemos diversos níveis em nosso'
+    - '&fservidor e você pode upar eles'
+    - '&fconforme joga no servidor.'
+    - ''
+    - '&fA cada 5 níveis você recebe recompensas!'
+  ID: 399
+  KEEP-OPEN: true
+  SLOT: 20
+8:
+  NAME: '&aSpawners &7(/spawners)'
+  LORE:
+    - '&fSpawners são uma das partes mais importantes'
+    - '&fse não a mais importante do servidor.'
+    - ''
+    - '&fCom os spawners você ganha &adinheiro&f.'
+    - ''
+    - '&fLembre-se que quanto mais &blimite &fmais'
+    - '&fspawners você pode comprar de uma vez.'
+  ID: 52
+  KEEP-OPEN: true
+  SLOT: 21
+9:
+  NAME: '&aBosses &7(/bosses)'
+  LORE:
+    - '&fAo matar bosses você ganha diversas'
+    - '&frecompensas maravilhosas.'
+    - ''
+    - '&fNão se esqueca de melhorar a sua matadora!'
+  ID: 383
+  DATA-VALUE: 54
+  KEEP-OPEN: true
+  SLOT: 22
+111:
+  NAME: '&aTerrenos &7(/plot)'
+  LORE:
+    - '&fOs terrenos é onde você pode colocar suas'
+    - '&fmáquinas, spawners e derrotar bosses.'
+    - ''
+    - '&fPara adquirir um plot use: &a/plot auto'
+  ID: 2
+  KEEP-OPEN: true
+  SLOT: 23
+131:
+  NAME: '&aEspadas Farm &7(/espadas)'
+  LORE:
+    - '&fAs espadas farm são usadas para'
+    - '&faumentar a quantia de drops.'
+    - ''
+    - '&fPara melhorar a espada farm é preciso'
+    - '&fde cash conseguido nas máquinas.'
+  ID: 276
+  KEEP-OPEN: true
+  SLOT: 29
+171:
+  NAME: '&aGemas'
+  LORE:
+    - '&fAs gemas são conseguidas enquanto você'
+    - '&fmata os mobs dos spawners e usa para'
+    - '&fevoluir de nivel para liberar recompensas.'
+    - ''
+    - '&fVeja suas gemas usando: &d/gemas'
+  ID: 351
+  DATA-VALUE: 13
+  KEEP-OPEN: true
+  SLOT: 24
+11:
+  NAME: '&c-/-'
+  ID: 166
+  KEEP-OPEN: true
+  SLOT: 30
+12:
+  NAME: '&c-/-'
+  ID: 166
+  KEEP-OPEN: true
+  SLOT: 31
+13:
+  NAME: '&c-/-'
+  ID: 166
+  KEEP-OPEN: true
+  SLOT: 32
+14:
+  NAME: '&c-/-'
+  ID: 166
+  KEEP-OPEN: true
+  SLOT: 33
+16:
+  NAME: '&c-/-'
+  ID: 166
+  KEEP-OPEN: true
+  SLOT: 38
+17:
+  NAME: '&c-/-'
+  ID: 166
+  KEEP-OPEN: true
+  SLOT: 39
+18:
+  NAME: '&c-/-'
+  ID: 166
+  KEEP-OPEN: true
+  SLOT: 40
+19:
+  NAME: '&c-/-'
+  ID: 166
+  KEEP-OPEN: true
+  SLOT: 41
+20:
+  NAME: '&c-/-'
+  ID: 166
+  KEEP-OPEN: true
+  SLOT: 42

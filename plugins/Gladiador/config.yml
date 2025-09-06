@@ -1,0 +1,41 @@
+# ======= Gladiador - Config =======
+arena:
+  world: Glads
+  center:
+    x: 4.354350427122743
+    y: 13.0
+    z: 0.24388590245987898
+  initial-size: 200.0
+  final-size: 8.0
+  step-size: 16.0
+  interval-seconds: 150
+  warning-distance: 5
+  warning-time: 5
+  damage-buffer: 0.0
+  damage-amount: 1.2
+messages:
+  prefix: '&9&lGLAD &7» '
+  starting: '&aEvento iniciado! Borda: &f{size}x{size} &7em &f{world} &7no centro
+    &f({x}, {z})'
+  shrinking: '&6▮ &FBorda reduzindo, ela da muito dano! &cNão fique dentro!.'
+  final-reached: '&cTamanho final &f{size}x{size} &calcançado! Preparem-se para o
+    combate final!'
+  already-running: '&cO evento já está em andamento.'
+  not-running: '&cNão há evento em andamento.'
+  started: '&aEvento iniciado.'
+  stopped: '&cEvento parado.'
+  setcenter: '&aCentro da arena definido para &f{world} &aem &f({x}, {y}, {z}).'
+  setinitial: '&aTamanho inicial definido para &f{size}.'
+  setfinal: '&aTamanho final definido para &f{size}.'
+  setinterval: '&aIntervalo definido para &f{seconds}s.'
+  setstep: '&aRedução por ciclo definida para &f{size}.'
+  status:
+  - '&7Status do Gladiador:'
+  - '&7• Mundo: &f{world}'
+  - '&7• Centro: &f({x}, {y}, {z})'
+  - '&7• Tamanho atual: &f{current}'
+  - '&7• Tamanho final: &f{final}'
+  - '&7• Intervalo: &f{interval}s'
+  - '&7• Passo: &f{step}'
+  - '&7• Rodando: &f{running}'
+teleport: {}

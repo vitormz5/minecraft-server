@@ -1,0 +1,43 @@
+luckyblocks:
+  normal:
+    name: "&eLuckyblock normal"
+    material: "366d6c19e4f5051882851a4aead79f0f1f38aa689719b6b330317ea2b8b0e500" # Material que ficará girando no ar (Pode ser uma head BASE64)
+    nothingChance: 30.0 # Chance de não ganhar nada
+    rewards:
+      reco1:
+        chance: 70.0
+        name: "&bDiamante"
+        commands: [ "give {player} diamond 1" ]
+  comum:
+    name: "&7Luckyblock comum"
+    material: "366d6c19e4f5051882851a4aead79f0f1f38aa689719b6b330317ea2b8b0e500" # Material que ficará girando no ar (Pode ser uma head BASE64)
+    nothingChance: 30.0 # Chance de não ganhar nada
+    rewards:
+      reco1:
+        chance: 70.0
+        name: "&bDiamante"
+        commands: [ "give {player} diamond 1" ]
+  rara:
+    name: "&bLuckyblock rara"
+    material: "366d6c19e4f5051882851a4aead79f0f1f38aa689719b6b330317ea2b8b0e500" # Material que ficará girando no ar (Pode ser uma head BASE64)
+    nothingChance: 30.0 # Chance de não ganhar nada
+    rewards:
+      reco1:
+        chance: 70.0
+        name: "&bDiamante"
+        commands: [ "give {player} diamond 1" ]
+  lendaria:
+    name: "&aLuckyblock Lendária"
+    material: "366d6c19e4f5051882851a4aead79f0f1f38aa689719b6b330317ea2b8b0e500" # Material que ficará girando no ar (Pode ser uma head BASE64)
+    nothingChance: 30.0 # Chance de não ganhar nada
+    rewards:
+      reco1:
+        chance: 70.0
+        name: "&bDiamante"
+        commands: [ "give {player} diamond 1" ]
+
+messages:
+  string:
+    noPerm: "&cSem permissão"
+    noReward: "&cVocê ganhou nada :c" # Disponível placeholder {luckyblock}
+    wonReward: "&aVocê ganhou &f{reward} &ana {luckyblock}&a."

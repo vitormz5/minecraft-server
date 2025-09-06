@@ -1,0 +1,1508 @@
+Caixas:
+  simples:
+    Nome: "&aCaixa Misteriosa"
+    Glow: false
+    ID: 54
+    Lore:
+      - "&fTipo: &eSimples"
+    Itens:
+      carvão:
+        Material: 173
+        Data: 0
+        Chance: 1
+        Quantia: 8
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      lapislazuli:
+        Material: 22
+        Data: 0
+        Chance: 1
+        Quantia: 8
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      redstone:
+        Material: 152
+        Data: 0
+        Chance: 1
+        Quantia: 8
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      ferro:
+        Material: 42
+        Data: 0
+        Chance: 1
+        Quantia: 8
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      ouro:
+        Material: 41
+        Data: 0
+        Chance: 1
+        Quantia: 8
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      diamante:
+        Material: 57
+        Data: 0
+        Chance: 1
+        Quantia: 8
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      esmeralda:
+        Material: 133
+        Data: 0
+        Chance: 1
+        Quantia: 8
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      capacete:
+        Material: 310
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      peitoral:
+        Material: 311
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      calca:
+        Material: 312
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      bota:
+        Material: 313
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      espadanormal:
+        Material: 276
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DAMAGE_ALL: 5
+          DURABILITY: 3
+          FIRE_ASPECT: 2
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      picaretanormal:
+        Material: 278
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DIG_SPEED: 6
+          DURABILITY: 3
+          LOOT_BONUS_BLOCKS: 3
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      machadonormal:
+        Material: 279
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DIG_SPEED: 5
+          DURABILITY: 3
+          LOOT_BONUS_BLOCKS: 3
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      capiroto:
+        Material: 322
+        Data: 1
+        Chance: 3
+        Quantia: 16
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: true
+      armadilha:
+        Material: 332
+        Data: 0
+        Chance: 10
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&fArmadilha"
+        Lore: "&7Por 10 segundos este item irá criar uma armadilha de teias com um raio de 3x3 no chão."
+        Raridade: "null"
+        Comando: "especial $player trap 3"
+        Glow: true
+      raiomestre:
+        Material: 369
+        Data: 0
+        Chance: 10
+        Quantia: 2
+        Encantamentos: "null"
+        Nome: "&6Raio Mestre"
+        Lore: "&7Ao usar este item, um raio irá cair onde você estiver olhando"
+        Raridade: "null"
+        Comando: "especial $player masterlightning 2"
+        Glow: true
+      lancador:
+        Material: 401
+        Data: 0
+        Chance: 4
+        Quantia: 8
+        Encantamentos: "null"
+        Nome: "&eLançador"
+        Lore: "&7Use este item para ser lançado 60 blocos para cima."
+        Raridade: "null"
+        Comando: "especial $player launcher 8"
+        Glow: true
+      poderinsta:
+        Material: 339
+        Data: 0
+        Chance: 3
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&ePoder instantâneo"
+        Lore: "&7Use este item para ganhar +1 ponto em seu poder atual"
+        Raridade: "null"
+        Comando: "especial $player instantpower 2"
+        Glow: true
+      resetkdr:
+        Material: 402
+        Data: 0
+        Chance: 20
+        Quantia: 2
+        Encantamentos: "null"
+        Nome: "&eReset KDR"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "especial $player resetkdr 2"
+        Glow: false
+  avancada:
+    Nome: "&aCaixa Misteriosa"
+    Glow: false
+    ID: 130
+    Lore:
+      - "&fTipo: &5Avançada"
+    Itens:
+      carvão:
+        Material: 173
+        Data: 0
+        Chance: 1
+        Quantia: 16
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      lapislazuli:
+        Material: 22
+        Data: 0
+        Chance: 1
+        Quantia: 16
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      redstone:
+        Material: 152
+        Data: 0
+        Chance: 1
+        Quantia: 16
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      ferro:
+        Material: 42
+        Data: 0
+        Chance: 1
+        Quantia: 16
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      ouro:
+        Material: 41
+        Data: 0
+        Chance: 1
+        Quantia: 16
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      diamante:
+        Material: 57
+        Data: 0
+        Chance: 1
+        Quantia: 16
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      esmeralda:
+        Material: 133
+        Data: 0
+        Chance: 1
+        Quantia: 16
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      capacete:
+        Material: 310
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 4
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      peitoral:
+        Material: 311
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 4
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      calca:
+        Material: 312
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 4
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      bota:
+        Material: 313
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 4
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      espadanormal:
+        Material: 276
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DAMAGE_ALL: 5
+          DURABILITY: 3
+          FIRE_ASPECT: 2
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      picaretanormal:
+        Material: 278
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DIG_SPEED: 6
+          DURABILITY: 3
+          LOOT_BONUS_BLOCKS: 3
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      machadonormal:
+        Material: 279
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DIG_SPEED: 5
+          DURABILITY: 3
+          LOOT_BONUS_BLOCKS: 3
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      capiroto:
+        Material: 322
+        Data: 1
+        Chance: 3
+        Quantia: 32
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: true
+      armadilha:
+        Material: 332
+        Data: 0
+        Chance: 10
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&fArmadilha"
+        Lore: "&7Por 10 segundos este item irá criar uma armadilha de teias com um raio de 3x3 no chão."
+        Raridade: "avancada-raro"
+        Comando: "especial $player trap 3"
+        Glow: true
+      raiomestre:
+        Material: 369
+        Data: 0
+        Chance: 10
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&6Raio Mestre"
+        Lore: "&7Ao usar este item, um raio irá cair onde você estiver olhando"
+        Raridade: "avancada-raro"
+        Comando: "especial $player masterlightning 1"
+        Glow: true
+      lancador:
+        Material: 401
+        Data: 0
+        Chance: 4
+        Quantia: 8
+        Encantamentos: "null"
+        Nome: "&eLançador"
+        Lore: "&7Use este item para ser lançado 60 blocos para cima."
+        Raridade: "avancada-epico"
+        Comando: "especial $player launcher 8"
+        Glow: true
+      poderinsta:
+        Material: 339
+        Data: 0
+        Chance: 3
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&ePoder instantâneo"
+        Lore: "&7Use este item para ganhar +1 ponto em seu poder atual"
+        Raridade: "avancada-raro"
+        Comando: "especial $player instantpower 3"
+        Glow: true
+      podermax:
+        Material: 399
+        Data: 0
+        Chance: 3
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&ePoder Máximo"
+        Lore: "&7Use este item para ganhar +1 ponto em seu poder máximo"
+        Raridade: "avancada-lendario"
+        Comando: "especial $player maxpower 1"
+        Glow: true
+      membromax:
+        Material: 347
+        Data: 0
+        Chance: 3
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eMembro Máximo"
+        Lore: "&7Use este item para ganhar +1 vaga em sua facção!"
+        Raridade: "avancada-lendario"
+        Comando: "especial $player maxmember 1"
+        Glow: true
+      resetkdr:
+        Material: 402
+        Data: 0
+        Chance: 20
+        Quantia: 2
+        Encantamentos: "null"
+        Nome: "&eReset KDR"
+        Lore: "null"
+        Raridade: "avancada-raro"
+        Comando: "especial $player resetkdr 2"
+        Glow: false
+      booster:
+        Material: 384
+        Data: 0
+        Chance: 2
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&2Booster de Experiência"
+        Lore: "&7Receba &f1 hora &7de &fDuplo XP &7em qualquer habilidade!"
+        Raridade: "avancada-raro"
+        Comando: "givebooster $player 1"
+        Glow: true
+      creeper:
+        Material: 383
+        Data: 50
+        Chance: 5
+        Quantia: 2
+        Encantamentos: "null"
+        Nome: "&2Creeper"
+        Lore: "&7Coloque este creeper no chão e exploda-ó com um isqueiro para causar danos."
+        Raridade: "avancada-epico"
+        Comando: "null"
+        Glow: false
+  suprema:
+    Nome: "&aCaixa Misteriosa"
+    Glow: false
+    ID: 123
+    Lore:
+      - "&fTipo: &cSuprema"
+    Itens:
+      carvão:
+        Material: 173
+        Data: 0
+        Chance: 1
+        Quantia: 32
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      lapislazuli:
+        Material: 22
+        Data: 0
+        Chance: 1
+        Quantia: 32
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      redstone:
+        Material: 152
+        Data: 0
+        Chance: 1
+        Quantia: 32
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      ferro:
+        Material: 42
+        Data: 0
+        Chance: 1
+        Quantia: 32
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      ouro:
+        Material: 41
+        Data: 0
+        Chance: 1
+        Quantia: 32
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      diamante:
+        Material: 57
+        Data: 0
+        Chance: 1
+        Quantia: 32
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      esmeralda:
+        Material: 133
+        Data: 0
+        Chance: 1
+        Quantia: 32
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      capacete:
+        Material: 310
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 5
+          DURABILITY: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      peitoral:
+        Material: 311
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 5
+          DURABILITY: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      calca:
+        Material: 312
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 5
+          DURABILITY: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      bota:
+        Material: 313
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 5
+          DURABILITY: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      espadanormal:
+        Material: 276
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DAMAGE_ALL: 6
+          DURABILITY: 3
+          FIRE_ASPECT: 2
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      picaretanormal:
+        Material: 278
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DIG_SPEED: 6
+          DURABILITY: 3
+          LOOT_BONUS_BLOCKS: 4
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      machadonormal:
+        Material: 279
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DIG_SPEED: 5
+          DURABILITY: 3
+          LOOT_BONUS_BLOCKS: 4
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      capiroto:
+        Material: 322
+        Data: 1
+        Chance: 3
+        Quantia: 64
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: true
+      armadilha:
+        Material: 332
+        Data: 0
+        Chance: 10
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&fArmadilha"
+        Lore: "&7Por 10 segundos este item irá criar uma armadilha de teias com um raio de 3x3 no chão."
+        Raridade: "suprema-raro"
+        Comando: "especial $player trap 3"
+        Glow: true
+      raiomestre:
+        Material: 369
+        Data: 0
+        Chance: 10
+        Quantia: 2
+        Encantamentos: "null"
+        Nome: "&6Raio Mestre"
+        Lore: "&7Ao usar este item, um raio irá cair onde você estiver olhando"
+        Raridade: "suprema-raro"
+        Comando: "especial $player masterlightning 2"
+        Glow: true
+      lancador:
+        Material: 401
+        Data: 0
+        Chance: 4
+        Quantia: 16
+        Encantamentos: "null"
+        Nome: "&eLançador"
+        Lore: "&7Use este item para ser lançado 60 blocos para cima."
+        Raridade: "suprema-epico"
+        Comando: "especial $player launcher 16"
+        Glow: true
+      poderinsta:
+        Material: 339
+        Data: 0
+        Chance: 3
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&ePoder instantâneo"
+        Lore: "&7Use este item para ganhar +1 ponto em seu poder atual"
+        Raridade: "suprema-raro"
+        Comando: "especial $player instantpower 3"
+        Glow: true
+      podermax:
+        Material: 399
+        Data: 0
+        Chance: 3
+        Quantia: 2
+        Encantamentos: "null"
+        Nome: "&ePoder Máximo"
+        Lore: "&7Use este item para ganhar +1 ponto em seu poder máximo"
+        Raridade: "suprema-lendario"
+        Comando: "especial $player maxpower 2"
+        Glow: true
+      membromax:
+        Material: 347
+        Data: 0
+        Chance: 3
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eMembro Máximo"
+        Lore: "&7Use este item para ganhar +1 vaga em sua facção!"
+        Raridade: "suprema-lendario"
+        Comando: "especial $player maxmember 1"
+        Glow: true
+      resetkdr:
+        Material: 402
+        Data: 0
+        Chance: 7
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eReset KDR"
+        Lore: "null"
+        Raridade: "suprema-raro"
+        Comando: "especial $player resetkdr 1"
+        Glow: false
+      booster:
+        Material: 384
+        Data: 0
+        Chance: 2
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&2Booster de Experiência"
+        Lore: "&7Receba &f1 hora &7de &fDuplo XP &7em qualquer habilidade!"
+        Raridade: "suprema-raro"
+        Comando: "givebooster $player 1"
+        Glow: false
+      creeper:
+        Material: 383
+        Data: 50
+        Chance: 5
+        Quantia: 2
+        Encantamentos: "null"
+        Nome: "&2Creeper"
+        Lore: "&7Coloque este creeper no chão e acenda ele com um isqueiro para causar danos."
+        Raridade: "suprema-epico"
+        Comando: "null"
+        Glow: false
+      super-creeper:
+        Material: 383
+        Data: 50
+        Chance: 5
+        Quantia: 2
+        Encantamentos: "null"
+        Nome: "&2Super Creeper"
+        Lore: "&7Coloque este Super Creeper no chão e acenda ele com um isqueiro para causar danos."
+        Raridade: "suprema-lendario"
+        Comando: "especial $player super-creeper-egg 2"
+        Glow: true
+      silktouch:
+        Material: 278
+        Data: 0
+        Chance: 5
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eToque Bruto I"
+        Lore: "&7Utilize essa picareta para quebrar Bedrocks!"
+        Raridade: "suprema-lendario"
+        Comando: "especial $player pickaxe 1"
+        Glow: false
+  furth:
+    Nome: "&aCaixa Misteriosa"
+    Glow: false
+    ID: 385
+    Lore:
+      - "&fTipo: &5Furth"
+    Itens:
+      carvão:
+        Material: 173
+        Data: 0
+        Chance: 1
+        Quantia: 48
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      lapislazuli:
+        Material: 22
+        Data: 0
+        Chance: 1
+        Quantia: 48
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      redstone:
+        Material: 152
+        Data: 0
+        Chance: 1
+        Quantia: 48
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      ferro:
+        Material: 42
+        Data: 0
+        Chance: 1
+        Quantia: 48
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      ouro:
+        Material: 41
+        Data: 0
+        Chance: 1
+        Quantia: 48
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      diamante:
+        Material: 57
+        Data: 0
+        Chance: 1
+        Quantia: 48
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      esmeralda:
+        Material: 133
+        Data: 0
+        Chance: 1
+        Quantia: 48
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      capacete:
+        Material: 310
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 6
+          DURABILITY: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      peitoral:
+        Material: 311
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 6
+          DURABILITY: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      calca:
+        Material: 312
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 6
+          DURABILITY: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      bota:
+        Material: 313
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          PROTECTION_ENVIRONMENTAL: 6
+          DURABILITY: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      espadanormal:
+        Material: 276
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DAMAGE_ALL: 7
+          DURABILITY: 3
+          FIRE_ASPECT: 2
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      picaretanormal:
+        Material: 278
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DIG_SPEED: 7
+          DURABILITY: 3
+          LOOT_BONUS_BLOCKS: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      machadonormal:
+        Material: 279
+        Data: 0
+        Chance: 4
+        Quantia: 1
+        Encantamentos:
+          DIG_SPEED: 6
+          DURABILITY: 3
+          LOOT_BONUS_BLOCKS: 5
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: false
+      capiroto:
+        Material: 322
+        Data: 1
+        Chance: 3
+        Quantia: 64
+        Encantamentos: "null"
+        Nome: "null"
+        Lore: "null"
+        Raridade: "null"
+        Comando: "null"
+        Glow: true
+      armadilha:
+        Material: 332
+        Data: 0
+        Chance: 10
+        Quantia: 5
+        Encantamentos: "null"
+        Nome: "&fArmadilha"
+        Lore: "&7Por 10 segundos este item irá criar uma armadilha de teias com um raio de 3x3 no chão."
+        Raridade: "suprema-raro"
+        Comando: "especial $player trap 5"
+        Glow: true
+      raiomestre:
+        Material: 369
+        Data: 0
+        Chance: 10
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&6Raio Mestre"
+        Lore: "&7Ao usar este item, um raio irá cair onde você estiver olhando"
+        Raridade: "suprema-raro"
+        Comando: "especial $player masterlightning 3"
+        Glow: true
+      lancador:
+        Material: 401
+        Data: 0
+        Chance: 4
+        Quantia: 20
+        Encantamentos: "null"
+        Nome: "&eLançador"
+        Lore: "&7Use este item para ser lançado 60 blocos para cima."
+        Raridade: "suprema-epico"
+        Comando: "especial $player launcher 20"
+        Glow: true
+      poderinsta:
+        Material: 339
+        Data: 0
+        Chance: 3
+        Quantia: 4
+        Encantamentos: "null"
+        Nome: "&ePoder instantâneo"
+        Lore: "&7Use este item para ganhar +1 ponto em seu poder atual"
+        Raridade: "suprema-raro"
+        Comando: "especial $player instantpower 4"
+        Glow: true
+      podermax:
+        Material: 399
+        Data: 0
+        Chance: 3
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&ePoder Máximo"
+        Lore: "&7Use este item para ganhar +1 ponto em seu poder máximo"
+        Raridade: "suprema-lendario"
+        Comando: "especial $player maxpower 3"
+        Glow: true
+      membromax:
+        Material: 347
+        Data: 0
+        Chance: 3
+        Quantia: 2
+        Encantamentos: "null"
+        Nome: "&eMembro Máximo"
+        Lore: "&7Use este item para ganhar +1 vaga em sua facção!"
+        Raridade: "suprema-lendario"
+        Comando: "especial $player maxmember 2"
+        Glow: true
+      resetkdr:
+        Material: 402
+        Data: 0
+        Chance: 5
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eReset KDR"
+        Lore: "null"
+        Raridade: "suprema-raro"
+        Comando: "especial $player resetkdr 1"
+        Glow: false
+      booster:
+        Material: 384
+        Data: 0
+        Chance: 5
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&2Booster de Experiência"
+        Lore: "&7Receba &f1 hora &7de &fDuplo XP &7em qualquer habilidade!"
+        Raridade: "suprema-raro"
+        Comando: "givebooster $player 1"
+        Glow: false
+      creeper:
+        Material: 383
+        Data: 50
+        Chance: 5
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&2Creeper"
+        Lore: "&7Coloque este creeper no chão e acenda ele com um isqueiro para causar danos."
+        Raridade: "suprema-epico"
+        Comando: "null"
+        Glow: false
+      super-creeper:
+        Material: 383
+        Data: 50
+        Chance: 5
+        Quantia: 3
+        Encantamentos: "null"
+        Nome: "&2Super Creeper"
+        Lore: "&7Coloque este Super Creeper no chão e acenda ele com um isqueiro para causar danos."
+        Raridade: "suprema-lendario"
+        Comando: "especial $player super-creeper-egg 3"
+        Glow: true
+      silktouch:
+        Material: 278
+        Data: 0
+        Chance: 10
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eToque Bruto I"
+        Lore: "&7Utilize essa picareta para quebrar Bedrocks!"
+        Raridade: "suprema-lendario"
+        Comando: "especial $player pickaxe 1"
+        Glow: false
+  beacon:
+    Nome: "&aCaixa Misteriosa"
+    Glow: false
+    ID: 138
+    Lore:
+      - "&fTipo: &bBeacon"
+    Itens:
+      1:
+        Material: 3
+        Data: 0
+        Chance: 80
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&c100% Azar."
+        Lore: ""
+        Raridade: "joias-raro"
+        Comando: "give $player dirt"
+        Glow: false
+      2:
+        Material: 402
+        Data: 0
+        Chance: 40
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Velocidade I"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Velocidade 1 1"
+        Glow: false
+      3:
+        Material: 402
+        Data: 0
+        Chance: 30
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Velocidade II"
+        Raridade: "joias-epico"
+        Comando: "givechave $player Velocidade 2 1"
+        Glow: false
+      4:
+        Material: 402
+        Data: 0
+        Chance: 20
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Velocidade III"
+        Raridade: "joias-raro"
+        Comando: "givechave $player Velocidade 3 1"
+        Glow: false
+      5:
+        Material: 402
+        Data: 0
+        Chance: 2
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Força I"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Forca 1 1"
+        Glow: false
+      6:
+        Material: 402
+        Data: 0
+        Chance: 1
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Força II"
+        Raridade: "joias-epico"
+        Comando: "givechave $player Forca 2 1"
+        Glow: false
+      7:
+        Material: 402
+        Data: 0
+        Chance: 40
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Regeneração I"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Regeneracao 1 1"
+        Glow: false
+      8:
+        Material: 402
+        Data: 0
+        Chance: 30
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Regeneração II"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Regeneracao 2 1"
+        Glow: false
+      9:
+        Material: 402
+        Data: 0
+        Chance: 40
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Resistência I"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Resistencia 1 1"
+        Glow: false
+      10:
+        Material: 402
+        Data: 0
+        Chance: 30
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Resistência II"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Resistencia 2 1"
+        Glow: false
+      11:
+        Material: 402
+        Data: 0
+        Chance: 40
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Pressa I"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Pressa 1 1"
+        Glow: false
+      12:
+        Material: 402
+        Data: 0
+        Chance: 30
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Pressa II"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Pressa 2 1"
+        Glow: false
+      13:
+        Material: 402
+        Data: 0
+        Chance: 20
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Pressa III"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Pressa 3 1"
+        Glow: false
+      14:
+        Material: 402
+        Data: 0
+        Chance: 10
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Pressa IV"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Pressa 4 1"
+        Glow: false
+      15:
+        Material: 402
+        Data: 0
+        Chance: 40
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Absorção I"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Absorcao 1 1"
+        Glow: false
+      16:
+        Material: 402
+        Data: 0
+        Chance: 30
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Absorção II"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Absorcao 2 1"
+        Glow: false
+      17:
+        Material: 402
+        Data: 0
+        Chance: 40
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Super Pulo I"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Superpulo 1 1"
+        Glow: false
+      18:
+        Material: 402
+        Data: 0
+        Chance: 30
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Regeneração I"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Superpulo 2 1"
+        Glow: false
+      19:
+        Material: 402
+        Data: 0
+        Chance: 20
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Super Pulo III"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Superpulo 3 1"
+        Glow: false
+      20:
+        Material: 402
+        Data: 0
+        Chance: 10
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Super Pulo IV"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Superpulo 4 1"
+        Glow: false
+      21:
+        Material: 402
+        Data: 0
+        Chance: 1
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Raio de Funcionamento"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Raio 1 1"
+        Glow: false
+      23:
+        Material: 402
+        Data: 0
+        Chance: 1
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Restringir Efeito"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Restringir 1 1"
+        Glow: false
+      24:
+        Material: 402
+        Data: 0
+        Chance: 2
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eChave de Ativação"
+        Lore: "&fTipo: &7Múltiplos Efeitos"
+        Raridade: "joias-lendario"
+        Comando: "givechave $player Multiplos 1 1"
+        Glow: false
+      25:
+        Material: 138
+        Data: 0
+        Chance: 1
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&bBeacon"
+        Lore: "&7Utilizado para receber efeitos."
+        Raridade: "joias-lendario"
+        Comando: "givebeacon $player false 1"
+        Glow: false
+  joias:
+    Nome: "&aCaixa Misteriosa"
+    Glow: false
+    ID: 416
+    Lore:
+      - "&fTipo: &9Jóias"
+    Itens:
+      alma:
+        Material: 351
+        Data: 14
+        Chance: 4
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&6Joia da alma"
+        Lore: "&7+ Receba regeneração 3 por tempo infinito."
+        Raridade: "joias-raro"
+        Comando: "givejewel $player soul 1"
+        Glow: false
+      espaco:
+        Material: 351
+        Data: 4
+        Chance: 8
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&1Joia do espaço"
+        Lore: "&7+ Receba velocidade 2 por tempo infinito."
+        Raridade: "joias-lendario"
+        Comando: "givejewel $player space 1"
+        Glow: false
+      mente:
+        Material: 351
+        Data: 11
+        Chance: 10
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&1Joia da mente"
+        Lore: "&7+ Receba pressa 2 por tempo infinito."
+        Raridade: "joias-epico"
+        Comando: "givejewel $player mind 1"
+        Glow: false
+      poder:
+        Material: 351
+        Data: 5
+        Chance: 11
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&5Joia do poder"
+        Lore: "&7+ Receba resistencia 2 por tempo infinito."
+        Raridade: "joias-raro"
+        Comando: "givejewel $player power 1"
+        Glow: false
+      realidade:
+        Material: 331
+        Data: 0
+        Chance: 8
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&cJoia da realidade"
+        Lore: "&7+ Receba força 2 por tempo infinito."
+        Raridade: "joias-lendario"
+        Comando: "givejewel $player reality 1"
+        Glow: false
+      tempo:
+        Material: 388
+        Data: 0
+        Chance: 13
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&aJoia do tempo"
+        Lore: "&7+ Receba superpulo 2 por tempo infinito."
+        Raridade: "joias-epico"
+        Comando: "givejewel $player time 1"
+        Glow: false
+      ativador:
+        Material: 19
+        Data: 0
+        Chance: 15
+        Quantia: 1
+        Encantamentos: "null"
+        Nome: "&eAtivador de Manopla"
+        Lore: "&7Use isto para ativar sua /manopla"
+        Raridade: "joias-lendario"
+        Comando: "giveactivator $player 1"
+        Glow: false

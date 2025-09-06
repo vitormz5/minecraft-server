@@ -1,0 +1,38 @@
+options:
+  tempban: false
+  tempbancmd: tempban %player 1 day Banido pelo AntiCheat
+  prefix: '&4'
+perms:
+  recive: darkantihax.recive
+  silent: darkantihax.silent
+  cancelBan: darkantihax.cancel
+probability:
+  '1': TALVEZ
+  '2': PROVAVELMENTE
+  '3': DEFINITIVAMENTE
+msg:
+  tempban: O jogador %player vai ser temporariamente banido em 30 segundos. Use /cancelBan %player para cancelar!
+  tempbanCancelled: TempBan cancelado!
+  taskNotFound: "Task para esse jogador n\xc3\u0192o encontrada!"
+  receiving: "Agora voc\xc3\xaa est\xc3\xa1 recebendo alertas!"
+  notReceiving: "Agora voc\xc3\xaa n\xc3\xa3o est\xc3\xa1 recebendo mais alertas!"
+  Macro: "%player (%probability) est\xc3\xa1 usando macro"
+  AutoSoup: "%player (%probability) est\xc3\xa1 usando Auto-Soup"
+  Fly: "%player (%probability) est\xc3\xa1 se movendo rapidamente"
+  FastClick: "%player est\xc3\xa1 atacando muito rapido (%quant clicks/s)"
+Macro:
+  ativo: true
+  maxAlerts: 30
+  '1': 20
+  '2': 30
+  '3': 40
+AutoSoup:
+  ativo: true
+  maxAlerts: 30
+Fly:
+  ativo: true
+  maxAlerts: 30
+FastClick:
+  ativo: true
+  maxAlerts: 30
+  alert: 20

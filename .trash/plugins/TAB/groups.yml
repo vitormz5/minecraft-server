@@ -1,0 +1,95 @@
+diretor:
+  abovename: '&6&lDIRETOR'
+  tabprefix: "&6&lDIRETOR&f "
+  tagprefix: '&6&l✰&f ' 
+gerente:
+  abovename: '&4&lGERENTE'
+  tabprefix: '&4&lGERENTE&f '
+  tagprefix: '&4&l✰&f '
+admin:
+  abovename: '&c&lADMIN'
+  tabprefix: '&c&lADMIN&f '
+  tagprefix: '&c&l✰&f ' 
+moderador:
+  abovename: '&2&lMODERADOR'
+  tabprefix: '&2&lMODERADOR&f '
+  tagprefix: '&2&l✰&f ' 
+suporte:
+  abovename: '&e&lSUPORTE'
+  tabprefix: '&e&lSUPORTE&f '
+  tagprefix: '&e&l✰&f ' 
+  tabsuffix: ' &7[%yclans_formatted_tag%]'
+investidor:
+  abovename: '&6&lINVESTIDOR'
+  tabprefix: '&6&lINVESTIDOR&f '
+  tagprefix: '&6&l✰&f ' 
+  tabsuffix: ' &7[%yclans_formatted_tag%]'
+youtuber:
+  abovename: '&c&lYOUTUBER'
+  tabprefix: '&c&lYOUTUBER&f '
+  tagprefix: '&c&l✰&f ' 
+  tabsuffix: ' &7[%yclans_formatted_tag%]'
+esmeralda:
+  abovename: '&a&lESMERALDA'
+  tabprefix: '&a&lESMERALDA&f '
+  tagprefix: '&a&l✰&f ' 
+  tabsuffix: ' &7[%yclans_formatted_tag%]'
+rubi:
+  abovename: '&c&lRUBI'
+  tabprefix: '&c&lRUBI&f '
+  tagprefix: '&c&l✰&f ' 
+  tabsuffix: ' &7[%yclans_formatted_tag%]'
+safira:
+  abovename: '&9&lSAFIRA'
+  tabprefix: '&9&lSAFIRA&f '
+  tagprefix: '&9&l✰&f ' 
+  tabsuffix: ' &7[%yclans_formatted_tag%]'
+ametista:
+  abovename: '&d&lAMETISTA'
+  tabprefix: '&d&lAMETISTA&f '
+  tagprefix: '&d&l✰&f ' 
+  tabsuffix: ' &7[%yclans_formatted_tag%]'
+default:
+  abovename: '&7&lMEMBRO'
+  tabprefix: '&7&lMEMBRO&f '
+  tagprefix: '&7&l✰&f ' 
+  tabsuffix: ' &7[%yclans_formatted_tag%]'
+
+per-world:
+  caverna:
+    diretor:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&6&lDIRETOR&f "
+    gerente:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&4&lGERENTE&f "
+    admin:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&c&lADMIN&f "
+    moderador:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&2&lMODERADOR&f "
+    suporte:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&e&lSUPORTE&f "
+    investidor:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&6&lINVESTIDOR&f "
+    youtuber:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&c&lYOUTUBER&f "
+    esmeralda:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&a&lESMERALDA&f "
+    rubi:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&c&lRUBI&f "
+    safira:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&9&lSAFIRA&f "
+    ametista:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&d&lAMETISTA&f "
+    default:
+      abovename: "&4&lPVP: %zenith-cave_player_pvp%"
+      tagprefix: "&7&lMEMBRO&f "

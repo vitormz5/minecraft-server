@@ -1,0 +1,92 @@
+chat:
+  syntax: '&cUse: /{command} {syntax}'
+  target: '&cJogador {player} não encontrado.'
+  number: '&cO argumento não é um número.'
+  permission: '&cVocê não tem permissão para fazer isto.'
+  console: '&cApenas jogadores in-game podem realizar esta ação.'
+  cancelled: '&cVocê cancelou a ação.'
+  reload: '&aConfigurações recarregadas com sucesso.'
+  help: |
+
+    &aRank comandos:
+
+    &a» /rankup
+    &a» /rank
+    &a» /rank <player>
+    &a» /rank top
+    &a» /ranks
+    &a» /prestigio
+
+  yourself: '&cVocê não pode realizar esta ação à si mesmo.'
+  last-rank: '&cVocê já está no último rank.'
+  last-prestige: '&cVocê já está no último prestígio.'
+  no-balance: '&cVocê não tem {provider_display} suficiente ({need}) para isto.'
+  head-got: ''
+  coin-help: |
+
+    &d• &7/gemas
+    &d• &7/gemas <player>
+    &d• &7/gemas enviar <player> <quantia>
+    &d• &7/gemas give <player/all> <quantia>
+    &d• &7/gemas add <player> <quantia>
+    &d• &7/gemas set <player> <quantia>
+    &d• &7/gemas remove <player> <quantia>
+
+  head-help: |
+  player-info: |
+
+    &aInformações de {player}:
+
+    &7 Rank: &a{tag}
+    &7 Próximo: &a{next_tag}
+
+    &7 Prestígio: &a{prestige}
+    &7 Próximo: &a{next_prestige}
+
+  coin: '&d&lGEMAS! &fVocê possui &d❖{coin} &fgemas.'
+  coin-player: '&d&lGEMAS! &fO jogador &7{player} &fpossui &d❖{coin} &fgemas.'
+  coin-added: ''
+  coin-removed: '&d&lGEMAS! &fVocê removeu &d❖{coin} &fgemas do jogador &7{player}&f.'
+  coin-set: '&d&lGEMAS! &fVocê setou &d❖{coin} &fgemas para o jogador &7{player}&f.'
+  coin-sent: '&d&lGEMAS! &fVocê enviou &d❖{coin} &fgemas para o jogador &7{player}&f.'
+  coin-received: '&d&lGEMAS! &fVocê recebeu &d❖{coin} &fgemas do jogador &7{player}&f.'
+  coin-has: '&cVocê não possui a quantia de &d❖{coin} &cgemas.'
+  converted: '&d&lGEMAS! &fVocê compactou todas as suas gemas em 1.'
+  activated: '&d&lGEMAS! &fVocê ativou &d❖{coin} &fgemas.'
+  give: '&d&lGEMAS! &fVocê deu &d❖{coin} &fgemas para o jogador &7{player}&f.'
+  give-all: |
+
+    &d&lGEMAS! &fO usuário &7{player} &fdeu &d❖{coin} &fgemas para todos os jogadores.
+
+  coin-added-all: '&d&lGEMAS! &fVocê adicionou &d❖{coin} &fgemas para todos os jogadores.'
+  rank-wait: |
+
+    &cEste rank ainda não foi liberado.
+    &cLibera em: &7{date} - {hour}'
+
+  head-wait: ''
+  head-converted: ''
+  head-activated: ''
+  head-digit: |
+  head-has: ''
+  prestige-need: '&cVocê precisa estar no rank {rank} &cpara dar prestígio.'
+  autorankup-alterned-on: ''
+  autorankup-alterned-off: ''
+  give-rankup: ''
+  give-rankup-all: |
+  give-prestige: ''
+  give-prestige-all: |
+  head-added: ''
+  head-removed: ''
+  head-set: ''
+  head-give: ''
+  head-give-all: |
+  head-added-all: ''
+  head-list: |
+  rank-list: |
+    &cEste rank não foi encontrado.
+    &7Disponíveis: {list}
+  rank-set: '&aVocê setou o rank do jogador &f{player} &apara &f{rank}&a.'
+  prestige-set: '&aVocê setou o prestígio do jogador &f{player} &apara &f{prestige}&a.'
+  prestige-max: '&cO máximo de prestígio é {max}.'
+  rankup-wait: '&cVocê deve aguardar {time} para dar rankup novamente.'

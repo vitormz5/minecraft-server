@@ -1,0 +1,20 @@
+#
+#    /\/\   ___ _ __  _   _ ___
+#   /    \ / _ \ '_ \| | | / __|
+#  / /\/\ \  __/ | | | |_| \__ \
+#  \/    \/\___|_| |_|\__,_|___/
+#
+# Sistema de menus.
+
+# Menu principal
+main:
+  name: '&8Espada Farmadora'
+  size: 27
+  items:
+    sword-slot: 14
+    sortudo-slot: -1
+    sword-no-has:
+      material: '1ea6af70eeec6fb19022c81e56ff72bcc5f8f0f3e08721a23e30dd1c1f9e0cf2'
+      name: '&eEspada Farmadora'
+      glow: true
+      lore: ['', '&cNível máximo alcançado!','']

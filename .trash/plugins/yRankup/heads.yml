@@ -1,0 +1,37 @@
+heads:
+  pig:
+    order: 1
+    yplugins-id: 'yrankup-head-pig'
+    name: '&c-/-'
+    permission: ''
+    automatic: false
+    sell: true
+    world-blacklist: []
+    prices:
+      price1:
+        provider: 'money'
+        price: 1.0
+    delays:
+      delay1:
+        order: 1
+        permission: ''
+        delay: 1
+    messages:
+      chat: '&c-/-'
+      actionbar: ''
+      title: ''
+    item:
+      material: WEB
+      name: '&c-/-'
+      lore: [ '&c-/-' ]
+    display:
+      material: WEB
+      name: '&c-/-'
+      lore: [ '&c-/-' ]
+
+entities:
+  pig:
+    entity: 'PIG'
+    head: 'pig'
+    chance: 0.0
+    amount: 1

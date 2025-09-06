@@ -1,0 +1,272 @@
+# Permissão para poder participar do evento
+Permissao: ''
+Comando:
+  Comando: gladiador
+  Aliases:
+  - glad
+Minimo clans: 2
+Minimo jogadores: 2
+Maximo clan: 0
+Maximo jogador clan: 8
+Maximo jogador: 0
+Precisa de clan: true
+Aposta: true
+Sala de espera: false
+Perder itens: true
+Player drop: true
+Comando mais matou:
+- null
+Temporizador:
+  Chamadas:
+    Quantia: 6
+    Tempo: 25
+  Iniciado:
+    Tempo: 10
+  Finalizar:
+    Tempo: 120
+  Informativo: 20
+  Deathmatch:
+    Tempo: 2100
+    Delay: 10
+    Minimo clans: 1
+    Minimo jogadores: 0
+Bloqueadores:
+  SpawnMob: false
+  Chat: false
+  Craft: false
+  Fornalha: false
+  Funil: false
+ClansPermitidos:
+  Ativar: false
+  Lista:
+  - YST
+AutoStart:
+  Ativar: true
+  Horarios:
+  - domingo-19:30:01
+Scoreboard:
+  Ativar: true
+  Title: '&9&l&nGladiador'
+  Linhas:
+  - ''
+  - '&f➢Clans: &9{clans}&f.'
+  - '&f➢Jogadores: &9{jogadores}&f.'
+  - '&f➢Jogadores do Clan: &9{jogadores_clan}&f.'
+  - ''
+  - '&f➢Duração: &9{duracao}&f.'
+  - ''
+  - '&f➢Fogo Amigo: {fogoamigo}'
+  - '&f➢Itens setados: {setados}'
+  - ''
+  - '&9&l     silexmc.com'
+Borda:
+  Ativar: false
+  Mundo: ''
+  Centro:
+    X: 0
+    Z: 0
+  Tamanho: 1000
+  Dano: 5
+  Zonas:
+  - 10,100,10
+Display:
+  CustomSkull: false
+  URL: http://textures.minecraft.net/texture/93ffcb47963e5de3cba15b4fcd3b53b3cf8c1c1c85717536a9ef36516dc7fd45
+  ID: 276
+  Data: 0
+  Glow: true
+  Name: '&4&l&nGladiador'
+  Lore:
+  - '&7Clique para gerenciar o evento gladiador.'
+Custo:
+  Banco: 0.0
+  Jogador: 0.0
+  RemoverBanco: false
+  RemoverJogador: false
+  Tempo online: 0
+  Skills: []
+Fogo amigo: false
+Itens setados: false
+Dropar itens: true
+Tag:
+  Display: '&f&l[&9&lGlad&f&l]'
+  Setar em:
+    Apenas quem ganhou: true
+    Cargos:
+      Lider: true
+      Capitao: true
+      Confiavel: true
+      Membro: true
+      Sem clan: false
+Comandos permitidos:
+- /c
+- /l
+- /.
+Recompensas:
+  Apenas quem ganhou: true
+  Dar para todos: true
+  Cargos:
+    Lider:
+    - prata add {player} 70000
+    - crate givekey {player} eventos 5
+    Capitao:
+    - prata add {player} 50000
+    - crate givekey {player} eventos 4
+    Confiavel:
+    - prata add {player} 30000
+    - crate givekey {player} eventos 3
+    Membro:
+    - prata add {player} 10000
+    - crate givekey {player} eventos 1
+    Sem clan: []
+Efeitos:
+  Ativar: false
+  Lista:
+  - INVISIBILITY:1-100
+Mensagens:
+  Chamada:
+  - ''
+  - '&9&l&nGladiador Silex'
+  - ''
+  - '&9⤳ &fDigite &9&l/gladiador &fpara entrar.'
+  - '&9⤳ &fClans participando: &a({clans_quantia}) &8- &9{clans}&f.'
+  - '&9⤳ &fJogadores participando: &a{jogadores}'
+  - ''
+  - '&9⤳ &fFogo Amigo: {fogoamigo}'
+  - '&9⤳ &fItens setados: {setados}'
+  - ''
+  - '&9⤳ &7Maximo de jogadores por clan: &88.'
+  - '&9⤳ &7Chamada &a{min} &7de &a{max} ({tempo}).'
+  - ''
+  Iniciado:
+  - ''
+  - '&9&l&nGladiador Silex'
+  - ''
+  - '&9⤳ &fClans participando: &a({clans_quantia}) &8- &9{clans}&f.'
+  - '&9⤳ &fJogadores participando: &a{jogadores}'
+  - '&9⤳ &9/gladiador apostar'
+  - ''
+  - '&9⤳ &fFogo Amigo: {fogoamigo}'
+  - '&9⤳ &fItens setados: {setados}'
+  - ''
+  - '&9⤳ &7Os clans tem &a{tempo} &7para se prepararem.'
+  - ''
+  Liberado:
+  - ''
+  - '&9&l&nGladiador Silex'
+  - ''
+  - '&9⤳ &fClans participando: &a({clans_quantia}) &8- &9{clans}&f.'
+  - '&9⤳ &fJogadores participando: &a{jogadores}'
+  - ''
+  - '&9⤳ &fFogo Amigo: {fogoamigo}'
+  - '&9⤳ &fItens setados: {setados}'
+  - ''
+  - '&c&lOs clans podem se matar.'
+  - ''
+  Insuficiente:
+  - ''
+  - '&9&l&nGladiador Silex'
+  - ''
+  - '&cClans insuficientes ou jogadores insuficientes.'
+  - ''
+  Deu errado clan:
+  - '&b----------------------------------------------'
+  - ''
+  - '&b&lGladiador | &fEvento cancelado'
+  - ''
+  - '&fAlgo deu errado ao premiar, ao que parece'
+  - '&ftodos os clans morreram.'
+  - ''
+  - '&b----------------------------------------------'
+  Deu errado jogador:
+  - '&b----------------------------------------------'
+  - ''
+  - '&b&lGladiador | &fEvento cancelado'
+  - ''
+  - '&fAlgo deu errado ao premiar, ao que parece'
+  - '&ftodos os jogadores morreram.'
+  - ''
+  - '&b----------------------------------------------'
+  Operador:
+  - ''
+  - '&9&l&nGladiador Silex'
+  - ''
+  - '&c&lCancelado por um Staff.'
+  - ''
+  Ganhar clan:
+  - ''
+  - '&9&l&nGladiador Silex'
+  - ''
+  - '&9⤳ &fClan ganhador: &a{clan}&f.'
+  - '&9⤳ &fAbates do clan: &c{abates}&f.'
+  - '&9⤳ &fJogadores do clan: &a{jogadores}&f.'
+  - '&9⤳ &7A guerra durou: &a{duracao}&f.'
+  - ''
+  - '&9⤳ &fOs jogadores têm &a{tempo} &fsegundos para'
+  - '&fse organizar e abrir um slot de espaço no inv para as'
+  - '&frecompensas.'
+  - ''
+  Ganhar player:
+  - '&b----------------------------------------------'
+  - ''
+  - '&b&lGladiador | &fEvento finalizado'
+  - ''
+  - '&fJogador ganhador: &b{player}&f.'
+  - '&fAbates do jogador: &b{abates}&f.'
+  - '&fA guerra durou: &b{duracao}&f.'
+  - ''
+  - '&fO jogador tem &b{tempo} &fsegundos para'
+  - '&fse organizar e abrir espaço no inv para as'
+  - '&frecompensas.'
+  - ''
+  - '&b----------------------------------------------'
+  Teleportado dm:
+  - ''
+  - '&9&l&nDeathMath Silex'
+  - ''
+  - '&9⤳ &fClans participando: &a({clans_quantia}) &8- &a{clans}&f.'
+  - '&9⤳ &fJogadores participando: &9{jogadores}'
+  - '&9⤳ &fTempo decorrido: &a{duracao}&f.'
+  - ''
+  - '&9⤳ &fFogo Amigo: {fogoamigo}'
+  - '&9⤳ &fItens setados: {setados}'
+  - ''
+  - '&7Todos os jogadores foram teleportados para o &cdeathmatch.'
+  - ''
+  Informativo:
+  - ''
+  - '&9&l&nGladiador Silex'
+  - ''
+  - '&9⤳ &fClans participando: &a({clans_quantia}) &8- &a{clans}&f.'
+  - '&9⤳ &fJogadores participando: &9{jogadores}'
+  - '&9⤳ &fTempo decorrido: &a{duracao}&f.'
+  - ''
+  - '&9⤳ &fFogo Amigo: {fogoamigo}'
+  - '&9⤳ &fItens setados: {setados}'
+  - ''
+  - '&cAlgumas funções foram desativadas!'
+  - ''
+  InfoComando:
+  - ''
+  - '&9&l&nGladiador Silex'
+  - ''
+  - '&9⤳ &fClans participando: &a({clans_quantia}) &8- &a{clans}&f.'
+  - '&9⤳ &fJogadores participando: &9{jogadores}'
+  - '&9⤳ &fTempo decorrido: &a{duracao}&f.'
+  - ''
+  - '&9⤳ &fFogo Amigo: {fogoamigo}'
+  - '&9⤳ &fItens setados: {setados}'
+  - ''
+  - '&cAlgumas funções foram desativadas!'
+  - ''
+Actionbar:
+  Iniciando: '&a&lIniciando &9&lGladiador &7&lem &a&l{tempo}&f.'
+  Entrar: '&fUltilize o comando &e/gladiador &fou &e/guerra &fpara entrar!.'
+  Morreu: '&c&l{morreu} &celiminado por &a&l{matou}&c, kills: &4{kills}&7&l. Restam:
+    &a{vivos}&c.'
+Locais:
+  Saida: Spawn;616.6571794427047;26.0;632.1348158596643;179.59146;-1.3415639
+  Entrada: Spawn;671.5707686193863;103.0;1710.5389307639437;-271.71313;-3.784294
+  Espera: Spawn;671.5707686193863;103.0;1710.5389307639437;-271.71313;-3.784294
+  Camarote: Spawn;693.5926556109322;127.0;1704.4596844338182;-357.48218;16.250715
+  Deathmatch: Spawn;671.4199770129667;93.0;1710.563255052211;-89.2428;3.0476964

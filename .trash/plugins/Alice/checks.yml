@@ -1,0 +1,734 @@
+# +----------------------------------------------------------------------------------------------+
+# |                                                                                              |
+# |                                              Alice                                           |
+# |                                                                                              |
+# |                               Discord: https://discord.gg/m7j2Y9H                            |
+# |                                                                                              |
+# |                                           Author: Nik                                        |
+# |                                                                                              |
+# +----------------------------------------------------------------------------------------------+
+# KillAura Check
+killaura:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: true
+
+  # Should we enable this module?
+  c: true
+
+  # Should we enable this module?
+  d: true
+
+  # Should we enable this module?
+  e: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 5
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - kick %player% Modificações de Combate.
+
+# Aim Check
+aim:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # Should we enable this module?
+  c: false
+
+  # Should we enable this module?
+  d: false
+
+  # Should we enable this module?
+  e: false
+
+  # Should we enable this module?
+  f: false
+
+  # Should we enable this module?
+  g: false
+
+  # Should we enable this module?
+  h: false
+
+  # Should we enable this module?
+  i: false
+
+  # Should we enable this module?
+  j: false
+
+  # Should we enable this module?
+  k: false
+
+  # Should we enable this module?
+  l: false
+
+  # Should we enable this module?
+  m: false
+
+  # Should we enable this module?
+  n: false
+
+  # Should we enable this module?
+  o: false
+
+  # Should we enable this module?
+  p: false
+
+  # Should we enable this module?
+  q: false
+
+  # Should we enable this module?
+  r: false
+
+  # Should we enable this module?
+  s: false
+
+  # Should we enable this module?
+  t: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 6
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - kick %player% Modificações de Combate.
+
+# AutoClicker Check
+autoclicker:
+
+  # Should we enable this module?
+  a: true
+
+  # AutoClicker B Module
+  b:
+
+    # Should we enable this module?
+    enabled: true
+
+    # How many Clicks per Second a player needs to go above in order to fail this check?
+    # You may want to increase this value if you want to allow drag clicking
+    max_cps: 29
+
+  # Should we enable this module?
+  c: true
+
+  # Should we enable this module?
+  d: true
+
+  # Should we enable this module?
+  e: true
+
+  # Should we enable this module?
+  f: true
+
+  # Should we enable this module?
+  g: true
+
+  # Should we enable this module?
+  h: true
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 10
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - kick %player% Modificações de Combate.
+
+# Speed Check
+speed:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # Should we enable this module?
+  c: false
+
+  # Should we enable this module?
+  d: false
+
+  # Should we enable this module?
+  e: false
+
+  # Should we enable this module?
+  f: false
+
+  # Should we enable this module?
+  g: false
+
+  # Should we enable this module?
+  h: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 20
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# Motion Check
+motion:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # Should we enable this module?
+  c: false
+
+  # Should we enable this module?
+  d: false
+
+  # Should we enable this module?
+  e: false
+
+  # Should we enable this module?
+  f: false
+
+  # Should we enable this module?
+  g: false
+
+  # Should we enable this module?
+  h: false
+
+  # Should we enable this module?
+  i: false
+
+  # Should we enable this module?
+  j: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 20
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# Fly Check
+fly:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # Should we enable this module?
+  c: false
+
+  # Should we enable this module?
+  d: false
+
+  # Should we enable this module?
+  e: false
+
+  # Should we enable this module?
+  f: false
+
+  # Should we enable this module?
+  g: false
+
+  # Should we enable this module?
+  h: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 20
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# XRay Check
+xray:
+
+  # Should we enable this check?
+  enabled: false
+
+  # After how many seconds should Alice reset the XRay data?
+  reset_interval: 60
+
+  # Should we check whether or not the player is inside a sealed room?
+  sealed: true
+
+  # How many ores does the player need to mine within the above amount of minutes in order to fail this check?
+  max_ores: 40
+
+  # The blocks listed below will be considered as ores
+  ores:
+  - IRON_ORE
+  - GOLD_ORE
+  - REDSTONE_ORE
+  - LAPIS_ORE
+  - EMERALD_ORE
+  - DIAMOND_ORE
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 2
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice alert %player% Is using XRay
+
+# Baritone Check
+baritone:
+
+  # Should we enable this module?
+  a: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 5
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# FastClimb Check
+noslow:
+
+  # Should we enable this check?
+  enabled: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 10
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# FastClimb Check
+omnisprint:
+
+  # Should we enable this check?
+  enabled: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 10
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# Vehicle Check
+vehicle:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # Should we enable this module?
+  c: false
+
+  # Should we enable this module?
+  d: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 20
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# Reach Check
+reach:
+
+  # Reach A Module
+  # This will only work on real players
+  # This check uses a heavy but accurate math method in order to get the distance
+  # With a proper configuration this check can be very powerful
+  a:
+
+    # Should we enable this module?
+    enabled: false
+
+    # How many past locations does this check need to use in order to calculate a proper distance?
+    # High delta: More locations, Accurate, Slower
+    # Low delta: Less locations, Can be inaccurate, Fast
+    # Do not set this value lower than 100 or higher than 200
+    delta: 150
+
+  # Should we enable this module?
+  # This check will only detect blatant reach but it will work on all living entities
+  b: false
+
+  # The maximum reach
+  max_reach: 3.01
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 10
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# Velocity Check
+velocity:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # Should we enable this module?
+  c: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 15
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# Hitbox Check
+hitbox:
+
+  # Hitbox A Module
+  # This check uses a raytrace implementation which is quite heavy but very accurate
+  # With a proper configuration this check can be very powerful
+  a:
+
+    # Should we enable this module?
+    enabled: false
+
+    # How much should we expand the Bounding Box to compensate?
+    # The default value is a magic value, It fixes any inconsistency that may occur
+    expand: 0.125
+
+    # The maximum distance
+    max_distance: 3.01
+
+    # The sensitivity of this check
+    # 0: Less accurate, Safe
+    # 1: Medium accuracy, Usually safe
+    # 2: High accuracy, Possibly unsafe
+    # Do not set this value higher than 2
+    sensitivity: 1
+
+    # How many past locations does this check need to use in order to calculate a proper offset and distance?
+    # High delta: More locations, Accurate, Slower
+    # Low delta: Less locations, Can be inaccurate, Fast
+    # Do not set this value lower than 100 or higher than 200
+    delta: 200
+
+  # Hitbox B Module
+  # This check is lightweight, but less accurate
+  b:
+
+    # Should we enable this module?
+    enabled: false
+
+    # How much should we compensate for laggy players?
+    ping_compensation: 0.05
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 10
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# Inventory Check
+inventory:
+
+  # Inventory B Module (ChestStealer)
+  a:
+
+    # Should we enable this module?
+    enabled: false
+
+    # The minimum delay in milliseconds that a player needs to interact with an item in order to fail this check
+    delay: 80
+
+  # Should we enable this module?
+  b: true
+
+  # Should we enable this module?
+  c: true
+
+  # Should we enable this module?
+  d: true
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 6
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - kick %player% Interação Suspeita.
+
+# Jesus Check
+jesus:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # Should we enable this module?
+  c: false
+
+  # Should we enable this module?
+  d: false
+
+  # Should we enable this module?
+  e: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 20
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# NoFall Check
+nofall:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 15
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# BadPackets Check
+# This will also prevent some types of Anti Crashers
+badpackets:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # Should we enable this module?
+  c: false
+
+  # Should we enable this module?
+  d: false
+
+  # Should we enable this module?
+  e: false
+
+  # Should we enable this module?
+  f: false
+
+  # Should we enable this module?
+  g: false
+
+  # Should we enable this module?
+  h: false
+
+  # Should we enable this module?
+  i: false
+
+  # Should we enable this module?
+  j: false
+
+  # Should we enable this module?
+  k: false
+
+  # Should we enable this module?
+  l: false
+
+  # Should we enable this module?
+  m: false
+
+  # Should we enable this module?
+  n: false
+
+  # Should we enable this module?
+  o: false
+
+  # Should we enable this module?
+  p: false
+
+  # Should we enable this module?
+  q: false
+
+  # Should we enable this module?
+  r: false
+
+  # Should we enable this module?
+  s: false
+
+  # Should we enable this module?
+  t: false
+
+  # Should we enable this module?
+  u: false
+
+  # Should we enable this module?
+  v: false
+
+  # Should we enable this module?
+  w: false
+
+  # Should we enable this module?
+  x: false
+
+  # Should we enable this module?
+  y: false
+
+  # Should we enable this module?
+  z: false
+
+  # Should we enable this module?
+  aa: false
+
+  # Should we enable this module?
+  bb: false
+
+  # Should we enable this module?
+  cc: false
+
+  # Should we enable this module?
+  dd: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 20
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - kick %player% Abuso de Pacotes.
+
+# Interact Check
+interact:
+
+  # Interact A Module (FastBreak)
+  a:
+
+    # Should we enable this module?
+    enabled: false
+
+    # The minimum break time difference a player needs to reach in order to fail this check
+    min_difference: -70
+
+  # Should we enable this module?
+  b: true
+
+  # Should we enable this module?
+  c: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 10
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - kick %player% Interação Suspeita.
+
+# Scaffold Check
+scaffold:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: true
+
+  # Should we enable this module?
+  c: true
+
+  # Should we enable this module?
+  d: false
+
+  # Should we enable this module?
+  e: true
+
+  # Should we enable this module?
+  f: true
+
+  # Should we enable this module?
+  g: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 10
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - kick %player% Interação Suspeita.
+
+# Timer Check
+timer:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 10
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# FastClimb Check
+fastclimb:
+
+  # Should we enable this check?
+  enabled: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 10
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# Elytra Check
+elytra:
+
+  # Should we enable this module?
+  a: false
+
+  # Should we enable this module?
+  b: false
+
+  # Should we eject players when they get close to flagging?
+  # It is suggested to leave this option enabled since it can sometimes help prevent issues such as desync
+  eject: true
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 25
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice punish %player% Unfair Advantage
+
+# AutoFish Check
+autofish:
+
+  # Should we enable this check?
+  enabled: false
+
+  # Should we enable this module?
+  a: false
+
+  # The maximum violation amount a player needs to reach in order to get punished
+  max_vl: 2
+
+  # The commands that will get executed once a player reaches the maximum violation amount
+  commands:
+  - alice alert %player% Is using AutoFish

@@ -1,0 +1,21 @@
+uuid: 61c59404-8b1e-318a-9019-361cd030ce57
+timestamps:
+  login: 1495656908121
+  lastteleport: 1495566965978
+  logout: 1495657643578
+ipAddress: 189.24.20.49
+lastlocation:
+  world: world
+  x: 241.48124998807907
+  y: 213.0
+  z: 136.48124998807907
+  yaw: 0.0
+  pitch: 0.0
+afk: false
+logoutlocation:
+  world: world
+  x: 362.71875
+  y: 200.23981936600327
+  z: 362.35596009747485
+  yaw: -112.32544
+  pitch: 13.587625

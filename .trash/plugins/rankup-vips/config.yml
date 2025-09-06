@@ -1,0 +1,22 @@
+database:
+  type: sqlite
+  mysql:
+    address: null
+    username: null
+    password: null
+    database: null
+  sqlite:
+    file: db.sql
+Rewards:
+  esmeralda:
+    commands:
+      - 'darbau {player}'
+  rubi:
+    commands:
+      - 'darbau {player}'
+  safira:
+    commands:
+      - 'darbau {player}'
+  ametista:
+    commands:
+      - 'darbau {player}'

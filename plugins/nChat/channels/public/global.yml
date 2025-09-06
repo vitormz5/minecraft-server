@@ -1,0 +1,70 @@
+# Canal público
+# Docs: https://docs.nickuc.com/nchat/
+name: Global
+command: G
+permission: nchat.channel.global
+distance: 0.0
+delay-message: 3.0
+loggable: false
+mentionable: true
+destaque: true
+prevent-capslock: true
+format:
+  default: '&7[G] &7[{killrank}&7] &f{clan_colortag} {tag} {killer} {minigladiador} {gladiador} {fight} {sumo} {mito} {skytag} {magnata} {yeconomias-lufy} {faction_fulltag} {prefix} {bprefix2} 
+    {sender} {bsuffix} {suffix}&7: {message}'
+  spy: '&c[SPY] &8[{channel_logo}] &f{clan_tag} {faction_fulltag} {prefix} {bprefix2}
+    {bprefix} {sender} {bsuffix} {suffix}&8: {message}'
+balance:
+  min-balance: 0.0
+  message-cost: 0.0
+  show-message-cost: true
+proxy:
+  enabled: false
+  servers: []
+tags:
+  channel_logo:
+    hover: '&7Canal: &f{channel}'
+    suggest: '/{channel_cmd} '
+  sender:
+    hover: |-
+      &7Clique aqui para mencionar este jogador.
+
+      &7Coins: &2$&f{balance}
+    suggest: '/{channel_cmd} {sender}, '
+  message:
+    hover: '&7Data de envio: &f{data}'
+    suggest: ''
+  prefix:
+    hover: '&7Cargo: &f{prefix}'
+    suggest: ''
+  magnata:
+    hover: '&7Magnata do servidor.'
+    suggest: /money {sender}
+  faction_fulltag:
+    hover: |-
+      &7Nome da facção: &f{faction_name}
+      &7Posição: &f{faction_role}
+    suggest: ''
+  faction_tag:
+    hover: |-
+      &7Nome da facção: &f{faction_name}
+      &7Posição: &f{faction_role}
+    suggest: ''
+  clan_tag:
+    hover: '&7Nome do clan: &f{clan_name}'
+    suggest: ''
+  killer:
+    hover: '&7Vencedor do evento killer.'
+    suggest: ''
+  displayname:
+    hover: '&7Jogador: &f{sender}'
+    suggest: ''
+  custom_tag:
+    text: '&b[NickUC.com]'
+    hover: '&7Clique aqui para acessar o website.'
+    url: https://www.nickuc.com
+    permission: nchat.tag.admin
+  custom_tag2:
+    text: '&a[$]'
+    hover: '&7Clique aqui para ver o saldo de {sender}.'
+    command: /money {sender}

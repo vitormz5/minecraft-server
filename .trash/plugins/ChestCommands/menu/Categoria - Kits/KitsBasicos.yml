@@ -1,0 +1,66 @@
+menu-settings:
+
+  name: '&8Kits » Básicos'
+
+  rows: 3
+
+  type: CHEST
+
+  command: ''
+
+
+  auto-refresh: 5
+
+  open-action: ''
+
+  open-with-item:
+    id: wool:1
+    left-click: false
+    right-click: true
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+1:
+  LEFT-CLICK-COMMAND: 'kit membro'
+  RIGHT-CLICK-COMMAND: 'verkit membro'
+  NAME: '&aKit Membro'
+  LORE:
+    - ''
+    - '&7Botão Esquerdo: &fcoletar.'
+    - '&7Botão Direito: &fver conteúdo.'
+    - ''
+    - '&7Tempo: &f7 dias'
+    - ''
+  ID: 351
+  DATA-VALUE: 8
+  SLOT: 12
+  KEEP-OPEN: true
+2:
+  LEFT-CLICK-COMMAND: 'kit vinculado'
+  RIGHT-CLICK-COMMAND: 'verkit vinculado'
+  NAME: '&9Kit Vinculado &a(/vinculardiscord)'
+  LORE:
+    - ''
+    - '&7Botão Esquerdo: &fcoletar.'
+    - '&7Botão Direito: &fver conteúdo.'
+    - ''
+    - '&7Tempo: &f7 dias'
+    - ''
+  ID: 351
+  DATA-VALUE: 6
+  SLOT: 14
+  KEEP-OPEN: true
+voltar:
+  LEFT-CLICK-COMMAND: 'kit'
+  RIGHT-CLICK-COMMAND: 'kit'
+  KEEP-OPEN: true
+  NAME: '&cVoltar'
+  ID: 397
+  DATA-VALUE: 3
+  SLOT: 18
+  SKULL-URL: 'http://textures.minecraft.net/texture/bd69e06e5dadfd84e5f3d1c21063f2553b2fa945ee1d4d7152fdc5425bc12a9'

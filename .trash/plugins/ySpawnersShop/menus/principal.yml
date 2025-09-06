@@ -1,0 +1,55 @@
+Nome: '&8Loja de Geradores'
+Tamanho: 45
+Slots: [ 13, 14, 15, 22, 23, 24, 31, 32, 33 ]
+AnteriorSlot: 44
+ProximoSlot: 43
+
+Itens:
+  Informacoes:
+    Slot: 11
+    CustomSkull: false
+    URL: ''
+    ID: 345
+    Data: 0
+    Glow: false
+    Name: '&aInformações Gerais'
+    Lore:
+      - '&7Geradores são uma das partes mais'
+      - '&7importantes do servidor! Com eles,'
+      - '&7é possível receber muitos coins.'
+      - ''
+      - '&fCoins: &2$&a{money}'
+      - '&fDesconto: &7{desconto}%'
+      - '&fLimite: &7{limite}'
+      - '&fGeradores adquiridos: &7{geradores}'
+  Top:
+    Slot: 20
+    CustomSkull: false
+    URL: ''
+    ID: 266
+    Data: 0
+    Glow: false
+    Name: '&aTOP'
+    Lore:
+      - '&7Clique aqui para acessar'
+      - '&7a lista de jogadores com'
+      - '&7mais limites do servidor.'
+  Multiplicador:
+    Slot: 29
+    CustomSkull: false
+    URL: ''
+    ID: 343
+    Data: 0
+    Glow: false
+    Name: '&aMultiplicador de Compra'
+    Lore:
+      - '&7Quanto mais limite de compra, mais'
+      - '&7geradores é possível comprar por'
+      - '&7vez, porém, há mais um jeito de'
+      - '&7comprar geradores mais rápido,'
+      - '&7que é o multiplicador de compra!'
+      - ''
+      - ' &fM. Ativo: &7{ativo}'
+      - ' &fM. Máximo: &7{maximo}'
+      - ''
+      - '&aClique para alterar seu multiplicador.'

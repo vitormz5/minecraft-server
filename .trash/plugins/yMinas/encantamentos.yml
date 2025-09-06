@@ -1,0 +1,489 @@
+Encantamentos:
+  Eficiencia:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: DIAMOND_PICKAXE
+        Data: 0
+        Name: '&aEficiencia'
+        Lore:
+          - '&7'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: DIAMOND_PICKAXE
+        Data: 0
+        Name: '&aEficiencia'
+        Lore:
+          - '&7'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: DIAMOND_PICKAXE
+        Data: 0
+        Name: '&aEficiencia'
+        Lore:
+          - '&7'
+    Nome: 'Eficiência'
+    NivelPicareta: 0
+    Ordem: 1
+    MostrarMenu: false
+    PodeComprar: false
+    MostrarInfinito: true
+    Nivel:
+      Padrao: 100.0
+      Maximo: -1
+    Preco:
+      Padrao: 1.0
+      PerLevel: 1.0
+      Multiplicador: 1.00
+  Fortuna:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: EMERALD
+        Data: 0
+        Name: '&a&lFORTUNA &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Aumente a quantia de'
+          - '&7money ao minerar!'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: EMERALD
+        Data: 0
+        Name: '&a&lFORTUNA &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Aumente a quantia de'
+          - '&7money ao minerar!'
+          - ''
+          - '&e&l│ &fCusto: &d{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - ''
+          - '&cVocê não tem minerais suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: EMERALD
+        Data: 0
+        Name: '&a&lFORTUNA &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Aumente a quantia de'
+          - '&7money ao minerar!'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - ''
+          - '&cVocê já está no nível máximo.'
+    Nome: 'Fortuna'
+    NivelPicareta: 0
+    Ordem: 1
+    MostrarMenu: true
+    PodeComprar: true
+    MostrarInfinito: false
+    Nivel:
+      Padrao: 1.0
+      Maximo: 2500.0
+    Preco:
+      Padrao: 2500.0
+      PerLevel: 15000.0
+      Multiplicador: 1.00
+  Destruidor:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: 154
+        Data: 0
+        Name: '&7&lBRITADEIRA &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento tem a chance de'
+          - '&7quebrar uma camada inteira da mina.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ' &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: 154
+        Data: 0
+        Name: '&7&lBRITADEIRA &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento tem a chance de'
+          - '&7quebrar uma camada inteira da mina.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: 154
+        Data: 0
+        Name: '&7&lBRITADEIRA &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Este encantamento tem a chance de'
+          - '&7quebrar uma camada inteira da mina.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Britadeira'
+    NivelPicareta: 0
+    Ordem: 6
+    MostrarMenu: true
+    PodeComprar: true
+    MostrarInfinito: false
+    Animacao: true
+    Nivel:
+      Padrao: 0.0
+      Maximo: 50000.0
+      Porcentagem: 0.00015
+    Preco:
+      Padrao: 8500.0
+      PerLevel: 12500.0
+      Multiplicador: 1.00
+    Mensagens:
+      Title: '&c&lENCANTAMENTO!<nl>&fa Britadeira foi ativada!'
+      Actionbar: ''
+      Chat: []
+  Explosao:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: 46
+        Data: 0
+        Name: '&c&lEXPLOSIVO &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com ste encantamento você tem'
+          - '&7a chance de quebrar um buraco.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ' &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: 46
+        Data: 0
+        Name: '&c&lEXPLOSIVO &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com ste encantamento você tem'
+          - '&7a chance de quebrar um buraco.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: 46
+        Data: 0
+        Name: '&c&lEXPLOSIVO &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Com ste encantamento você tem'
+          - '&7a chance de quebrar um buraco.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Explosivo'
+    NivelPicareta: 0
+    Ordem: 3
+    MostrarMenu: true
+    PodeComprar: true
+    MostrarInfinito: false
+    Animacao: true
+    Raio: 2
+    Nivel:
+      Padrao: 0.0
+      Maximo: 10000.0
+      Porcentagem: 0.00085
+    Preco:
+      Padrao: 6500.0
+      PerLevel: 9500.0
+      Multiplicador: 1.00
+    Mensagens:
+      Title: '&c&lENCANTAMENTO!<nl>&fO Explosivo foi ativado!'
+      Actionbar: ''
+      Chat: []
+  Laser: 
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: 76
+        Data: 0
+        Name: '&c&lLASER &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com este encantamento você tem'
+          - '&7a chance de quebrar um + na mina.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ' &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: 76
+        Data: 0
+        Name: '&c&lLASER &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com este encantamento você tem'
+          - '&7a chance de quebrar um + na mina.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: 76
+        Data: 0
+        Name: '&c&lLASER &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Com este encantamento você tem'
+          - '&7a chance de quebrar um + na mina.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Laser'
+    NivelPicareta: 0
+    Ordem: 4
+    MostrarMenu: true
+    PodeComprar: true
+    MostrarInfinito: false
+    Animacao: true
+    Raio: -1
+    Nivel:
+      Padrao: 0.0
+      Maximo: 10000.0
+      Porcentagem: 0.00085
+    Preco:
+      Padrao: 6500.0
+      PerLevel: 9500.0
+      Multiplicador: 1.00
+    Mensagens:
+      Title: '&c&lENCANTAMENTO!<nl>&fO laser foi ativado!'
+      Actionbar: ''
+      Chat: []
+  Furadeira:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: 351
+        Data: 8
+        Name: '&8&lFURADEIRA &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento faz com que'
+          - '&7você tenha chance de cavar até o'
+          - '&7ultimo bloco que você quebrou.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ' &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: 351
+        Data: 8
+        Name: '&8&lFURADEIRA &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento faz com que'
+          - '&7você tenha chance de cavar até o'
+          - '&7ultimo bloco que você quebrou.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: 351
+        Data: 8
+        Name: '&8&lFURADEIRA &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Este encantamento faz com que'
+          - '&7você tenha chance de cavar até o'
+          - '&7ultimo bloco que você quebrou.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}%'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Furadeira'
+    NivelPicareta: 0
+    Ordem: 7
+    MostrarMenu: true
+    PodeComprar: true
+    MostrarInfinito: false
+    Animacao: true
+    Nivel:
+      Padrao: 0.0
+      Maximo: 10000.0
+      Porcentagem: 0.00085
+    Preco:
+      Padrao: 6500.0
+      PerLevel: 9500.0
+      Multiplicador: 1.00
+    Mensagens:
+      Title: '&c&lENCANTAMENTO!<nl>&fA furadeira foi ativada!'
+      Actionbar: ''
+      Chat: []
+  Multiplicador:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: 351
+        Data: 5
+        Name: '&e&lMINERADOR &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7ganhe mais minerais ao minerar.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: 351
+        Data: 5
+        Name: '&e&lMINERADOR &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7ganhe mais minerais ao minerar.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: 351
+        Data: 5
+        Name: '&e&lMINERADOR &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7ganhe mais minerais ao minerar.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Minerador'
+    NivelPicareta: 0
+    Ordem: 2
+    MostrarMenu: true
+    PodeComprar: true
+    MostrarInfinito: false
+    Nivel:
+      Padrao: 1.0
+      Maximo: 300.0
+      Multiplicador: 3.00
+    Preco:
+      Padrao: 25000.0
+      PerLevel: 5000.0
+      Multiplicador: 1.00
+  Eletricidade:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: 384
+        Data: 0
+        Name: '&e&lEXPERIENTE &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7ganhe mais experiência ao minerar.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: 384
+        Data: 0
+        Name: '&e&lEXPERIENTE &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7ganhe mais experiência ao minerar.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: 384
+        Data: 0
+        Name: '&e&lEXPERIENTE &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7ganhe mais experiência ao minerar.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Experiente'
+    NivelPicareta: 0
+    Ordem: 9
+    MostrarMenu: true
+    PodeComprar: true
+    MostrarInfinito: false
+    Nivel:
+      Padrao: 1.0
+      Maximo: 300.0
+      Multiplicador: 0.9
+    Preco:
+      Padrao: 25000.0
+      PerLevel: 5000.0
+      Multiplicador: 1.00

@@ -1,0 +1,476 @@
+#   ____                            _
+# |  _ \ _____      ____ _ _ __ __| |___
+# | |_) / _ \ \ /\ / / _` | '__/ _` / __|
+# |  _ <  __/\ V  V / (_| | | | (_| \__ \
+# |_| \_\___| \_/\_/ \__,_|_|  \__,_|___/
+#
+
+rewards:
+  limite15:
+    preview:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b15' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b15' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'sshop givelimite {player} 15' ]
+  limite25:
+    preview:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b25' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b25' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'sshop givelimite {player} 25' ]
+  limite35:
+    preview:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b35' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b35' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'sshop givelimite {player} 35' ]
+  limite50:
+    preview:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b50' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b50' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'sshop givelimite {player} 50' ]
+  limite75:
+    preview:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b75' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '&7Este item pode ser ativado', '&7para aumentar seu limite de compra', '&7', '&f Quantidade: &b75' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'sshop givelimite {player} 75' ]
+  ouro10:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f10', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '371:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f10', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'cash add {player} 10' ]
+  ouro25:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f25', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '371:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f25', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'cash add {player} 25' ]
+  ouro45:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f45', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '371:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f45', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'cash add {player} 45' ]
+  ouro85:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f85', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '371:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f85', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'cash add {player} 85' ]
+  ouro125:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f125', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '371:0'
+      name: '&6&lCHEQUE DE OURO'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f125', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'cash add {player} 125' ]
+  gemas750:
+    preview:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f750', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f750', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'gemas give {player} 750' ]
+  gemas1500:
+    preview:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f1.5k', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f1.5k', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'gemas give {player} 1500' ]
+  gemas2000:
+    preview:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f2k', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f2k', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'gemas give {player} 2000' ]
+  gemas3500:
+    preview:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f3.5k', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f3.5k', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'gemas give {player} 3500' ]
+  gemas5000:
+    preview:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f5k', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '351:13'
+      name: '&d&lCHEQUE DE GEMAS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f5k', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'gemas give {player} 5000' ]
+  cristais5:
+    preview:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f5', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f5', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cristais1 1 1' ]
+  cristais10:
+    preview:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f10', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f10', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cristais2 1 1' ]
+  cristais50:
+    preview:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f50', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f50', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cristais4 1 1' ]
+  miner1:
+    preview:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f1', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f1', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crate give item {player} miner 1' ]
+  miner2:
+    preview:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 2
+      lore: [ '&7', '&7Quantia armazenada: &f2', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 2
+      lore: [ '&7', '&7Quantia armazenada: &f2', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crate give item {player} miner 2' ]
+  miner4:
+    preview:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 4
+      lore: [ '&7', '&7Quantia armazenada: &f4', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 4
+      lore: [ '&7', '&7Quantia armazenada: &f4', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crate give item {player} miner 4' ]
+  miner6:
+    preview:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 6
+      lore: [ '&7', '&7Quantia armazenada: &f6', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 6
+      lore: [ '&7', '&7Quantia armazenada: &f6', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crate give item {player} miner 6' ]
+  miner10:
+    preview:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 10
+      lore: [ '&7', '&7Quantia armazenada: &f10', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&e&lKEY MINER'
+      amount: 10
+      lore: [ '&7', '&7Quantia armazenada: &f10', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crate give item {player} miner 10' ]
+  boss1:
+    preview:
+      material: '131:0'
+      name: '&c&lKEY BOSS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f1', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&c&lKEY BOSS'
+      amount: 1
+      lore: [ '&7', '&7Quantia armazenada: &f1', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crate give item {player} boss 1' ]
+  boss2:
+    preview:
+      material: '131:0'
+      name: '&c&lKEY BOSS'
+      amount: 2
+      lore: [ '&7', '&7Quantia armazenada: &f2', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&c&lKEY BOSS'
+      amount: 2
+      lore: [ '&7', '&7Quantia armazenada: &f2', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crate give item {player} boss 2' ]
+  boss3:
+    preview:
+      material: '131:0'
+      name: '&c&lKEY BOSS'
+      amount: 3
+      lore: [ '&7', '&7Quantia armazenada: &f3', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&c&lKEY BOSS'
+      amount: 3
+      lore: [ '&7', '&7Quantia armazenada: &f3', '&7', '&aClique esquerdo para resgatar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crate give item {player} boss 3' ]

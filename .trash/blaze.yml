@@ -1,0 +1,33 @@
+egg:
+  material: '383:61'
+  name: '&6&lBOSS BLAZE'
+  lore: [ '&fHP: &4❤&c80K&f.', '&fQuantia: &7{amount}' ]
+entity: 'BLAZE'
+health: 80000
+name: '&6&lBOSS BLAZE &7x{stack}'
+sword-hit: true
+custom-entity:
+  enabled: false
+  entity: 'Boxer.mpet'
+message:
+  kill:
+    actionbar: '&c-{stack} &6&lBOSS BLAZE.'
+    title: '&c-{stack} &6&lBOSS BLAZE.'
+    chat: |
+
+      &6&lBOSS BLAZE: &7Parabéns guerreiro, você conseguiu me matar. Recolha suas recompensas no &f&n/boss&7.
+  hit:
+    actionbar: '&6&lBOSS BLAZE &7(x{stack}) > &c❤ {health} &4[-{damage}] {progressbar}'
+    title: ''
+    chat: ''
+  interact:
+    actionbar: '&6&lBOSS BLAZE &7(x{stack}) > &c❤ {health} {progressbar}'
+    title: ''
+    chat: ''
+effects:
+  e1:
+    chance: 17.0
+    list: [ 'FOGO:10', 'EXPLOSAO:1', 'EMPURRAR:3' ]
+reward-amount: 1
+reward-ground: false
+rewards: [ '100,Reco4', '25,Reco9', '100,Reco14' ]

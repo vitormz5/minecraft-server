@@ -1,0 +1,36 @@
+#-----------------------------------------------------------
+#-
+#-                        zBuild
+#-                    Feito por: zMoon
+#-                  Skype: zmoon.pessoal
+#-                   (Não aceito spam)
+#-
+#-----------------------------------------------------------
+
+#Inscrevam-se: http://www.youtube.com/zMoon
+#Plugin pedido pelo user: Night Wollf
+
+# Aqui voce poderar configurar as mensagens e permissoes do plugin
+
+#-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+#Erro:  (Use "&" para colocar cores)
+ERRO: '&cERRO =/, nao foi possivel fazer isto'
+
+#Sem permissao: (Use "&" para colocar cores, Use "@JOGADOR" para pegar o nome do jogador)
+SEMPERMISSAO: '§cVoce nao tem permissao para fazer isso @JOGADOR'
+
+#Exemplo: (Use "&" para colocar cores)
+EXEMPLO: '&cSintaxe incorreta! Use: /build [on/off]'
+
+#Entrou: (Use "&" para colocar cores, Use "@JOGADOR" para pegar o nome do jogador)
+ENTROU: '§aVoce entrou no modo build @JOGADOR'
+
+#Saiu: (Use "&" para colocar cores, Use "@JOGADOR" para pegar o nome do jogador)
+SAIU: '§cVoce saiu do modo build @JOGADOR'
+
+#-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+#Permissao para usar o comando:
+
+PERMISSAO: zbuild.command.build

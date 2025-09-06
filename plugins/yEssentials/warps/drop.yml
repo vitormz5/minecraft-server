@@ -1,0 +1,9 @@
+Name: drop
+Permission: yessentials.warp.drop
+Chat: §aVocê foi teleportado para a warp drop
+Title: §aVocê foi teleportado
+Actionbar: §aVocê foi teleportado
+Location: Spawn;381.44063900334913;94.0;-16309.480915733751;182.89372;6.7499804
+Sound: NONE
+Particula: NONE
+Tempo: 0

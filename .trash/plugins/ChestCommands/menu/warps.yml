@@ -1,0 +1,157 @@
+##############################
+#+                          +#
+#   CONFIGURAÇÕES DO MENU    #
+#+                          +#
+##############################
+
+menu-settings:
+
+  # Nome - É o titulo do menu - OBRIGATÓRIO
+  name: '&8Locais do Servidor'
+
+  # Linhas - O número de linhas que tera o seu menu - OBRIGATÓRIO
+  # O número de linhas sera ignorado caso o tipo não for CHEST!
+  rows: 4
+  
+  # Tipo - O tipo do inventario que sera aberto(bau, dispenser etc..) - OBRIGATÓRIO
+  # Para ver a lista dos tipos validos acesse o arquivo ajuda.yml
+  type: CHEST
+
+  # Comando - Comando usado para abrir o menu. - OPCIONAL
+  # Para não queira usar um comando para abrir o menu deixe apenas as duas aspas em brancos. Exemplo: ''
+  # Caso você queira criar aliases para o comando coloque um ; depois do comando. Exemplo: 'menu; abrirmenu; abre;'
+  command: 'warp; warps; system:warp; system:warps'
+
+  # Atualização automatica - OPCIONAL
+  # Isto serve para atualizar os itens do menu automaticamente a cada X segundos.
+  auto-refresh: 5
+
+  # Comandos ao abrir - Comandos ou tarefas executadas ao abrir o menu - OPCIONAL
+  # Util caso você queira colocar um mvp ao abrir o MENU ou caso você queira colocar uma mensagem.
+  open-action: ''
+
+  # Abrir menu com - Item que ao ser clicado abre o men - OPCIONAL
+  # Este menu sera aberto quando o player clicar com o botão direito segurando uma lã laranja [35:1]
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+# Este primeiro item chamado item-de-testes contem todas as explicações e todas as opções que você pode usar.
+
+# ID/Nome do Icone (não pode ser repetido!)
+1:
+  LEFT-CLICK-COMMAND: 'spawn'
+  NAME: '&aSpawn'
+  LORE:
+    - '&7O spawn é onde todos se reunem,'
+    - '&7faça novos amigos, interaja, etc...'
+    - ''
+    - '&eClique para acessar.'
+    - '&e ┗ &fAcesso rápido: &7(/spawn)'
+  DATA-VALUE: 3
+  ID: 397
+  KEEP-OPEN: true
+  SLOT: 11
+  SKULL-URL: 'http://textures.minecraft.net/texture/b1dd4fe4a429abd665dfdb3e21321d6efa6a6b5e7b956db9c5d59c9efab25'
+2:
+  LEFT-CLICK-COMMAND: 'warp terrenos'
+  NAME: '&aTerrenos'
+  LORE:
+    - '&7Farme, venda itens e faça amigos,'
+    - '&7tudo apenas em seu local.'
+    - ''
+    - '&eClique para acessar.'
+    - '&e ┗ &fAcesso rápido: &7(/warp terrenos)'
+  DATA-VALUE: 3
+  ID: 397
+  KEEP-OPEN: true
+  SLOT: 12
+  SKULL-URL: 'http://textures.minecraft.net/texture/16bb9fb97ba87cb727cd0ff477f769370bea19ccbfafb581629cd5639f2fec2b'
+3:
+  LEFT-CLICK-COMMAND: 'mina'
+  NAME: '&aÁrea de Mineração'
+  LORE:
+    - '&7Minere muito para conseguir comprar'
+    - '&7spawners, e muito mais.'
+    - ''
+    - '&eClique para acessar.'
+    - '&e ┗ &fAcesso rápido: &7(/mina)'
+  DATA-VALUE: 3
+  ID: 397
+  KEEP-OPEN: true
+  SLOT: 13
+  SKULL-URL: 'http://textures.minecraft.net/texture/11ed9abf51fe4ea84cfcb27297f1bc54cd382edf85e7bd6e75ecca2b806611' 
+4:
+  LEFT-CLICK-COMMAND: 'loja'
+  NAME: '&aLoja Oficial'
+  LORE:
+    - '&7Área destinada à compra de produtos,'
+    - '&7seja em loja física ou virtual.'
+    - ''
+    - '&eClique para acessar.'
+    - '&e ┗ &fAcesso rápido: &7(/loja)'
+  DATA-VALUE: 3
+  ID: 397
+  KEEP-OPEN: true
+  SLOT: 23
+  SKULL-URL: 'http://textures.minecraft.net/texture/e36e94f6c34a35465fce4a90f2e25976389eb9709a12273574ff70fd4daa6852'
+8:
+  LEFT-CLICK-COMMAND: 'warp encantar'
+  NAME: '&aArea de Encantamentos'
+  LORE:
+    - '&7Encante seus itens e deixe-os cada vez'
+    - '&7mais poderosos para futuras batalhas.'
+    - ''
+    - '&eClique para acessar.'
+    - '&e ┗ &fAcesso rápido: &7(/warp encantar)'
+  DATA-VALUE: 3
+  ID: 397
+  KEEP-OPEN: true
+  SLOT: 15
+  SKULL-URL: 'http://textures.minecraft.net/texture/1762a15b04692a2e4b3fb3663bd4b78434dce1732b8eb1c7a9f7c0fbf6f'
+11:
+  LEFT-CLICK-COMMAND: 'crates'
+  NAME: '&aAbertura de Chaves'
+  LORE:
+    - '&7Abra suas chaves para conseguir' 
+    - '&7itens raros ou divinos.'
+    - ''
+    - '&eClique para acessar.'
+    - '&e ┗ &fAcesso rápido: &7(/crates)'
+  DATA-VALUE: 3
+  ID: 397
+  KEEP-OPEN: true
+  SLOT: 21
+  SKULL-URL: 'http://textures.minecraft.net/texture/d08ce7deba56b726a832b61115ca163361359c30434f7d5e3c3faa6fe4052'
+13:
+  LEFT-CLICK-COMMAND: 'spawners'
+  NAME: '&aCompra de Spawners'
+  LORE:
+    - '&7Compre spawners e evoluia' 
+    - '&7dentro do servidor.'
+    - ''
+    - '&eClique para acessar.'
+    - '&e ┗ &fAcesso rápido: &7(/spawners)'
+  DATA-VALUE: 3
+  ID: 397
+  KEEP-OPEN: true
+  SLOT: 22
+  SKULL-URL: 'http://textures.minecraft.net/texture/647e2e5d55b6d04943519bed2557c6329e33b60b909dee8923cd88b115210'
+15:
+  LEFT-CLICK-COMMAND: 'pesca'
+  NAME: '&aÁrea de Pesca'
+  LORE:
+    - '&7Pesque e ganhe itens raros' 
+    - '&7dentro do servidor.'
+    - ''
+    - '&eClique para acessar.'
+    - '&e ┗ &fAcesso rápido: &7(/pesca)'
+  DATA-VALUE: 3
+  ID: 397
+  KEEP-OPEN: true
+  SLOT: 14
+  SKULL-URL: 'http://textures.minecraft.net/texture/6fd3129a8d446c3242ceec5ef631c2ef161a18d493c875a4abb7f5127b44848c'

@@ -1,0 +1,12 @@
+# MineResetLite Arquivo de configuração
+# Se você tem vários mundos e deseja que apenas os mundos em que as minas estão recebam
+# notificações de quando a mina vai resetar automaticamente defina isso como true.
+broadcast-in-world-only: false
+# Se você quer que apenas os jogadores que estão na mina recebam as notificações
+# de quando a mina vai resetar automaticamente defina isso como true.
+broadcast-nearby-only: false
+# O Plugin MineResetLite suporta varios arquivos de linguagem.
+#  Caso você queira editar alguma mensagem acesse o arquivo phrases.properties dentro da JAR do plugin.
+# Caso queira obter mais idiomas acesse http://dev.bukkit.org/server-mods/mineresetlite/pages/internationalization/
+# Por padrão você deve deixar 'brasil' mas queira usar a tradução padrão do plugin coloque 'portugal'
+locale: brasil

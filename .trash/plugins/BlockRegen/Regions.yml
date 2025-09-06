@@ -1,0 +1,12 @@
+# BlockRegen
+# 
+# Developer(s): Aurorion, Wertik1206
+# Version: 3.21.0
+
+Regions:
+  Cave:
+    All: true
+    Presets: []
+    Priority: 1
+    Min: Spawn;-2557.0;31.0;825.0
+    Max: Spawn;-2186.0;230.0;1135.0

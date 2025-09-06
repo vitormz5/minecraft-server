@@ -1,0 +1,10 @@
+#Please don't Change this
+CONFIG-VERSION: 1
+
+NO-PERM-COMMAND-OPEN-TABLE: '&cApenas jogadores VIP podem abrir uma Mesa de Encantamentos virtual.'
+NO-PERM-COMMAND-OPEN-ANVIL: '&cApenas jogadores VIP podem abrir uma bigorna virtual.'
+PLAYER-OFFLINE: '&cEste jogador está offline.'
+NO-PERM: '&cVocê não tem permissão para fazer isso.'
+TABLE-OPENED: '&aVocê abriu uma Mesa de Encantamentos para %player%.'
+ANVIL-OPENED: '&aVocê abriu uma bigorna para %player%.'
+PLUGIN-RELOADED: '&aConfigurações recarregadas com sucesso.'

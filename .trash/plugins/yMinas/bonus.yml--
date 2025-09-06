@@ -1,0 +1,49 @@
+Bonus:
+  vip:
+    Ordem: 1
+    Permissao: 'vip.vip'
+    Display: '&7[VIP]'
+    Bonus: 1.0
+    BonusBloco: 0.0
+  vip+:
+    Ordem: 2
+    Permissao: 'vip.vip+'
+    Display: '&7[VIP+]'
+    Bonus: 2.0
+    BonusBloco: 0.0
+  mvp:
+    Ordem: 3
+    Permissao: 'vip.mvp'
+    Display: '&7[MVP]'
+    Bonus: 3.0
+    BonusBloco: 0.0
+  elite:
+    Ordem: 4
+    Permissao: 'vip.elite'
+    Display: '&7[Elite]'
+    Bonus: 4.0
+    BonusBloco: 0.0
+  zenith:
+    Ordem: 5
+    Permissao: 'vip.zenith'
+    Display: '&7[Zenith]'
+    Bonus: 5.0
+    BonusBloco: 0.0
+  invest:
+    Ordem: 6
+    Permissao: 'vip.invest'
+    Display: '&7[Invest]'
+    Bonus: 7.0
+    BonusBloco: 0.0
+  invest+:
+    Ordem: 7
+    Permissao: 'vip.invest+'
+    Display: '&7[Invest+]'
+    Bonus: 10.0
+    BonusBloco: 0.0
+  invest++:
+    Ordem: 8
+    Permissao: 'vip.invest+'
+    Display: '&7[Invest+]'
+    Bonus: 50.0
+    BonusBloco: 0.0

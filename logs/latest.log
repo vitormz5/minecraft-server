@@ -1,0 +1,953 @@
+[04:42:59] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[04:42:59] [Server thread/INFO]: Loading properties
+[04:42:59] [Server thread/INFO]: Default game type: SURVIVAL
+[04:42:59] [Server thread/INFO]: This server is running PandaSpigot version git-PandaSpigot-154 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT) (Git: a88a3cd)
+[04:42:59] [Server thread/INFO]: Debug logging is disabled
+[04:42:59] [Server thread/INFO]: Server Ping Player Sample Count: 12
+
+[04:42:59] [Server thread/INFO]: Spigot Timings: true - Verbose: true - Interval: 5m - Length: 60m
+[04:42:59] [Server thread/INFO]: Using 4 threads for Netty based IO
+[04:43:00] [Server thread/INFO]: Data value allowed items: 
+[04:43:00] [Server thread/INFO]: Generating keypair
+[04:43:01] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:20717
+[04:43:01] [Server thread/INFO]: Using default channel type
+[04:43:02] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[04:43:04] [Server thread/INFO]: [LuckPerms] Loading LuckPerms v5.5.9
+[04:43:05] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[04:43:05] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.8-SNAPSHOT;cd4729f
+[04:43:05] [Server thread/INFO]: [nChat] Loading nChat v5.6.55
+[04:43:06] [Server thread/INFO]: [CustomFishing] Loading CustomFishing v4.3.5
+[04:43:06] [Server thread/INFO]: [PlaceholderAPI] Loading PlaceholderAPI v2.11.6
+[04:43:06] [Server thread/INFO]: [Gladiador] Loading Gladiador v1.1.0
+[04:43:06] [Server thread/INFO]: [HolographicDisplays] Loading HolographicDisplays v3.0.4
+[04:43:06] [Server thread/INFO]: [Repair] Loading Repair v1.0
+[04:43:06] [Server thread/INFO]: [CaixasMisteriosas] Loading CaixasMisteriosas v1.0
+[04:43:06] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v5.3.0
+[04:43:07] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.1-TRADUZIDA
+[04:43:07] [Server thread/INFO]: [AdvancedPortals] Loading AdvancedPortals v0.0.41
+[04:43:07] [Server thread/INFO]: [ItensEspeciais] Loading ItensEspeciais v1.5
+[04:43:07] [Server thread/INFO]: [SkinsRestorer] Loading SkinsRestorer v15.7.10
+[04:43:07] [Server thread/INFO]: [F_Leilao] Loading F_Leilao v1.0BETA
+[04:43:07] [Server thread/INFO]: [F_Leilao] Carregando plugin...
+[04:43:07] [Server thread/INFO]: [packetevents] Loading packetevents v2.9.4
+[04:43:08] [Server thread/INFO]: [JH_Chain] Loading JH_Chain v2.6.6
+[04:43:08] [Server thread/INFO]: [mcMMO] Loading mcMMO v1.5.04-SNAPSHOT-b${BUILD_NUMBER}
+[04:43:08] [Server thread/INFO]: [LegacyKB] Loading LegacyKB v2.0.2
+[04:43:08] [Server thread/INFO]: [PlugManX] Loading PlugManX v2.4.1
+[04:43:08] [Server thread/INFO]: [Vault] Loading Vault v1.7.3-b131
+[04:43:08] [Server thread/INFO]: [MyCommand] Loading MyCommand v5.7.4
+[04:43:08] [Server thread/INFO]: [TitleManager] Loading TitleManager v2.3.6
+[04:43:08] [Server thread/INFO]: [PlayerProfiles] Loading PlayerProfiles v7.0.0
+[04:43:08] [Server thread/INFO]: [ChestShop] Loading ChestShop v3.8.12
+[04:43:08] [Server thread/INFO]: [DecentHolograms] Loading DecentHolograms v2.9.6
+[04:43:08] [Server thread/INFO]: [WorldGuardFlyStop] Loading WorldGuardFlyStop v1.4
+[04:43:08] [Server thread/INFO]: [AdvancedBan] Loading AdvancedBan v2.3.0
+[04:43:08] [Server thread/INFO]: [LPX] Loading LPX v3.6.7
+[04:43:11] [Server thread/INFO]: [PlotSquared] Loading PlotSquared v3.823
+[04:43:11] [Server thread/INFO]: [ItemEdit] Loading ItemEdit v3.7.4
+[04:43:11] [Server thread/INFO]: [SirVIP] Loading SirVIP v1.6
+[04:43:11] [Server thread/INFO]: [Multiverse-Core] Loading Multiverse-Core v2.5-b699
+[04:43:11] [Server thread/INFO]: [LeafPlugins] Loading LeafPlugins v1.9.2
+[04:43:11] [Server thread/INFO]: [LeafPlugins] Consultando dados para inicializar... (60s maximo)
+[04:43:12] [Server thread/INFO]: [Citizens] Loading Citizens v2.0.30-SNAPSHOT (build 2639)
+[04:43:12] [Server thread/INFO]: [Vulcan] Loading Vulcan v2.9.7.2
+[04:43:12] [Server thread/INFO]: [Shopkeepers] Loading Shopkeepers v2.2.1
+[04:43:12] [Server thread/INFO]: [ChestCommands] Loading ChestCommands v3.1.4
+[04:43:12] [Server thread/INFO]: [yPlugins] Loading yPlugins v3.5.3
+[04:43:14] [Server thread/INFO]: [yPlugins] IP da máquina: 191.96.81.84:20717
+[04:43:14] [Server thread/INFO]: [yPlugins] Plugins localizados: ["yEventos","yCombatLog","yEssentials","yEconomy","yKillRank","ySpawners","yTops","yGuerra","ySpawnersShop","yLixeiro","yClans","yLojas","yStatsView","yPescaSimples"]
+[04:43:14] [Server thread/INFO]: [yPlugins] [LoaderV1] - Plugins encontrados para o IP: [yReparacao, yRankup, yEconomy, yPescaSimples]
+[04:43:17] [Server thread/INFO]: [yPlugins] Carregando 16 plugins, por favor aguarde...
+[04:43:30] [Server thread/INFO]: [yKillRank] Loading yKillRank v1.2.2
+[04:43:30] [Server thread/INFO]: [yCombatLog] Loading yCombatLog v1.5.1
+[04:43:30] [Server thread/INFO]: [yCombatLog] API registrada com sucesso.
+[04:43:30] [Server thread/INFO]: [yTops] Loading yTops v1.7.6
+[04:43:30] [Server thread/INFO]: [yTops] API registrada com sucesso.
+[04:43:30] [Server thread/INFO]: [yPescaSimples] Loading yPescaSimples v2.0.0
+[04:43:30] [Server thread/INFO]: [ySpawnersShop] Loading ySpawnersShop v1.4.9
+[04:43:30] [Server thread/INFO]: [ySpawnersShop] API registrada com sucesso.
+[04:43:30] [Server thread/INFO]: [yCore] Loading yCore v1.0.0
+[04:43:30] [Server thread/INFO]: [yCore] API registrada com sucesso.
+[04:43:30] [Server thread/INFO]: [yStatsView] Loading yStatsView v2.1.4
+[04:43:30] [Server thread/INFO]: [yEssentials] Loading yEssentials v2.7.9
+[04:43:30] [Server thread/INFO]: [yGuerra] Loading yGuerra v2.8.7
+[04:43:30] [Server thread/INFO]: [yGuerra] API registrada com sucesso.
+[04:43:31] [Server thread/INFO]: [yClans] Loading yClans v2.4.7
+[04:43:31] [Server thread/INFO]: [yClans] API registrada com sucesso.
+[04:43:31] [Server thread/INFO]: [yLixeiro] Loading yLixeiro v2.0.4
+[04:43:31] [Server thread/INFO]: [yPlotCore] Loading yPlotCore v1.0.0
+[04:43:31] [Server thread/INFO]: [yPlotCore] API registrada com sucesso.
+[04:43:31] [Server thread/INFO]: [yLojas] Loading yLojas v2.4.8
+[04:43:31] [Server thread/INFO]: [yEventos] Loading yEventos v2.3.7
+[04:43:31] [Server thread/INFO]: [yEventos] API registrada com sucesso.
+[04:43:31] [Server thread/INFO]: [yEconomy] Loading yEconomy v2.0.2
+[04:43:31] [Server thread/INFO]: [yEconomy] Plugin registrado ao Vault com sucesso.
+[04:43:31] [Server thread/INFO]: [yEconomy] API registrada com sucesso.
+[04:43:31] [Server thread/INFO]: [ySpawners] Loading ySpawners v2.7.1
+[04:43:31] [Server thread/INFO]: [ySpawners] API registrada com sucesso.
+[04:43:40] [Server thread/INFO]: [TAB] Loading TAB v5.2.4
+[04:43:40] [Server thread/INFO]: [CommandNPC] Loading CommandNPC v1.9.1
+[04:43:40] [Server thread/INFO]: [MineResetLite] Loading MineResetLite v0.4.8
+[04:43:40] [Server thread/INFO]: [LeafMito] Loading LeafMito v1.1.6
+[04:43:40] [Server thread/INFO]: [yReparacao] Loading yReparacao v1.1.2
+[04:43:40] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.9
+[04:43:41] [Server thread/INFO]:         __    
+[04:43:41] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.9
+[04:43:41] [Server thread/INFO]:   |___ |      Running on Bukkit - PandaSpigot
+[04:43:41] [Server thread/INFO]: 
+[04:43:41] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[04:43:42] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[04:43:42] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[04:43:43] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 2794ms)
+[04:43:43] [Server thread/INFO]: [nChat] Enabling nChat v5.6.55
+[04:43:46] [Server thread/INFO]: [nChat] Successful plugin core start (took 2.60s)
+[04:43:46] [Server thread/INFO]:           ___ _           _   
+[04:43:46] [Server thread/INFO]:   _ __   / __\ |__   __ _| |_ 
+[04:43:46] [Server thread/INFO]:  | '_ \ / /  | '_ \ / _` | __|
+[04:43:46] [Server thread/INFO]:  | | | / /___| | | | (_| | |_ 
+[04:43:46] [Server thread/INFO]:  |_| |_\____/|_| |_|\__,_|\__|
+[04:43:46] [Server thread/INFO]:                              
+[04:43:46] [Server thread/INFO]:  By: www.nickuc.com - V 5.6.55 DEVELOPMENT
+[04:43:46] [Server thread/INFO]: 
+[04:43:46] [Server thread/INFO]: [nChat] [WARN] Invalid domain in allowed-domains option: "https://www.youtube.com/watch?v=4Yh355Rd-Ps", domain=youtube, domainTld=com/watch?v=4Yh355Rd-Ps
+[04:43:46] [Server thread/INFO]: [nChat] [WARN] Invalid domain in allowed-domains option: "https:"
+[04:43:46] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: nchat [5.6.55]
+[04:43:47] [Server thread/INFO]: [nChat] Chat will be encoded with "md5-chat" component library
+[04:43:47] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.3.0
+[04:43:47] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.7.10
+[04:43:47] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m-------------------------/Warning\-------------------------[0;39m
+[04:43:47] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39mThis plugin is running in PROXY mode![0;39m
+[04:43:47] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39mYou have to put the same config.yml on all servers and on the proxy.[0;39m
+[04:43:47] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m(<proxy>/plugins/SkinsRestorer/)[0;39m
+[04:43:47] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m-------------------------\Warning/-------------------------[0;39m
+[04:43:49] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1mRunning on Minecraft [33;1m1.8.8[32;1m.[0;39m
+[04:43:49] [Server thread/WARN]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[33;1mProxy mode API is enabled (server.proxyMode.api), but MySQL is not set up, this is not supported. You must configure MySQL on all servers and on the proxy and use the same database.[0;39m
+[04:43:49] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skinsrestorer [15.7.10]
+[04:43:49] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39mPlaceholderAPI expansion registered![0;39m
+[04:43:49] [Server thread/INFO]: [mcMMO] Enabling mcMMO v1.5.04-SNAPSHOT-b${BUILD_NUMBER}
+[04:43:52] [Server thread/INFO]: [PlugManX] Enabling PlugManX v2.4.1
+[04:43:53] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[04:43:53] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[04:43:53] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[04:43:53] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[04:43:53] [Server thread/INFO]: [PlotSquared] Enabling PlotSquared v3.823
+[04:43:53] [Server thread/WARN]: java.lang.NullPointerException: Cannot invoke "String.indexOf(int)" because "commit" is null
+
+[04:43:53] [Server thread/WARN]: 	at com.intellectualcrafters.plot.PlotVersion.<init>(PlotVersion.java:17)
+
+[04:43:53] [Server thread/WARN]: 	at com.intellectualcrafters.plot.PlotVersion.tryParse(PlotVersion.java:26)
+
+[04:43:53] [Server thread/WARN]: 	at com.intellectualcrafters.plot.PS.setupConfig(PS.java:1559)
+
+[04:43:53] [Server thread/WARN]: 	at com.intellectualcrafters.plot.PS.setupConfigs(PS.java:1595)
+
+[04:43:53] [Server thread/WARN]: 	at com.intellectualcrafters.plot.PS.<init>(PS.java:103)
+
+[04:43:53] [Server thread/WARN]: 	at com.plotsquared.bukkit.BukkitMain.onEnable(BukkitMain.java:171)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:321)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:332)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:454)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugin(CraftServer.java:393)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.enablePlugins(CraftServer.java:352)
+
+[04:43:54] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:237)
+
+[04:43:54] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:590)
+
+[04:43:54] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.MinecraftServer.lambda$spin$0(MinecraftServer.java:129)
+
+[04:43:54] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[04:43:54] [Server thread/INFO]: PlotSquared version is PlotSquared-NoVer-SNAPSHOT
+
+[04:43:54] [Server thread/WARN]: java.lang.NoSuchFieldException: modifiers
+
+[04:43:54] [Server thread/WARN]: 	at java.base/java.lang.Class.getDeclaredField(Class.java:2782)
+
+[04:43:54] [Server thread/WARN]: 	at com.intellectualcrafters.plot.config.Config.setAccessible(Config.java:357)
+
+[04:43:54] [Server thread/WARN]: 	at com.intellectualcrafters.plot.config.Config.save(Config.java:207)
+
+[04:43:54] [Server thread/WARN]: 	at com.intellectualcrafters.plot.config.Config.save(Config.java:110)
+
+[04:43:54] [Server thread/WARN]: 	at com.intellectualcrafters.plot.config.Settings.save(Settings.java:30)
+
+[04:43:54] [Server thread/WARN]: 	at com.intellectualcrafters.plot.PS.setupConfig(PS.java:1565)
+
+[04:43:54] [Server thread/WARN]: 	at com.intellectualcrafters.plot.PS.setupConfigs(PS.java:1595)
+
+[04:43:54] [Server thread/WARN]: 	at com.intellectualcrafters.plot.PS.<init>(PS.java:103)
+
+[04:43:54] [Server thread/WARN]: 	at com.plotsquared.bukkit.BukkitMain.onEnable(BukkitMain.java:171)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:321)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:332)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:454)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugin(CraftServer.java:393)
+
+[04:43:54] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.enablePlugins(CraftServer.java:352)
+
+[04:43:54] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:237)
+
+[04:43:54] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:590)
+
+[04:43:54] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.MinecraftServer.lambda$spin$0(MinecraftServer.java:129)
+
+[04:43:54] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[04:43:54] [Server thread/INFO]: Terrenos -  PlotSquared is using online UUIDs
+[04:43:55] [Server thread/INFO]: PlotSquared is now enabled
+[04:43:55] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: plotsquared [legacy-1.0]
+[04:43:55] [Server thread/INFO]: Terrenos - PlaceholderAPI found! Hook activated.
+[04:43:55] [Server thread/INFO]: [yPlugins] Enabling yPlugins v3.5.3
+[04:43:55] [Server thread/INFO]: [yKillRank] Enabling yKillRank v1.2.2
+[04:43:55] [Server thread/INFO]: [yKillRank] Plugin carregado.
+[04:43:55] [Server thread/INFO]: [yKillRank] Carregando sistemas.
+[04:43:55] [Server thread/INFO]: [yCombatLog] Enabling yCombatLog v1.5.1
+[04:43:55] [Server thread/INFO]: [yCombatLog] Plugin carregado.
+[04:43:55] [Server thread/INFO]: [yCombatLog] Carregando sistemas.
+[04:43:55] [Server thread/INFO]: [yTops] Enabling yTops v1.7.6
+[04:43:55] [Server thread/INFO]: [yTops] Plugin carregado.
+[04:43:55] [Server thread/INFO]: [yTops] Carregando sistemas.
+[04:43:55] [Server thread/INFO]: [yPescaSimples] Enabling yPescaSimples v2.0.0
+[04:43:55] [Server thread/INFO]: [yPescaSimples] Plugin carregado.
+[04:43:55] [Server thread/INFO]: [yPescaSimples] Carregando sistemas.
+[04:43:55] [Server thread/INFO]: [ySpawnersShop] Enabling ySpawnersShop v1.4.9
+[04:43:55] [Server thread/INFO]: [ySpawnersShop] Plugin carregado.
+[04:43:55] [Server thread/INFO]: [ySpawnersShop] Carregando sistemas.
+[04:43:55] [Server thread/INFO]: [yCore] Enabling yCore v1.0.0
+[04:43:55] [Server thread/INFO]: [yCore] Plugin carregado.
+[04:43:55] [Server thread/INFO]: [yCore] Carregando sistemas.
+[04:43:56] [Server thread/INFO]: [yStatsView] Enabling yStatsView v2.1.4
+[04:43:56] [Server thread/INFO]: [yStatsView] Plugin carregado.
+[04:43:56] [Server thread/INFO]: [yStatsView] Carregando sistemas.
+[04:43:56] [Server thread/INFO]: [yEssentials] Enabling yEssentials v2.7.9
+[04:43:56] [Server thread/INFO]: [yEssentials] Plugin carregado.
+[04:43:56] [Server thread/INFO]: [yEssentials] Carregando sistemas.
+[04:43:56] [Server thread/INFO]: [yEssentials] Comandos registrados.
+[04:43:56] [Server thread/INFO]: [yGuerra] Enabling yGuerra v2.8.7
+[04:43:56] [Server thread/INFO]: [yGuerra] Plugin carregado.
+[04:43:56] [Server thread/INFO]: [yGuerra] Carregando sistemas.
+[04:43:56] [Server thread/INFO]: [yGuerra] 5 tipo(s) carregado(s): [corredor.yml, danca.yml, gladiador.yml, killer.yml, minigladiador.yml]
+[04:43:56] [Server thread/INFO]: [yGuerra] 1 embed carregado(s): [evento_glad]
+[04:43:56] [Server thread/INFO]: [yClans] Enabling yClans v2.4.7
+[04:43:56] [Server thread/INFO]: [yClans] Plugin carregado.
+[04:43:56] [Server thread/INFO]: [yClans] Carregando sistemas.
+[04:43:56] [Server thread/INFO]: [yLixeiro] Enabling yLixeiro v2.0.4
+[04:43:56] [Server thread/INFO]: [yLixeiro] Plugin carregado.
+[04:43:56] [Server thread/INFO]: [yLixeiro] Carregando sistemas.
+[04:43:57] [Server thread/INFO]: [yPlotCore] Enabling yPlotCore v1.0.0
+[04:43:57] [Server thread/INFO]: [yPlotCore] Plugin carregado.
+[04:43:57] [Server thread/INFO]: [yPlotCore] Carregando sistemas.
+[04:43:57] [Server thread/INFO]: [yLojas] Enabling yLojas v2.4.8
+[04:43:57] [Server thread/INFO]: [yLojas] Plugin carregado.
+[04:43:57] [Server thread/INFO]: [yLojas] Carregando sistemas.
+[04:43:57] [Server thread/INFO]: [yEventos] Enabling yEventos v2.3.7
+[04:43:57] [Server thread/INFO]: [yEventos] Plugin carregado.
+[04:43:57] [Server thread/INFO]: [yEventos] Carregando sistemas.
+[04:43:57] [Server thread/INFO]: [yEventos] 8 eventos-chat(s) carregado(s): [fastclick, first, jackpot, lottery, math, phrase, quiz, unscramble]
+[04:43:57] [Server thread/INFO]: [yEventos] 2 eventos-other(s) carregado(s): [fastcraft, voting]
+[04:43:57] [Server thread/INFO]: [yEventos] 10 eventos-in-person(s) carregado(s): [dropper, fight, maze, paintball, parkour, race, restone, spleef, splegg, sumo]
+[04:43:57] [Server thread/INFO]: [yEconomy] Enabling yEconomy v2.0.2
+[04:43:57] [Server thread/INFO]: [yEconomy] Plugin carregado.
+[04:43:57] [Server thread/INFO]: [yEconomy] Carregando sistemas.
+[04:43:57] [Server thread/INFO]: [ySpawners] Enabling ySpawners v2.7.1
+[04:43:57] [Server thread/INFO]: [ySpawners] Plugin carregado.
+[04:43:57] [Server thread/INFO]: [ySpawners] Carregando sistemas.
+[04:43:57] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
+[04:43:57] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[04:43:57] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[04:43:57] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[04:43:57] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[04:43:57] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[04:43:57] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[04:43:57] [Server thread/INFO]: Preparing level "world"
+[04:43:57] [Server thread/INFO]: -------- World Settings For [world] --------
+[04:43:57] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[04:43:57] [Server thread/INFO]: Clear tick list: false
+[04:43:57] [Server thread/INFO]: Experience Merge Radius: 3.0
+[04:43:57] [Server thread/INFO]: Mob Spawn Range: 4
+[04:43:57] [Server thread/INFO]: Anti X-Ray: false
+[04:43:57] [Server thread/INFO]: 	Engine Mode: 1
+[04:43:57] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[04:43:57] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[04:43:57] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[04:43:57] [Server thread/INFO]: Cactus Growth Modifier: 1000%
+[04:43:57] [Server thread/INFO]: Cane Growth Modifier: 1000%
+[04:43:57] [Server thread/INFO]: Melon Growth Modifier: 1000%
+[04:43:57] [Server thread/INFO]: Mushroom Growth Modifier: 1000%
+[04:43:57] [Server thread/INFO]: Pumpkin Growth Modifier: 1000%
+[04:43:57] [Server thread/INFO]: Sapling Growth Modifier: 1000%
+[04:43:57] [Server thread/INFO]: Wheat Growth Modifier: 1000%
+[04:43:57] [Server thread/INFO]: NetherWart Growth Modifier: 1000%
+[04:43:57] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[04:43:57] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[04:43:57] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[04:43:57] [Server thread/INFO]: Random Lighting Updates: false
+[04:43:57] [Server thread/INFO]: Structure Info Saving: true
+[04:43:57] [Server thread/INFO]: Sending up to 10 chunks per packet
+[04:43:57] [Server thread/INFO]: Max Entity Collisions: 8
+[04:43:57] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[04:43:57] [Server thread/INFO]: Max TNT Explosions: 100
+[04:43:57] [Server thread/INFO]: Item Despawn Rate: 6000
+[04:43:57] [Server thread/INFO]: Item Merge Radius: 2.5
+[04:43:57] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[04:43:57] [packetevents-update-check-thread/INFO]: [packetevents] There is an update available for packetevents! Your build: (2.3.0) | Latest released build: (2.9.5)
+[04:43:57] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[04:43:57] [Server thread/INFO]: View Distance: 10
+[04:43:57] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[04:43:57] [Server thread/INFO]: -------- World Settings For [world] --------
+[04:43:57] [Server thread/INFO]: Keep spawn chunk loaded: true
+[04:43:57] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[04:43:57] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[04:43:57] [Server thread/INFO]: World async lighting: false
+[04:43:57] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[04:43:57] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[04:43:57] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[04:43:57] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[04:43:57] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[04:43:57] [Server thread/INFO]: Water over lava flow speed: 5
+[04:43:57] [Server thread/INFO]: Fix TNT cannons: false
+[04:43:57] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[04:43:58] [Server thread/INFO]: Preparing start region for level 0 (Seed: 0)
+[04:43:59] [Server thread/INFO]: Preparing spawn area: 25%
+[04:44:00] [Server thread/INFO]: Preparing spawn area: 52%
+[04:44:00] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.8-SNAPSHOT;cd4729f
+[04:44:00] [Server thread/INFO]: WEPIF: Usando a API Bukkit para configurar as permissoes.
+[04:44:00] [Server thread/INFO]: [WorldEdit] Usando com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_8_R3 como o adaptador Bukkit. 
+[04:44:00] [Server thread/WARN]: [WorldEdit] WorldEdit detectou que voce esta usando o Java 7 (com base na versão detectada21.0.5).
+[04:44:00] [Server thread/WARN]: [WorldEdit] O WorldEdit deixara de suportar Java menos que a versao 8 no futuro, devido ao Java 7 ser o EOL desde abril de 2015. Atualize seu servidor para o Java 8.
+[04:44:00] [Server thread/INFO]: [CustomFishing] Enabling CustomFishing v4.3.5
+[04:44:01] [Server thread/INFO]: [CustomFishing] Loading fishing reward 'Demo Reward'
+[04:44:01] [Server thread/INFO]: [CustomFishing] &eCommand &f/fishing &ealready used by mcMMO, we take it over...
+[04:44:01] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.11.6
+[04:44:02] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[04:44:02] [Server thread/INFO]: [Gladiador] Enabling Gladiador v1.1.0
+[04:44:02] [Server thread/WARN]: [Gladiador] [Gladiador] Mundo 'Glads' não encontrado. Usando: world
+[04:44:02] [Server thread/INFO]: [Gladiador] [Gladiador] Habilitado.
+[04:44:02] [Server thread/INFO]: [HolographicDisplays] Enabling HolographicDisplays v3.0.4
+[04:44:02] [Server thread/INFO]: [Repair] Enabling Repair v1.0
+[04:44:02] [Server thread/INFO]: 
+[04:44:02] [Server thread/INFO]: 
+[04:44:02] [Server thread/INFO]: ██████╗ ███████╗██████╗  █████╗ ██╗██████╗
+[04:44:02] [Server thread/INFO]: ██╔══██╗██╔════╝██╔══██╗██╔══██╗██║██╔══██╗
+[04:44:02] [Server thread/INFO]: ██████╔╝█████╗  ██████╔╝███████║██║██████╔╝
+[04:44:02] [Server thread/INFO]: ██╔══██╗██╔══╝  ██╔═══╝ ██╔══██║██║██╔══██╗
+[04:44:02] [Server thread/INFO]: ██║  ██║███████╗██║     ██║  ██║██║██║  ██║
+[04:44:02] [Server thread/INFO]: ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝
+[04:44:02] [Server thread/INFO]: 
+[04:44:02] [Server thread/INFO]: Plugin Repair habilitado com sucesso!
+[04:44:02] [Server thread/INFO]: 
+[04:44:02] [Server thread/INFO]: [CaixasMisteriosas] Enabling CaixasMisteriosas v1.0
+[04:44:02] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.1-TRADUZIDA
+[04:44:02] [Server thread/INFO]: [WorldGuard] (world) A inginicao da TNT NAO esta bloqueada.
+[04:44:02] [Server thread/INFO]: [WorldGuard] (world) Os isqueiros NAO estao bloqueados.
+[04:44:02] [Server thread/INFO]: [WorldGuard] (world) O fogo da lava esta bloqueado.
+[04:44:02] [Server thread/INFO]: [WorldGuard] (world) A propagacao do fogo NAO esta bloqueada.
+[04:44:02] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'world'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[04:44:02] [Server thread/INFO]: [WorldGuard] Carregando region data...
+[04:44:03] [Server thread/INFO]: [AdvancedPortals] Enabling AdvancedPortals v0.0.41
+[04:44:03] [Server thread/INFO]: [AdvancedPortals] Bukkit version detected v1_8_R3
+[04:44:03] [Server thread/INFO]: [AdvancedPortals] Old version detected, changing chat method
+[04:44:03] [Server thread/INFO]: [AdvancedPortals] Using old effect name: PORTAL_TRAVEL
+[04:44:03] [Server thread/INFO]: [AdvancedPortals] Using old effect name: ENDERMAN_TELEPORT
+[04:44:03] [Server thread/INFO]: [AdvancedPortals] Using old effect name: EXPLODE
+[04:44:03] [Server thread/INFO]: Advanced portals have been successfully enabled!
+[04:44:03] [Server thread/INFO]: [ItensEspeciais] Enabling ItensEspeciais v1.5
+[04:44:03] [Server thread/INFO]: [ItensEspeciais] ObsidianBreaker nao encontrado, desativando addons!
+[04:44:03] [Server thread/INFO]: [F_Leilao] Enabling F_Leilao v1.0BETA
+[04:44:03] [Server thread/INFO]: [F_Leilao] Plugin ativado com sucesso!
+[04:44:03] [Server thread/INFO]: [F_Leilao] Versao: 1.0BETA
+[04:44:03] [Server thread/INFO]: [F_Leilao] Author: [LeoDevi]
+[04:44:03] [Server thread/INFO]: [packetevents] Enabling packetevents v2.9.4
+[04:44:03] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
+[04:44:03] [Server thread/INFO]: [JH_Chain] Enabling JH_Chain v2.6.6
+[04:44:03] [Server thread/INFO]: [LegacyKB] Enabling LegacyKB v2.0.2
+[04:44:03] [Server thread/INFO]: [MyCommand] Enabling MyCommand v5.7.4
+[04:44:03] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-* MyCommand v.5.7.4*-=-=-=-=-=-=-=-=-=-*
+[04:44:03] [Server thread/INFO]: | You're using a not fully supported server version. (v1_8_R3)
+[04:44:03] [Server thread/INFO]: | Hooked on Vault 1.7.3-b131
+[04:44:03] [Server thread/INFO]: | Command file(s) found : 2
+[04:44:03] [packetevents-update-check-thread/INFO]: [packetevents] There is an update available for PacketEvents! Your build: (2.9.4) | Latest release: (2.9.5)
+[04:44:03] [Server thread/INFO]: | Config : Ready.
+[04:44:03] [Server thread/INFO]: | ProtocolLib found, features availables (SignMenu)
+[04:44:03] [Server thread/INFO]: [MyCmd] RIGHT_CLICK_INTERACTION Block set item is null, check config.yml
+[04:44:03] [Server thread/INFO]: [MyCmd] RIGHT_CLICK_INTERACTION Block set item is null, check config.yml
+[04:44:03] [Server thread/INFO]: [MyCmd] PHYSICAL_INTERACTION Block set item is null, check config.yml
+[04:44:03] [Server thread/INFO]: [MyCmd] PHYSICAL_INTERACTION Block set item is null, check config.yml
+[04:44:03] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: mycommand [1.0.0]
+[04:44:03] [Server thread/INFO]: | Placeholder_API : Hooked, Ok.
+[04:44:03] [Server thread/INFO]: | Custom commands loaded : 8
+[04:44:04] [Server thread/INFO]: | New update available : MyCommand v5.7.5
+[04:44:04] [Server thread/INFO]: |          by emmerrei a.k.a. ivanfromitaly.           
+[04:44:04] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-=-*   Done!   *-=-=-=-=-=-=-=-=-=-=-*
+[04:44:04] [Server thread/INFO]: [TitleManager] Enabling TitleManager v2.3.6
+[04:44:04] [Server thread/INFO]: [PlayerProfiles] Enabling PlayerProfiles v7.0.0
+[04:44:04] [Server thread/INFO]: [PlayerProfiles] Found WorldGuard! Using WorldGuard API version 6
+[04:44:04] [Server thread/INFO]: [ChestShop] Enabling ChestShop v3.8.12
+[04:44:04] [Server thread/ERROR]: WARNING: you seem to not be using the Xerial SQLite driver.  See ORMLite docs on SQLite: http://ormlite.com/docs/sqlite
+[04:44:04] [Server thread/INFO]: creating table 'items'
+[04:44:04] [Server thread/INFO]: executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `items` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `code` VARCHAR NOT NULL ,  UNIQUE (`code`)) 
+[04:44:04] [Server thread/ERROR]: WARNING: you seem to not be using the Xerial SQLite driver.  See ORMLite docs on SQLite: http://ormlite.com/docs/sqlite
+[04:44:04] [Server thread/INFO]: creating table 'accounts'
+[04:44:04] [Server thread/INFO]: creating index 'accounts_shortName_idx' for table 'accounts
+[04:44:04] [Server thread/INFO]: executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `accounts` (`lastSeenName` VARCHAR NOT NULL , `name` VARCHAR NOT NULL , `shortName` VARCHAR NOT NULL , `uuid` VARCHAR NOT NULL , PRIMARY KEY (`name`) ) 
+[04:44:04] [Server thread/INFO]: executed create table statement changed 0 rows: CREATE INDEX IF NOT EXISTS `accounts_shortName_idx` ON `accounts` ( `shortName` )
+[04:44:04] [Server thread/INFO]: [ChestShop] Vault loaded! Found an economy plugin!
+[04:44:05] [Server thread/INFO]: [DecentHolograms] Enabling DecentHolograms v2.9.6
+[04:44:05] [Server thread/INFO]: [DecentHolograms] Initialized NMS adapter for v1_8_R3 (1.8.8).
+[04:44:05] [Server thread/INFO]: [NBTAPI] Found Minecraft: v1_8_R3! Trying to find NMS support
+[04:44:05] [Server thread/INFO]: [NBTAPI] NMS support 'MC1_8_R3' loaded!
+[04:44:05] [Server thread/INFO]: [NBTAPI] Using the plugin 'DecentHolograms' to create a bStats instance!
+[04:44:05] [Server thread/INFO]: [DecentHolograms] NBT-API loaded successfully.
+[04:44:05] [Server thread/INFO]: [WorldGuardFlyStop] Enabling WorldGuardFlyStop v1.4
+[04:44:05] [Server thread/INFO]: [AdvancedBan] Enabling AdvancedBan v2.3.0
+[04:44:05] [Server thread/INFO]: HikariPool-1 - Starting...
+[04:44:07] [Server thread/INFO]: HikariPool-1 - Driver does not support get/set network timeout for connections. (feature not supported)
+[04:44:07] [Server thread/INFO]: HikariPool-1 - Start completed.
+[04:44:07] [Server thread/INFO]: 
+ 
+[]=====[Enabling AdvancedBan]=====[]
+| Information:
+|   Name: AdvancedBan
+|   Developer: Leoko
+|   Version: 2.3.0
+|   Storage: HSQLDB (local)
+| Support:
+|   Github: https://github.com/DevLeoko/AdvancedBan/issues
+|   Discord: https://discord.gg/ycDG6rS
+| Twitter: @LeokoGar
+| Update:
+|   You have the newest version
+[]================================[]
+ 
+[04:44:07] [Server thread/INFO]: [LPX] Enabling LPX v3.6.7
+[04:44:08] [Server thread/INFO]: [LPX] LPX enabled!
+[04:44:08] [Server thread/INFO]: [LPX] License successfully validated!
+[04:44:08] [Server thread/INFO]: [ItemEdit] Enabling ItemEdit v3.7.4
+[04:44:08] [Server thread/INFO]: [ItemEdit] Selected Storage Type: YAML
+[04:44:08] [Server thread/INFO]: [ItemEdit] Hooking into Vault
+[04:44:08] [Server thread/INFO]: [ItemEdit] Hooking into PlaceHolderAPI
+[04:44:08] [Server thread/INFO]: [ItemEdit] placeholders:
+[04:44:08] [Server thread/INFO]: [ItemEdit]   %itemedit_amount_<{itemid}>_[{slot}]_[{player}]%
+[04:44:08] [Server thread/INFO]: [ItemEdit]     shows how many itemid player has on slot
+[04:44:08] [Server thread/INFO]: [ItemEdit]     <{itemid}> for item id on serveritem
+[04:44:08] [Server thread/INFO]: [ItemEdit]     [{slot}] for the slot where the item should be counted, by default inventory
+[04:44:08] [Server thread/INFO]: [ItemEdit]       Values: inventory (include offhand), equip (include offhand), inventoryandequip (include offhand), hand, offhand, head, chest, legs, feet
+[04:44:08] [Server thread/INFO]: [ItemEdit]     [{player}] for the player, by default self
+[04:44:08] [Server thread/INFO]: [ItemEdit]     example: %itemedit_amount_{my_item_id}_{hand}%
+[04:44:08] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: itemedit [1.0]
+[04:44:08] [Server thread/INFO]: [ItemEdit] # Enabled (took 208 ms)
+[04:44:09] [Server thread/INFO]: [SirVIP] Enabling SirVIP v1.6
+[04:44:09] [Server thread/INFO]: [SirVIP Ativado, Criado por SirNick_Pk, Por favor nao editar o Plugin!]
+[04:44:09] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v2.5-b699
+[04:44:10] [Server thread/INFO]: -------- World Settings For [Glads] --------
+[04:44:10] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[04:44:10] [Server thread/INFO]: Clear tick list: false
+[04:44:10] [Server thread/INFO]: Experience Merge Radius: 3.0
+[04:44:10] [Server thread/INFO]: Mob Spawn Range: 4
+[04:44:10] [Server thread/INFO]: Anti X-Ray: false
+[04:44:10] [Server thread/INFO]: 	Engine Mode: 1
+[04:44:10] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[04:44:10] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[04:44:10] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[04:44:10] [Server thread/INFO]: Cactus Growth Modifier: 1000%
+[04:44:10] [Server thread/INFO]: Cane Growth Modifier: 1000%
+[04:44:10] [Server thread/INFO]: Melon Growth Modifier: 1000%
+[04:44:10] [Server thread/INFO]: Mushroom Growth Modifier: 1000%
+[04:44:10] [Server thread/INFO]: Pumpkin Growth Modifier: 1000%
+[04:44:10] [Server thread/INFO]: Sapling Growth Modifier: 1000%
+[04:44:10] [Server thread/INFO]: Wheat Growth Modifier: 1000%
+[04:44:10] [Server thread/INFO]: NetherWart Growth Modifier: 1000%
+[04:44:10] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[04:44:10] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[04:44:10] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[04:44:10] [Server thread/INFO]: Random Lighting Updates: false
+[04:44:10] [Server thread/INFO]: Structure Info Saving: true
+[04:44:10] [Server thread/INFO]: Sending up to 10 chunks per packet
+[04:44:10] [Server thread/INFO]: Max Entity Collisions: 8
+[04:44:10] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[04:44:10] [Server thread/INFO]: Max TNT Explosions: 100
+[04:44:10] [Server thread/INFO]: Item Despawn Rate: 6000
+[04:44:10] [Server thread/INFO]: Item Merge Radius: 2.5
+[04:44:10] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[04:44:10] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[04:44:10] [Server thread/INFO]: View Distance: 10
+[04:44:10] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[04:44:10] [Server thread/INFO]: -------- World Settings For [Glads] --------
+[04:44:10] [Server thread/INFO]: Keep spawn chunk loaded: true
+[04:44:10] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[04:44:10] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[04:44:10] [Server thread/INFO]: World async lighting: false
+[04:44:10] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[04:44:10] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[04:44:10] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[04:44:10] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[04:44:10] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[04:44:10] [Server thread/INFO]: Water over lava flow speed: 5
+[04:44:10] [Server thread/INFO]: Fix TNT cannons: false
+[04:44:10] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[04:44:10] [Server thread/INFO]: Preparing start region for level 1 (Seed: -3038138750516791001)
+[04:44:11] [Server thread/INFO]: [WorldGuard] (Glads) A inginicao da TNT NAO esta bloqueada.
+[04:44:11] [Server thread/INFO]: [WorldGuard] (Glads) Os isqueiros NAO estao bloqueados.
+[04:44:11] [Server thread/INFO]: [WorldGuard] (Glads) O fogo da lava esta bloqueado.
+[04:44:11] [Server thread/INFO]: [WorldGuard] (Glads) A propagacao do fogo NAO esta bloqueada.
+[04:44:11] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'Glads'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[04:44:11] [Server thread/INFO]: Could not set generator for world 'world': Plugin 'world' does not exist
+[04:44:11] [Server thread/INFO]: -------- World Settings For [Plotmes] --------
+[04:44:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[04:44:11] [Server thread/INFO]: Clear tick list: false
+[04:44:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[04:44:11] [Server thread/INFO]: Mob Spawn Range: 4
+[04:44:11] [Server thread/INFO]: Anti X-Ray: false
+[04:44:11] [Server thread/INFO]: 	Engine Mode: 1
+[04:44:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[04:44:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[04:44:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[04:44:11] [Server thread/INFO]: Cactus Growth Modifier: 1000%
+[04:44:11] [Server thread/INFO]: Cane Growth Modifier: 1000%
+[04:44:11] [Server thread/INFO]: Melon Growth Modifier: 1000%
+[04:44:11] [Server thread/INFO]: Mushroom Growth Modifier: 1000%
+[04:44:11] [Server thread/INFO]: Pumpkin Growth Modifier: 1000%
+[04:44:11] [Server thread/INFO]: Sapling Growth Modifier: 1000%
+[04:44:11] [Server thread/INFO]: Wheat Growth Modifier: 1000%
+[04:44:11] [Server thread/INFO]: NetherWart Growth Modifier: 1000%
+[04:44:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[04:44:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[04:44:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[04:44:11] [Server thread/INFO]: Random Lighting Updates: false
+[04:44:11] [Server thread/INFO]: Structure Info Saving: true
+[04:44:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[04:44:11] [Server thread/INFO]: Max Entity Collisions: 8
+[04:44:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[04:44:11] [Server thread/INFO]: Max TNT Explosions: 100
+[04:44:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[04:44:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[04:44:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[04:44:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[04:44:11] [Server thread/INFO]: View Distance: 10
+[04:44:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[04:44:11] [Server thread/INFO]: -------- World Settings For [Plotmes] --------
+[04:44:11] [Server thread/INFO]: Keep spawn chunk loaded: true
+[04:44:11] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[04:44:11] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[04:44:11] [Server thread/INFO]: World async lighting: false
+[04:44:11] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[04:44:11] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[04:44:11] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[04:44:11] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[04:44:11] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[04:44:11] [Server thread/INFO]: Water over lava flow speed: 5
+[04:44:11] [Server thread/INFO]: Fix TNT cannons: false
+[04:44:11] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[04:44:11] [Server thread/INFO]: Terrenos - Detected world load for 'Plotmes'
+[04:44:11] [Server thread/INFO]: Terrenos -  - generator: PlotSquared>PlotSquared
+[04:44:11] [Server thread/INFO]: Terrenos -  - plotworld: com.intellectualcrafters.plot.generator.HybridPlotWorld
+[04:44:11] [Server thread/INFO]: Terrenos -  - manager: com.intellectualcrafters.plot.generator.HybridPlotManager
+[04:44:12] [Server thread/INFO]: Preparing start region for level 2 (Seed: -5980856643975476439)
+[04:44:13] [Server thread/INFO]: Preparing spawn area for Plotmes, 44%
+
+[04:44:13] [Server thread/INFO]: [WorldGuard] (Plotmes) A inginicao da TNT NAO esta bloqueada.
+[04:44:13] [Server thread/INFO]: [WorldGuard] (Plotmes) Os isqueiros NAO estao bloqueados.
+[04:44:13] [Server thread/INFO]: [WorldGuard] (Plotmes) O fogo da lava esta bloqueado.
+[04:44:13] [Server thread/INFO]: [WorldGuard] (Plotmes) A propagacao do fogo NAO esta bloqueada.
+[04:44:13] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'Plotmes'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[04:44:14] [Server thread/INFO]: -------- World Settings For [End] --------
+[04:44:14] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[04:44:14] [Server thread/INFO]: Clear tick list: false
+[04:44:14] [Server thread/INFO]: Experience Merge Radius: 3.0
+[04:44:14] [Server thread/INFO]: Mob Spawn Range: 4
+[04:44:14] [Server thread/INFO]: Anti X-Ray: false
+[04:44:14] [Server thread/INFO]: 	Engine Mode: 1
+[04:44:14] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[04:44:14] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[04:44:14] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[04:44:14] [Server thread/INFO]: Cactus Growth Modifier: 1000%
+[04:44:14] [Server thread/INFO]: Cane Growth Modifier: 1000%
+[04:44:14] [Server thread/INFO]: Melon Growth Modifier: 1000%
+[04:44:14] [Server thread/INFO]: Mushroom Growth Modifier: 1000%
+[04:44:14] [Server thread/INFO]: Pumpkin Growth Modifier: 1000%
+[04:44:14] [Server thread/INFO]: Sapling Growth Modifier: 1000%
+[04:44:14] [Server thread/INFO]: Wheat Growth Modifier: 1000%
+[04:44:14] [Server thread/INFO]: NetherWart Growth Modifier: 1000%
+[04:44:14] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[04:44:14] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[04:44:14] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[04:44:14] [Server thread/INFO]: Random Lighting Updates: false
+[04:44:14] [Server thread/INFO]: Structure Info Saving: true
+[04:44:14] [Server thread/INFO]: Sending up to 10 chunks per packet
+[04:44:14] [Server thread/INFO]: Max Entity Collisions: 8
+[04:44:14] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[04:44:14] [Server thread/INFO]: Max TNT Explosions: 100
+[04:44:14] [Server thread/INFO]: Item Despawn Rate: 6000
+[04:44:14] [Server thread/INFO]: Item Merge Radius: 2.5
+[04:44:14] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[04:44:14] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[04:44:14] [Server thread/INFO]: View Distance: 10
+[04:44:14] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[04:44:14] [Server thread/INFO]: -------- World Settings For [End] --------
+[04:44:14] [Server thread/INFO]: Keep spawn chunk loaded: true
+[04:44:14] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[04:44:14] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[04:44:14] [Server thread/INFO]: World async lighting: false
+[04:44:14] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[04:44:14] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[04:44:14] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[04:44:14] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[04:44:14] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[04:44:14] [Server thread/INFO]: Water over lava flow speed: 5
+[04:44:14] [Server thread/INFO]: Fix TNT cannons: false
+[04:44:14] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[04:44:14] [Server thread/INFO]: Preparing start region for level 3 (Seed: 2579423434512897332)
+[04:44:15] [Server thread/INFO]: [WorldGuard] (End) A inginicao da TNT NAO esta bloqueada.
+[04:44:15] [Server thread/INFO]: [WorldGuard] (End) Os isqueiros NAO estao bloqueados.
+[04:44:15] [Server thread/INFO]: [WorldGuard] (End) O fogo da lava esta bloqueado.
+[04:44:15] [Server thread/INFO]: [WorldGuard] (End) A propagacao do fogo NAO esta bloqueada.
+[04:44:15] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'End'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[04:44:15] [Server thread/INFO]: -------- World Settings For [Spawn] --------
+[04:44:15] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[04:44:15] [Server thread/INFO]: Clear tick list: false
+[04:44:15] [Server thread/INFO]: Experience Merge Radius: 3.0
+[04:44:15] [Server thread/INFO]: Mob Spawn Range: 4
+[04:44:15] [Server thread/INFO]: Anti X-Ray: false
+[04:44:15] [Server thread/INFO]: 	Engine Mode: 1
+[04:44:15] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[04:44:15] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[04:44:15] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[04:44:15] [Server thread/INFO]: Cactus Growth Modifier: 1000%
+[04:44:15] [Server thread/INFO]: Cane Growth Modifier: 1000%
+[04:44:15] [Server thread/INFO]: Melon Growth Modifier: 1000%
+[04:44:15] [Server thread/INFO]: Mushroom Growth Modifier: 1000%
+[04:44:15] [Server thread/INFO]: Pumpkin Growth Modifier: 1000%
+[04:44:15] [Server thread/INFO]: Sapling Growth Modifier: 1000%
+[04:44:15] [Server thread/INFO]: Wheat Growth Modifier: 1000%
+[04:44:15] [Server thread/INFO]: NetherWart Growth Modifier: 1000%
+[04:44:15] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[04:44:15] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[04:44:15] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[04:44:15] [Server thread/INFO]: Random Lighting Updates: false
+[04:44:15] [Server thread/INFO]: Structure Info Saving: true
+[04:44:15] [Server thread/INFO]: Sending up to 10 chunks per packet
+[04:44:15] [Server thread/INFO]: Max Entity Collisions: 8
+[04:44:15] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[04:44:15] [Server thread/INFO]: Max TNT Explosions: 100
+[04:44:15] [Server thread/INFO]: Item Despawn Rate: 6000
+[04:44:15] [Server thread/INFO]: Item Merge Radius: 2.5
+[04:44:15] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[04:44:15] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[04:44:15] [Server thread/INFO]: View Distance: 10
+[04:44:15] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[04:44:15] [Server thread/INFO]: -------- World Settings For [Spawn] --------
+[04:44:15] [Server thread/INFO]: Keep spawn chunk loaded: true
+[04:44:15] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[04:44:15] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[04:44:15] [Server thread/INFO]: World async lighting: false
+[04:44:15] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[04:44:15] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[04:44:15] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[04:44:15] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[04:44:15] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[04:44:15] [Server thread/INFO]: Water over lava flow speed: 5
+[04:44:15] [Server thread/INFO]: Fix TNT cannons: false
+[04:44:15] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[04:44:15] [Server thread/INFO]: Preparing start region for level 4 (Seed: 6494333247408950073)
+[04:44:16] [Server thread/INFO]: [WorldGuard] (Spawn) A inginicao da TNT NAO esta bloqueada.
+[04:44:16] [Server thread/INFO]: [WorldGuard] (Spawn) Os isqueiros NAO estao bloqueados.
+[04:44:16] [Server thread/INFO]: [WorldGuard] (Spawn) O fogo da lava esta bloqueado.
+[04:44:16] [Server thread/INFO]: [WorldGuard] (Spawn) A propagacao do fogo NAO esta bloqueada.
+[04:44:16] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'Spawn'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[04:44:16] [Server thread/INFO]: [Multiverse-Core] 5 - World(s) loaded.
+[04:44:16] [Server thread/INFO]: [Multiverse-Core] Version 2.5-b699 (API v19) Enabled - By Rigby, fernferret, lithium3141 and main--
+[04:44:16] [Server thread/INFO]: [LeafPlugins] Enabling LeafPlugins v1.9.2
+[04:44:17] [Server thread/INFO]: [LeafPlugins] Conectado ao SQLite com sucesso!
+[04:44:17] [Server thread/INFO]: [LeafPlugins] [AVISO] Language not defined, configure it in: LeafPlugins/config.yml
+[04:44:17] [Server thread/INFO]: [LeafPlugins] 
+[04:44:17] [Server thread/INFO]: [LeafPlugins] .____                  _____  __________.__               .__               
+[04:44:17] [Server thread/INFO]: [LeafPlugins] |    |    ____ _____ _/ ____\ \______   \  |  __ __  ____ |__| ____   ______
+[04:44:17] [Server thread/INFO]: [LeafPlugins] |    |  _/ __ \\__  \\   __\   |     ___/  | |  |  \/ ___\|  |/    \ /  ___/
+[04:44:17] [Server thread/INFO]: [LeafPlugins] |    |__\  ___/ / __ \|  |     |    |   |  |_|  |  / /_/  >  |   |  \\___ \ 
+[04:44:17] [Server thread/INFO]: [LeafPlugins] |_______ \___  >____  /__|     |____|   |____/____/\___  /|__|___|  /____  >
+[04:44:17] [Server thread/INFO]: [LeafPlugins]         \/   \/     \/                           /_____/         \/     \/ 
+[04:44:17] [Server thread/INFO]: [LeafPlugins] 
+[04:44:17] [Server thread/INFO]: [LeafPlugins] Nenhum plugin encontrado para (191.96.81.84:20717): Compre ou configure em www.leafplugins.com
+[04:44:18] [Server thread/INFO]: [LeafPlugins] Plugin inicializado com sucesso (levou 1.78s)
+[04:44:19] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.30-SNAPSHOT (build 2639)
+[04:44:19] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: citizensplaceholder [1.0.0]
+[04:44:19] [Server thread/INFO]: [Citizens] Loaded economy handling via Vault.
+[04:44:21] [Server thread/INFO]: [Vulcan] Enabling Vulcan v2.9.7.2
+[04:44:22] [Server thread/INFO]: [Vulcan] Starting Vulcan. Server Version: .1.8.8 detected!
+[04:44:23] [Server thread/INFO]: [Vulcan] mcMMO found. Enabling hook!
+[04:44:23] [Server thread/INFO]: [Vulcan] BStats enabled!
+[04:44:23] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: Vulcan [2.9.7.2]
+[04:44:23] [Server thread/INFO]: [Vulcan] PlaceholderAPI found. Enabling hook!
+[04:44:23] [Server thread/INFO]: [Shopkeepers] Enabling Shopkeepers v2.2.1
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': POLAR_BEAR
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': STRAY
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': WITHER_SKELETON
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': ZOMBIE_VILLAGER
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': HUSK
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': EVOKER
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': VEX
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': VINDICATOR
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': ILLUSIONER
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': PARROT
+[04:44:23] [Server thread/WARN]: [Shopkeepers] Config: All existing entity type names can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+[04:44:23] [Server thread/INFO]: [Shopkeepers] Loading data of 8 shopkeepers..
+[04:44:24] [Server thread/INFO]: [ChestCommands] Enabling ChestCommands v3.1.4
+[04:44:24] [Server thread/INFO]: [TAB] Enabling TAB v5.2.4
+[04:44:24] [Server thread/INFO]: [TAB] [WARN] [config.yml] placeholders: Missing configuration section "placeholders.register-tab-expansion" of type Boolean, using default value false.
+[04:44:24] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .youtuber: Missing configuration section ".youtuber.texts" of type List, using default value [<Animation does not have any texts>].
+[04:44:25] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[04:44:25] [Server thread/INFO]: [TAB] Enabled in 739ms
+[04:44:25] [Server thread/INFO]: [CommandNPC] Enabling CommandNPC v1.9.1
+[04:44:25] [Server thread/INFO]: [CommandNPC] Vault compatible economy found! Economy support for CommandNPC has been enabled.
+[04:44:25] [Server thread/INFO]: [CommandNPC] Initiating Database
+[04:44:25] [Server thread/INFO]: [CommandNPC] Injecting command info into Citizens.
+[04:44:25] [Thread-9/INFO]: [CommandNPC] Loading commands complete!
+[04:44:25] [Server thread/INFO]: [CommandNPC] CommandNPC successfully loaded!
+[04:44:25] [Server thread/INFO]: [MineResetLite] Enabling MineResetLite v0.4.8
+[04:44:25] [Server thread/INFO]: [MineResetLite] Carregando a mina do arquivo 'Minapvp.mine.yml'...
+[04:44:25] [Server thread/INFO]: [MineResetLite] Carregando a mina do arquivo 'Global.mine.yml'...
+[04:44:25] [Server thread/INFO]: [MineResetLite] Carregando a mina do arquivo 'vip.mine.yml'...
+[04:44:25] [Server thread/INFO]: [LeafMito] Enabling LeafMito v1.1.6
+[04:44:25] [Server thread/INFO]: [LeafMito] Conectado ao SQLite com sucesso!
+[04:44:25] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: LeafMito [1.1.6]
+[04:44:25] [Server thread/INFO]: [LeafMito] Plugin inicializado com sucesso (levou 0.19s)
+[04:44:26] [Server thread/INFO]: [yReparacao] Enabling yReparacao v1.1.2
+[04:44:26] [Server thread/INFO]: [yReparacao] Plugin carregado.
+[04:44:26] [Server thread/INFO]: [yReparacao] Carregando sistemas.
+[04:44:26] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[04:44:26] [Server thread/INFO]: Done (28.629s)! For help, type "help" or "?"
+[04:44:26] [Server thread/INFO]: Timings Reset
+[04:44:26] [Craft Scheduler Thread - 1/INFO]: 
+A newer version of DecentHolograms is available. Download it from: 
+- https://www.spigotmc.org/resources/96927/
+- https://modrinth.com/plugin/decentholograms
+[04:44:26] [Server thread/INFO]: [yTops] Plugin (Vault e Economia) encontrados.
+[04:44:26] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ytops [1.7.6]
+[04:44:26] [Server thread/INFO]: [yTops] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:26] [Server thread/INFO]: [yTops] Plugin (yLojas) encontrado.
+[04:44:26] [Server thread/INFO]: [yTops] Plugin (yRankup) encontrado.
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m----------------------------------------------[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    +==================+[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    |   SkinsRestorer  |[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    |------------------|[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    |    [33;1mProxy Mode[32;1m    |[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    +==================+[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m----------------------------------------------[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[36;1m    Version: [32;1m15.7.10[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[36;1m    Commit: [32;1m19ef760[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    This is the latest version![0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m----------------------------------------------[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[34;1mDo you have issues? Read our troubleshooting guide: [33;1mhttps://skinsrestorer.net/docs/troubleshooting[0;39m
+[04:44:26] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[34;1mWant to support SkinsRestorer? Consider donating: [33;1mhttps://skinsrestorer.net/donate[0;39m
+[04:44:26] [Server thread/INFO]: [yTops] Plugin (yKillRank) encontrado.
+[04:44:26] [Server thread/INFO]: [yTops] Plugin (ySpawnersShop) encontrado.
+[04:44:26] [Server thread/INFO]: [yTops] Plugin yClans encontrado. Realizando Hook...
+[04:44:26] [Server thread/INFO]: [yTops] Plugin (yGuerra) encontrado.
+[04:44:26] [Server thread/INFO]: [yTops] Plugin (yPescaSimples) encontrado.
+[04:44:26] [Server thread/INFO]: [yTops] Plugin (mcMMO) encontrado.
+[04:44:26] [Server thread/INFO]: [yTops] Hookado com o mcMMO 1
+[04:44:31] [Server thread/INFO]: [INFO] [DESCONHECIDO] erro ao inicializar conexão com banco de dados
+[04:44:31] [Server thread/WARN]: br.com.ystoreplugins.lib.databasemodel.exception.DatabaseException: não foi possivel iniciar conexão com banco de dados mysql
+
+[04:44:31] [Server thread/WARN]: 	at br.com.ystoreplugins.lib.databasemodel.datasource.MySQLDataSource.openConnection(Unknown Source)
+
+[04:44:31] [Server thread/WARN]: 	at br.com.ystoreplugins.lib.databasemodel.datasource.MySQLDataSource.<init>(Unknown Source)
+
+[04:44:31] [Server thread/WARN]: 	at com.ystoreplugins.ytops.database.SaveAndLoad.prepareDatabase(SaveAndLoad.java:29)
+
+[04:44:31] [Server thread/WARN]: 	at com.ystoreplugins.ytops.database.DatabaseEngine.init(DatabaseEngine.java:14)
+
+[04:44:31] [Server thread/WARN]: 	at com.ystoreplugins.ytops.Main.register(Main.java:153)
+
+[04:44:31] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:59)
+
+[04:44:31] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftScheduler.mainThreadHeartbeat(CraftScheduler.java:352)
+
+[04:44:31] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.MinecraftServer.B(MinecraftServer.java:873)
+
+[04:44:31] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.DedicatedServer.B(DedicatedServer.java:412)
+
+[04:44:31] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.MinecraftServer.A(MinecraftServer.java:798)
+
+[04:44:31] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:635)
+
+[04:44:31] [Server thread/WARN]: 	at net.minecraft.server.v1_8_R3.MinecraftServer.lambda$spin$0(MinecraftServer.java:129)
+
+[04:44:31] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[04:44:31] [Server thread/WARN]: Caused by: java.sql.SQLException: invalid database address: jdbc:mysql://br2-cotia-eco.urubuhost.com:3306/s3084_fullpvp?autoReconnect=true
+
+[04:44:31] [Server thread/WARN]: 	at org.sqlite.JDBC.createConnection(JDBC.java:74)
+
+[04:44:31] [Server thread/WARN]: 	at org.sqlite.JDBC.connect(JDBC.java:64)
+
+[04:44:31] [Server thread/WARN]: 	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:683)
+
+[04:44:31] [Server thread/WARN]: 	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+
+[04:44:31] [Server thread/WARN]: 	... 13 more
+
+[04:44:31] [Server thread/INFO]: [yReparacao] Plugin (Vault and Economy) found. Realizing Hook...
+[04:44:31] [Server thread/INFO]: [yReparacao] Enums carregadas.
+[04:44:31] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com sqlite inicializada com sucesso
+[04:44:31] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 0 objetos em 0ms
+[04:44:31] [Server thread/INFO]: [yPescaSimples] Plugin (Vault e Economia) encontrados. Realizando Hook...
+[04:44:31] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ypescasimples [2.0.0]
+[04:44:31] [Server thread/INFO]: [yPescaSimples] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:31] [Server thread/INFO]: [yPescaSimples] Enums carregadas.
+[04:44:31] [Server thread/INFO]: [yPescaSimples] 1 economias carregada(s): [money]
+[04:44:31] [Server thread/INFO]: [yPescaSimples] 5 reward(s) carregado(s): [reward1, reward2, reward5, reward3, reward4]
+[04:44:31] [Server thread/INFO]: [yPescaSimples] 1 boosters carregado(s): [booster1]
+[04:44:31] [Server thread/INFO]: [yPescaSimples] 6 levels carregado(s): [0, 1, 2, 3, 4, 5]
+[04:44:31] [Server thread/INFO]: [ySpawnersShop] Plugin (Vault e Economia) encontrados. Realizando Hook...
+[04:44:31] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: yspawnersshop [1.4.9]
+[04:44:31] [Server thread/INFO]: [ySpawnersShop] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:31] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com mysql inicializada com sucesso
+[04:44:31] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 0 objetos em 0ms
+[04:44:31] [Server thread/INFO]: [ySpawnersShop] Spawners carregados.
+[04:44:31] [Server thread/INFO]: [ySpawnersShop] 8 descontos carregado(s): [MVP+, premium+, VIP+, MVP, PREMIUM, Dominas, VIP, silex]
+[04:44:31] [Server thread/INFO]: [ySpawnersShop] Redutores carregados.
+[04:44:31] [Server thread/INFO]: [yStatsView] Hookado com o mcMMO 1
+[04:44:31] [Server thread/INFO]: [yStatsView] 1 placeholders carregada(s): [custom1]
+[04:44:31] [Server thread/INFO]: [yStatsView] Realizada integração com o plugin Automatico
+[04:44:32] [Server thread/INFO]: [yEssentials] (23) Kits carregados.
+[04:44:32] [Server thread/INFO]: [yEssentials] (19) Warps carregadas.
+[04:44:32] [Server thread/INFO]: [yEssentials] (5) Mensagens carregadas.
+[04:44:32] [Server thread/INFO]: [yEssentials] (1) Divulgações carregadas.
+[04:44:32] [Server thread/INFO]: [yEssentials] (1) Comandos carregados.
+[04:44:32] [Server thread/INFO]: [yEssentials] (1) Discord messages carregadas.
+[04:44:32] [Server thread/INFO]: [yEssentials] (16) Cores carregadas.
+[04:44:32] [Server thread/INFO]: [yEssentials] (3) Scoreboards carregadas.
+[04:44:32] [Server thread/INFO]: [yEssentials] 1 custom-placeholders carregada(s): [custom1]
+[04:44:32] [Server thread/INFO]: [yEssentials] 1 spawner-chances carregada(s): [membro]
+[04:44:32] [Server thread/INFO]: [yEssentials] 1 custom-menus carregado(s): [Menu Exemplo]
+[04:44:32] [Server thread/INFO]: [yEssentials] 8 lose-on-death-percents carregada(s): [premium+, premium, mvp, mvp+, member, vip+, vip, silex]
+[04:44:32] [Server thread/INFO]: [yEssentials] 1 economias carregada(s): [money]
+[04:44:32] [Server thread/INFO]: [yEssentials] Enums carregadas.
+[04:44:32] [Server thread/INFO]: [yEssentials] Listeners registradas.
+[04:44:32] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com mysql inicializada com sucesso
+[04:44:32] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 0 objetos em 0ms
+[04:44:32] [Server thread/INFO]: [yEssentials] Plugin (Vault e Economia) encontrados. Realizando Hook...
+[04:44:32] [Server thread/INFO]: [yEssentials] Hookado com o LegendChat.
+[04:44:32] [Server thread/INFO]: [yEssentials] Hookado com o mcMMO 1
+[04:44:32] [Server thread/WARN]: [ProtocolLib] [PacketFilterManager] Plugin yPlugins does not NO_DEPEND on ProtocolLib
+[04:44:32] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: yessentials [2.7.9]
+[04:44:32] [Server thread/INFO]: [yEssentials] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:32] [Server thread/INFO]: [yEssentials] Hookado com o WorldGuard 6
+[04:44:32] [Server thread/INFO]: [yGuerra] 5 tipo(s) carregado(s): [corredor.yml, danca.yml, gladiador.yml, killer.yml, minigladiador.yml]
+[04:44:32] [Server thread/INFO]: [yGuerra] 1 embed carregado(s): [evento_glad]
+[04:44:32] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com sqlite inicializada com sucesso
+[04:44:32] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 0 objetos em 0ms
+[04:44:32] [Server thread/INFO]: [INFO] [DESCONHECIDO] integração realizada com o yClans.
+[04:44:32] [Server thread/INFO]: [yGuerra] Plugin (Vault e Economia) encontrado. Realizando Hook...
+[04:44:32] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: yguerra [2.8.7]
+[04:44:32] [Server thread/INFO]: [yGuerra] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:32] [Server thread/INFO]: [yGuerra] Legendchat encontrado, métodos inicializados.
+[04:44:32] [Server thread/INFO]: [yGuerra] 5 tipo(s) carregado(s): [corredor.yml, danca.yml, gladiador.yml, killer.yml, minigladiador.yml]
+[04:44:32] [Server thread/INFO]: [yGuerra] 1 embed carregado(s): [evento_glad]
+[04:44:33] [Server thread/INFO]: [Citizens] Loaded 4 NPCs.
+[04:44:33] [Server thread/INFO]: [yClans] Plugin (Vault e Economia) encontrados. Realizando Hook...
+[04:44:33] [Server thread/INFO]: [yClans] Hookado com o PlotSquared 1
+[04:44:33] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: yclans [2.4.7]
+[04:44:33] [Server thread/INFO]: [yClans] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:33] [Server thread/INFO]: [yClans] Legendchat found, methods initialized.
+[04:44:33] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com sqlite inicializada com sucesso
+[04:44:33] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 460 objetos em 108ms
+[04:44:33] [Server thread/INFO]: [INFO] [yPlugins] Carregado 38 objetos em 80ms
+[04:44:33] [Server thread/INFO]: [INFO] [yPlugins] Carregado 507 objetos em 84ms
+[04:44:33] [Server thread/INFO]: [yClans] 39 sub-comandos carregado(s): [ff, newsletter, resetbanner, roles, modowntag, delete, roleperm, solicitations, modtag, reload, modbanner, top, ally, members, create, invites, verify, enter, disband, info, modrole, givespecialitem, deny, chest, manager, modname, accept, home, market, exit, moddesc, transfer, money, kick, ask, online, invite, rival, spy]
+[04:44:33] [Server thread/INFO]: [yClans] Enums carregadas.
+[04:44:33] [Server thread/INFO]: [yClans] 16 cores carregada(s): [a, b, c, d, e, f, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[04:44:33] [Server thread/INFO]: [yClans] 2 custom-placeholders carregada(s): [custom1, custom2]
+[04:44:33] [Server thread/INFO]: [yClans] 1 mercado-itens carregado(s): [resetkdr]
+[04:44:33] [Server thread/INFO]: [yPlotCore] Hookado com o PlotSquared 1
+[04:44:33] [Server thread/INFO]: [yPlotCore] Hookado com o mcMMO 1
+[04:44:33] [Server thread/INFO]: [yPlotCore] Hookado com o WorldEdit 6
+[04:44:33] [Server thread/INFO]: [yLojas] Plugin (Vault e Economia) encontrados. Realizando Hook...
+[04:44:33] [Server thread/INFO]: [yLojas] Hookado com o PlotSquared 1
+[04:44:33] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ylojas [2.4.8]
+[04:44:33] [Server thread/INFO]: [yLojas] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:33] [Server thread/INFO]: [yLojas] Legendchat encontrado.
+[04:44:33] [Server thread/INFO]: [yLojas] Legendchat encontrado, métodos inicializados.
+[04:44:34] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com mysql inicializada com sucesso
+[04:44:34] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 435 objetos em 93ms
+[04:44:34] [Server thread/INFO]: [yLojas] 1 economias carregada(s): [money]
+[04:44:34] [Server thread/INFO]: [yEventos] 8 eventos-chat(s) carregado(s): [fastclick, first, jackpot, lottery, math, phrase, quiz, unscramble]
+[04:44:34] [Server thread/INFO]: [yEventos] 2 eventos-other(s) carregado(s): [fastcraft, voting]
+[04:44:34] [Server thread/INFO]: [yEventos] 10 eventos-in-person(s) carregado(s): [dropper, fight, maze, paintball, parkour, race, restone, spleef, splegg, sumo]
+[04:44:34] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com sqlite inicializada com sucesso
+[04:44:34] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 0 objetos em 0ms
+[04:44:34] [Server thread/INFO]: [INFO] [yPlugins] Carregado 20 objetos em 5ms
+[04:44:34] [Server thread/INFO]: [yEventos] Plugin (Vault e Economia) encontrados. Realizando Hook...
+[04:44:34] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: yeventos [2.3.7]
+[04:44:34] [Server thread/INFO]: [yEventos] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:34] [Server thread/INFO]: [yEventos] Legendchat encontrado.
+[04:44:34] [Server thread/INFO]: [yEventos] nChat encontrado.
+[04:44:34] [Server thread/INFO]: [yEventos] Enums carregadas.
+[04:44:34] [Server thread/INFO]: [yEventos] 3 reward(s) carregado(s): [reward1, reward2, reward3]
+[04:44:34] [Server thread/INFO]: [yEventos] 1 economias carregada(s): [money]
+[04:44:34] [Server thread/INFO]: [yEventos] 1 embed carregado(s): [jackpot]
+[04:44:34] [Server thread/INFO]: [yEventos] 8 eventos-chat(s) carregado(s): [fastclick, first, jackpot, lottery, math, phrase, quiz, unscramble]
+[04:44:34] [Server thread/INFO]: [yEventos] 2 eventos-other(s) carregado(s): [fastcraft, voting]
+[04:44:34] [Server thread/INFO]: [yEventos] 10 eventos-in-person(s) carregado(s): [dropper, fight, maze, paintball, parkour, race, restone, spleef, splegg, sumo]
+[04:44:34] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com mysql inicializada com sucesso
+[04:44:34] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: yeconomy [2.0.2]
+[04:44:34] [Server thread/INFO]: [yEconomy] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:34] [Server thread/INFO]: [yEconomy] Legendchat encontrado.
+[04:44:34] [Server thread/INFO]: [yEconomy] Legendchat encontrado, métodos inicializados.
+[04:44:34] [Server thread/INFO]: [yEconomy] Enums carregadas.
+[04:44:34] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com sqlite inicializada com sucesso
+[04:44:34] [Server thread/INFO]: [yLixeiro] Enums carregadas.
+[04:44:34] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com sqlite inicializada com sucesso
+[04:44:35] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 1 objetos em 15ms
+[04:44:35] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 0 objetos em 0ms
+[04:44:35] [Server thread/INFO]: [ySpawners] Plugin (Vault e Economia) encontrados. Realizando Hook...
+[04:44:35] [Server thread/INFO]: [ySpawners] Hookado com o mcMMO 1
+[04:44:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: yspawners [2.7.1]
+[04:44:35] [Server thread/INFO]: [ySpawners] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:35] [Server thread/INFO]: [ySpawners] Enums carregadas.
+[04:44:35] [Server thread/INFO]: [ySpawners] 9 spawner(s) carregado(s): [Blaze, cow, Creeper, Esqueleto, Golem, sheep, Slime, spider, Zumbi]
+[04:44:35] [Server thread/INFO]: [ySpawners] 1 economias carregada(s): [money]
+[04:44:35] [Server thread/INFO]: [ySpawners] 3 reward(s) carregado(s): [reward1, reward2, reward3]
+[04:44:35] [Server thread/INFO]: [ySpawners] 8 bonus carregado(s): [Mvp+, Vip+, Mvp, Premium, Dominas, Premium+, Silex, Vip]
+[04:44:35] [Server thread/INFO]: [ySpawners] Boosters carregados.
+[04:44:35] [Server thread/INFO]: [yPlugins] Citizens encontrado.
+[04:44:35] [Server thread/INFO]: [yPlugins] HolographicDisplays encontrado.
+[04:44:35] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[04:44:35] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com sqlite inicializada com sucesso
+[04:44:35] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 0 objetos em 0ms
+[04:44:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ykillrank [1.2.2]
+[04:44:35] [Server thread/INFO]: [yKillRank] Foi encontrado o PlaceholderAPI, métodos inicilizados.
+[04:44:35] [Server thread/INFO]: [yKillRank] Legendchat encontrado.
+[04:44:35] [Server thread/INFO]: [yKillRank] nChat encontrado.
+[04:44:35] [Server thread/INFO]: [yKillRank] Enums carregadas.
+[04:44:35] [Server thread/INFO]: [yKillRank] Recompensas carregadas.
+[04:44:35] [Server thread/INFO]: [yKillRank] Ranks carregados.
+[04:44:35] [Server thread/INFO]: [INFO] [DESCONHECIDO] conexão com sqlite inicializada com sucesso
+[04:44:35] [Server thread/INFO]: [INFO] [DESCONHECIDO] Carregado 0 objetos em 0ms
+[04:44:35] [Server thread/INFO]: [yCombatLog] Plugin (Vault e Economia) encontrados. Realizando Hook...
+[04:44:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ycombatlog [1.5.1]
+[04:44:35] [Server thread/INFO]: [yCombatLog] PlaceholderAPI encontrado, métodos inicializados.
+[04:44:35] [Server thread/INFO]: [yCombatLog] Hookado com o WorldGuard 6
+[04:44:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: vault [1.8.3]
+[04:44:35] [Server thread/WARN]: [PlaceholderAPI] Cannot load expansion simpleclans due to a missing plugin: SimpleClans
+[04:44:35] [Server thread/INFO]: 1 placeholder hook(s) registered!
+[04:44:40] [Server thread/INFO]: [nChat] [Vault] Chat provider detected: LuckPerms
+[04:44:40] [Server thread/INFO]: [nChat] [Vault] Economy provider detected: yEconomy
+[04:44:40] [Server thread/INFO]: [nChat] [Vault] Permission provider detected: LuckPerms
+[04:44:44] [Server thread/INFO]: [MyCommand] found an update for MyCommand. Type /mycommand for more infos.

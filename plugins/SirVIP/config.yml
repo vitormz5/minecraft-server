@@ -1,0 +1,167 @@
+prefix: '&a&lLOJA!'
+anunciar: sim
+comando_para_definir_grupo: lp user @jogador parent set @grupo
+grupo_padrao: default
+usar_comando_para_add_remover_grupo: nao
+comando_para_add_grupo: lp user @jogador parent add @grupo
+comando_para_remover_grupo: lp user @jogador parent remove @grupo
+tamanho_da_chave: 10
+venderchave_anunciar_segundos: 120
+MySQL:
+  ativado: nao
+  Hostname: 0.0.0.0
+  Port: 3306
+  Database: db
+  Username: root
+  Password: ''
+mercadopago:
+  CLIENT_ID: 123
+  CLIENT_SECRET: secrect
+pagseguro:
+  e-mail: email
+  token: token
+paypal:
+  usuario_NVP/SOAP: usuario
+  senha_NVP/SOAP: senha
+  assinatura_NVP/SOAP: assinatura
+grupos:
+  ajudante:
+    estilo: '&eAjudante'
+  Mod:
+    estilo: '&2Mod'
+  sílex:
+    estilo: '&9&lSILEX'
+  premium:
+    estilo: '&2ESMERALDA'
+  mvp:
+    estilo: '&BDIAMANTE'
+  vip:
+    estilo: '&8FERRO'
+  fly:
+    estilo: '&f&lFLY'
+  diamante: {}
+vips:
+  geleiagod:
+    fim: 22/09/2025
+    grupo: vip
+  trator777:
+    fim: 18/05/2028
+    grupo: sílex
+  gustavotintosz:
+    fim: 22/09/2025
+    grupo: vip
+  ogrxborn:
+    fim: 22/09/2025
+    grupo: vip
+  higor7:
+    fim: 22/09/2025
+    grupo: premium
+  meroemhd:
+    fim: 18/05/2028
+    grupo: sílex
+  t4libaan:
+    fim: 22/09/2025
+    grupo: mvp
+  otaldopeidin:
+    fim: 26/08/2025
+    grupo: vip
+  deep_sadness:
+    fim: 07/09/2025
+    grupo: vip
+  antclientt:
+    fim: 23/09/2025
+    grupo: mvp
+  ninosk81:
+    fim: 01/12/2025
+    grupo: ajudante
+  fanho777:
+    fim: 23/09/2025
+    grupo: vip
+  ngt00x:
+    fim: 23/09/2025
+    grupo: premium
+  cbump05:
+    fim: 23/09/2025
+    grupo: mvp
+  troowxz:
+    fim: 31/08/2025
+    grupo: ajudante
+  lntxx:
+    fim: 23/09/2025
+    grupo: premium
+  pedritoo0o0:
+    fim: 23/09/2025
+    grupo: mvp
+  flister:
+    fim: 23/09/2025
+    grupo: mvp
+  vargaslcs:
+    fim: 23/09/2025
+    grupo: vip
+  fum31b3k:
+    fim: 23/09/2025
+    grupo: vip
+  o1tzlenda:
+    fim: 09/09/2025
+    grupo: mvp
+  bowerysphinx140:
+    fim: 04/10/2025
+    grupo: vip
+  xxgw_:
+    fim: 20/05/2028
+    grupo: sílex
+  prize00:
+    fim: 24/10/2025
+    grupo: mvp
+  solano_farm:
+    fim: 25/10/2025
+    grupo: vip
+  griefer:
+    fim: 25/09/2025
+    grupo: vip
+  crackbanjo_:
+    fim: 25/10/2025
+    grupo: premium
+  luiizzzzz:
+    fim: 25/10/2025
+    grupo: vip
+  bykaa1ox:
+    fim: 26/09/2025
+    grupo: vip
+  lhretorno:
+    fim: 26/09/2025
+    grupo: premium
+  gangmemberpoof:
+    fim: 22/05/2028
+    grupo: sílex
+  2cps_na_sua_cara:
+    fim: 26/09/2025
+    grupo: sílex
+  cebolinhex:
+    fim: 04/12/2025
+    grupo: ajudante
+  erickballantines:
+    fim: 04/12/2025
+    grupo: ajudante
+  bruxo017:
+    fim: 22/05/2028
+    grupo: ajudante
+  paulaoo:
+    fim: 26/09/2025
+    grupo: sílex
+  novaferrarii:
+    fim: 27/10/2025
+    grupo: mvp
+  06macaco:
+    fim: 27/10/2025
+    grupo: vip
+  kiny:
+    fim: 27/10/2025
+    grupo: vip
+  guitrajadin:
+    fim: 27/09/2025
+    grupo: mvp
+  yfeniixpsico:
+    fim: 27/10/2025
+    grupo: mvp
+chaves: []

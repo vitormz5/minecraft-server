@@ -1,0 +1,16 @@
+#<>-----------------------------------------------<>#
+#<>         TesteClique By Kevotas V1.0           <>#
+#<>-----------------------------------------------<>#
+
+#mensagem "Não Pode Criar A PLaca"
+NoPermission: "&b{prefix}&c Você Não Tem Permissão."
+
+#Mensagem "Placa Criada"
+SignCriada: "&b{prefix}&6 Placa Criada..."
+
+#A Prefix Da Mensagem
+Prefix: "&7[&b&lTesteClique&7]:"
+
+#As Linhas Da Placa
+Linha2: "&7[&b&lTesteClique&7]"
+Linha3: "&4&lClique Aqui"

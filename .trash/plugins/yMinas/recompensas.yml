@@ -1,0 +1,331 @@
+Recompensas:
+  reco1:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e100'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+100 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 100'
+  reco2:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e250'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+250 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 250'
+  reco3:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e500'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+500 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 500'
+  reco4:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e1K'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+1000 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 1000'
+  reco5:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e2.5K'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+2500 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 2500'
+  reco6:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e5K'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+5000 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 5000'
+  reco7:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e7K'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+7000 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 7000'
+  reco8:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e8.5K'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+8500 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 8000'
+  reco9:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e9K'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+9000 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 9000'
+  reco10:
+    Preview:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: '&e&lCHEQUE DE MINERAIS'
+      Amount: 1
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &e&lMINERAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &e10K'
+      Enchants:
+        - ''
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: '&6❂+10000 Minerais&f.'
+      Actionbar: '&6Você achou algo!'
+      Chat: []
+    Command:
+      Use: true
+      List:
+        - 'minerais give {player} 10000'

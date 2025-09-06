@@ -1,0 +1,23 @@
+blocks:
+  pedregulho:
+    material: 'COBBLESTONE:0'
+    chance: 100.0
+    amount: 25.0
+  ferro:
+    material: 'IRON_ORE:0'
+    chance: 100.0
+    amount: 28.0
+  ouro:
+    material: 'GOLD_ORE:0'
+    chance: 100.0
+    amount: 30.0
+  diamante:
+    material: 'DIAMOND_ORE:0'
+    chance: 100.0
+    amount: 32.0
+
+entities:
+  disable:
+    entity: 'CHICKEN'
+    chance: 0.0
+    amount: 0.0

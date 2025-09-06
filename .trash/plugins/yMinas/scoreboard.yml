@@ -1,0 +1,13 @@
+Ativar: true
+Title: '&6&lMINING &8&l▸ &7&7%server_online%'
+Linhas:
+  - ''
+  - '&f Nível P.: &b{nivel}'
+  - '&f EXP: &7{energia}/{energia_proximo}'
+  - ''
+  - '&2&l &fMoney: &2$&f{money}'
+  - '&6&l &fOuro: &6✪%nextcash_amount%'
+  - '&e&l &fMinerais: &e❂%yminas_blocos%'
+  - '&9&l &fCorreio: &90'
+  - ''
+  - '&7loja.hyraxmc.net'

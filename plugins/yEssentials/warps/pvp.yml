@@ -1,0 +1,9 @@
+Name: pvp
+Permission: yessentials.warp.pvp
+Chat: §aVocê foi teleportado para a warp pvp
+Title: §aVocê foi teleportado
+Actionbar: §aVocê foi teleportado
+Location: Spawn;-1692.7725961610263;163.0;-16411.423684120608;-90.81375;1.3133683
+Sound: NONE
+Particula: NONE
+Tempo: 0

@@ -1,0 +1,22 @@
+# Sistema de formatos de money e quantia
+format:
+  type: 'LETRA' # Tipos: LETRA / NUMERO
+  # quantia mínima para se o type for "LETRA" formatar
+  letter-minimum-amount: 10000.0
+  max-decimals: 2
+  decimal-separator: ','
+  grouping-separator: '.'
+  formats:
+    - ''
+    - ''
+    - 'K'
+    - 'M'
+    - 'B'
+    - 'T'
+    - 'Q'
+    - 'QQ'
+    - 'S'
+    - 'SS'
+    - 'O'
+    - 'N'
+    - 'D' 

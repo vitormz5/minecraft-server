@@ -1,0 +1,41 @@
+# Você pode configurar quantas plantas quiser.
+Plantacoes:
+  Fungo:
+    Ordem: 1
+    ID: 372
+    Data: 0
+    Display: '&cFungo'
+    Preco: 0.8
+    Precos:
+      preco1:
+        Provider: 'Money'
+        Amount: 0.8
+      preco2:
+        Provider: 'yeconomias-ouro' 
+        Amount: 0.10
+    PermissionVender: ''
+    PermissionRecolher: ''
+    ItemDisplay:
+      CustomSkull: false
+      URL: ''
+      ID: 372
+      Data: 0
+      Glow: true
+      Name: '&cFungo'
+      Lore:
+        - '&fQuantia: &a{quantia}&f.'
+        - '&fPreço unitário: &a{unitario}&f.'
+        - '&fPreço total: &a{total}&f.'
+        - ''
+        - '&7Clique com esquerdo para vender.'
+    Recompensas:
+      - '0.0,reward1'
+    Vender botao: 'LEFT'
+    Recolher botao: 'RIGHT'
+    Comando:
+      Ativar: false
+      UsarQuantia: true 
+      MultiplicarQuantiaPreco: true 
+      InvBypass: true 
+      Comandos:
+        - 'give {player} nether_wart {quantia}'

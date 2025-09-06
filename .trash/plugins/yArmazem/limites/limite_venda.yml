@@ -1,0 +1,24 @@
+Ativar: false
+Fixo: true
+Ativavel:
+  Default: 100000
+  Item:
+    CustomSkull: false
+    URL: ''
+    ID: 390
+    Data: 0
+    Glow: true
+    Name: '&2&lLIMITE DE VENDA'
+    Lore:
+       - '&7Utilize este limite para conseguir'
+       - '&7vender mais &2&lCACTOS &7na plot.'
+       - ''
+       - '&fQuantia: &2{quantia}'
+Fixos:
+  naousomano:
+    Permissao: 'naousomano.armazem'
+    Limite: 100
+Maximos:
+  naousomano:
+    Permissao: 'naousomano.armazem'
+    Maximo: 100

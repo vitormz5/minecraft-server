@@ -1,0 +1,1185 @@
+Items:
+  cash1p:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f10'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &610 &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 10'
+  cash2p:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f25'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &625 &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 25'
+  cash3p:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f45'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &645 &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 45'
+  cash4p:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f85'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &685 &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 85'
+  cash5p:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f125'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &6125 &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 125'
+  cash1:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f100'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &6100 &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 100'
+  cash2:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f1k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &61k &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 1000'
+  cash3:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f2.5k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &62.5k &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 2500'
+  cash4:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f5k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &65k &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 5000'
+  cash5:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f7.5k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &67.5k &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 7500'
+  money1:
+    Display: '&a&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f5k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a5k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 5000'
+  money2:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f25k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a25k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 25000'
+  money3:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f50k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a50k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 50000'
+  money4:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f75k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a75k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 75000'
+  money5:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f100k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a100k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 100000'
+  cristais1:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f5'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &95 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 5'
+  cristais2:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f10'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &910 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 10'
+  cristais3:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f25'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &925 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 25'
+  cristais4:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f30'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &930 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 30'
+  cristais5:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f50'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &950 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 50'
+  mineradora1:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f150'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &9150 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 150'
+  mineradora2:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f250'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &9250 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 250'
+  mineradora3:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f350'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &9350 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 350'
+  mineradora4:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f450'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &9450 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 450'
+  mineradora5:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f550'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &9550 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 550'
+  mineradora6:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f750'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &9750 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 750'
+  mineradora7:
+    Display: '&9&lCHEQUE DE CRISTAIS'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 406
+      Data: 0
+      Glow: false
+      Name: '&9&lCHEQUE DE CRISTAIS'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &9&lCRISTAIS &7a sua conta.'
+        - ''
+        - '&fQuantia: &9۞&f1000'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &91000 &fde &9cristais&f.'
+      Title: ''
+    Comandos:
+      - '100,cristais add {player} 1000'
+  mineradora1a:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f75'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &675 &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 75'
+  mineradora2a:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f125'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &6125 &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 125'
+  mineradora3a:
+    Display: '&6&lCHEQUE DE CASH'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 266
+      Data: 0
+      Glow: false
+      Name: '&6&lCHEQUE DE CASH'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &6&lCASH &7a sua conta.'
+        - ''
+        - '&fQuantia: &6✪&f155'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &6155 &fde &6cash&f.'
+      Title: ''
+    Comandos:
+      - '100,cash add {player} 155'
+  amoney1:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f10k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a10k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 10000'
+  amoney2:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f25k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a25k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 25000'
+  amoney3:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f50k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a50k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 50000'
+  amoney4:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f100k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a100k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 100000'
+  amoney5:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f120k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a120k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 120000'
+  amoney6:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f150k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a150k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 150000'
+  amoney7:
+    Display: '&2&lCHEQUE DE MONEY'
+    Som: 'ORB_PICKUP'
+    Necessario:
+      Permissao: ''
+      Bloco: ''
+      Tempo: 1
+      Money:
+        Quantia: 1
+        Consumir: false
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 339
+      Data: 0
+      Glow: false
+      Name: '&2&lCHEQUE DE MONEY'
+      Lore:
+        - '&7Utilize este cheque para adicionar'
+        - '&7mais &a&lMONEY &7a sua conta.'
+        - ''
+        - '&fQuantia: &2$&f200k'
+    Mensagem:
+      Permissao: ''
+      Bloco: ''
+      Money: ''
+      Tempo: ''
+      Chat: ''
+      Actionbar: '&fVocê ativou &a200k &fde &amoney&f.'
+      Title: ''
+    Comandos:
+      - '100,money add {player} 200000'

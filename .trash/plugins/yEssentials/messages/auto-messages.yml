@@ -1,0 +1,48 @@
+Delay: 300
+Ativar: true
+Aleatorio: false
+Messages:
+  msg1:
+    Ordem: 1
+    Chat: |
+
+      &6&l CONTAS ALTERNATIVAS
+      &f Em nosso servidor você pode ter
+      &f até 8 contas online por IP.
+
+    Actionbar: ''
+    Title: ''
+    Sound: 'LEVEL_UP'
+    BypassPermission: ''
+    World blacklist:
+      - 'nenhum'
+  msg2:
+    Ordem: 2
+    Chat: |
+
+      &f Você está com dúvidas dentro do servidor?
+      &f Entre em contato com nossa equipe.
+      &r
+      &8 ➟  &fDiscord: &6https://discord.hyraxmc.net
+
+    Actionbar: ''
+    Title: ''
+    Sound: 'LEVEL_UP'
+    BypassPermission: ''
+    World blacklist:
+      - 'nenhum'
+  msg3:
+    Ordem: 3
+    Chat: |
+
+      &6&l FORMAS DE PAGAMENTO
+      &f Em nosso servidor aceitamos diversos
+      &f métodos de pagamento, sendo eles:
+      &7 PIX, PayPal, PaySafeCard, Mbway.
+
+    Actionbar: ''
+    Title: ''
+    Sound: 'LEVEL_UP'
+    BypassPermission: ''
+    World blacklist:
+      - 'nenhum'

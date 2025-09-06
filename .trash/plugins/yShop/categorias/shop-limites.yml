@@ -1,0 +1,167 @@
+Comando: ''
+Permissao: ''
+ComandoIgual: true
+Tamanho: 27
+Nome: '&7Shop > Limites'
+Quantia chat: false
+Confirmacao: true
+Itens:
+   Item1:
+      Slot: 12
+      InvStackVerify: 64
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 370
+         Data: 0
+         Glow: false
+         Name: '&aLimite de Compra &7(10K)'
+         Lore:
+            - ''
+            - '&fPreço: &6✪25M'
+            - '&fQuantia: &a1'
+            - ''
+            - '&aClique para comprar.'
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'NextCash'
+            Custo: 25000000.0
+      Acao: '[comprar]'
+      Comprar:
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar Comandos: false
+         Comandos:
+         - 'spawners givelimite {player} 10000'
+         Itens:
+            Pedra:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''
+   Item2:
+      Slot: 13
+      InvStackVerify: 64
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 370
+         Data: 0
+         Glow: false
+         Name: '&aLimite de Compra &7(100K)'
+         Lore:
+            - ''
+            - '&fPreço: &6✪250M'
+            - '&fQuantia: &a1'
+            - ''
+            - '&aClique para comprar.'
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'NextCash'
+            Custo: 250000000.0
+      Acao: '[comprar]'
+      Comprar:
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar Comandos: false
+         Comandos:
+         - 'spawners givelimite {player} 100000'
+         Itens:
+            Pedra:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''
+   Item3:
+      Slot: 14
+      InvStackVerify: 64
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 370
+         Data: 0
+         Glow: false
+         Name: '&aLimite de Compra &7(500K)'
+         Lore:
+            - ''
+            - '&fPreço: &6✪1B'
+            - '&fQuantia: &a1'
+            - ''
+            - '&aClique para comprar.'
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'NextCash'
+            Custo: 1000000000.0
+      Acao: '[comprar]'
+      Comprar:
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar Comandos: false
+         Comandos:
+         - 'spawners givelimite {player} 500000'
+         Itens:
+            Pedra:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''
+
+   Item7:
+      InvStackVerify: 64
+      Slot: 18
+      Display:
+         CustomSkull: true
+         URL: '7437346d8bda78d525d19f540a95e4e79daeda795cbc5a13256236312cf'
+         ID: 370
+         Data: 0
+         Glow: false
+         Name: '&cVoltar'
+         Lore:
+         - '&7Clique para voltar á página anterior.'
+      Acao:
+      - '[abrir]shop-principal.yml'
+      Acao direito:
+      - '[abrir]shop-principal.yml'
+      Comprar:
+         Usar itens: false
+         Usar comandos: false
+         Contabilizar comandos: false
+         Comandos:
+         - ''
+         Itens:
+            Pedra preciosa:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''

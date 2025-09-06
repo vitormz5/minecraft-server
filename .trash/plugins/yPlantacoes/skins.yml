@@ -1,0 +1,165 @@
+Skins:
+  stone:
+    order: 1
+    type: 'STONE'
+    item:
+      material: 'ee54abbc65b13a42c29590a0cf9d3e00702d1e60d974f9286a7c17267f2282c9'
+      glow: true
+      name: '&bSkin de Pedra'
+      lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &710%', '', '&bArraste para sua foice.']
+    menu:
+      equip:
+        material: 'ee54abbc65b13a42c29590a0cf9d3e00702d1e60d974f9286a7c17267f2282c9'
+        name: '&bSkin de Pedra'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &710%', '', '&bClique para equipar.' ]
+      equipped:
+        material: 'ee54abbc65b13a42c29590a0cf9d3e00702d1e60d974f9286a7c17267f2282c9'
+        name: '&bSkin de Pedra'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &710%', '', '&bSkin equipada!' ]
+      has:
+        material: 'ee54abbc65b13a42c29590a0cf9d3e00702d1e60d974f9286a7c17267f2282c9'
+        name: '&cSkin de Pedra'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &710%', '', ' &cAdquira uma LuckBlock', ' &cem &l/banco&c e boa sorte!' ]
+    lore:
+      - '&7Quebre plantações usando'
+      - '&7essa ferramenta.'
+      - ''
+      - '&bEncantamentos:'
+      - '{enchants}'
+      - ''
+      - ' &fSkin de Pedra'
+      - ' &8▶ &7Bônus 10%'
+      - ''
+    bonus: 10.0
+
+  iron:
+    order: 2
+    type: 'IRON'
+    item:
+      material: '31a785916d2d17ca0ea2ad23d80247c7c5021443903bbab7b24b7934b6a361ab'
+      glow: true
+      name: '&bSkin de Ferro'
+      lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &730%', '', '&bArraste para sua foice.']
+    menu:
+      equip:
+        material: '31a785916d2d17ca0ea2ad23d80247c7c5021443903bbab7b24b7934b6a361ab'
+        name: '&bSkin de Ferro'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &730%', '', '&bClique para equipar.' ]
+      equipped:
+        material: '31a785916d2d17ca0ea2ad23d80247c7c5021443903bbab7b24b7934b6a361ab'
+        name: '&bSkin de Ferro'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &730%', '', '&bSkin equipada!' ]
+      has:
+        material: '31a785916d2d17ca0ea2ad23d80247c7c5021443903bbab7b24b7934b6a361ab'
+        name: '&cSkin de Ferro'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &730%', '', ' &cAdquira uma LuckBlock', ' &cem &l/banco&c e boa sorte!' ]
+    lore:
+      - '&7Quebre plantações usando'
+      - '&7essa ferramenta.'
+      - ''
+      - '&bEncantamentos:'
+      - '{enchants}'
+      - ''
+      - ' &fSkin de Ferro'
+      - ' &8▶ &7Bônus 30%'
+      - ''
+    bonus: 30.0
+
+  gold:
+    order: 3
+    type: 'GOLD'
+    item:
+      material: 'ba4fbd55868d41f11b8ce4b5eb5ca7ff88f05397f63c2936518fee608c4d6158'
+      glow: true
+      name: '&bSkin de Ouro'
+      lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &750%', '', '&bArraste para sua foice.']
+    menu:
+      equip:
+        material: 'ba4fbd55868d41f11b8ce4b5eb5ca7ff88f05397f63c2936518fee608c4d6158'
+        name: '&bSkin de Ouro'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &750%', '', '&bClique para equipar.' ]
+      equipped:
+        material: 'ba4fbd55868d41f11b8ce4b5eb5ca7ff88f05397f63c2936518fee608c4d6158'
+        name: '&bSkin de Ouro'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &750%', '', '&bSkin equipada!' ]
+      has:
+        material: 'ba4fbd55868d41f11b8ce4b5eb5ca7ff88f05397f63c2936518fee608c4d6158'
+        name: '&cSkin de Ouro'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &750%', '', ' &cAdquira uma LuckBlock', ' &cem &l/banco&c e boa sorte!' ]
+    lore:
+      - '&7Quebre plantações usando'
+      - '&7essa ferramenta.'
+      - ''
+      - '&bEncantamentos:'
+      - '{enchants}'
+      - ''
+      - ' &fSkin de Ouro'
+      - ' &8▶ &7Bônus 50%'
+      - ''
+    bonus: 50.0
+
+  diamond:
+    order: 4
+    type: 'DIAMOND'
+    item:
+      material: 'dbfc7fa4e74b6e401ae064148ae5e768b893f1d9297f87475101f7225a2a5a6a'
+      glow: true
+      name: '&bSkin de Diamante'
+      lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &770%', '', '&bArraste para sua foice.']
+    menu:
+      equip:
+        material: 'dbfc7fa4e74b6e401ae064148ae5e768b893f1d9297f87475101f7225a2a5a6a'
+        name: '&bSkin de Diamante'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &770%', '', '&bClique para equipar.' ]
+      equipped:
+        material: 'dbfc7fa4e74b6e401ae064148ae5e768b893f1d9297f87475101f7225a2a5a6a'
+        name: '&bSkin de Diamante'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &770%', '', '&bSkin equipada!' ]
+      has:
+        material: 'dbfc7fa4e74b6e401ae064148ae5e768b893f1d9297f87475101f7225a2a5a6a'
+        name: '&cSkin de Diamante'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &770%', '', ' &cAdquira uma LuckBlock', ' &cem &l/banco&c e boa sorte!' ]
+    lore:
+      - '&7Quebre plantações usando'
+      - '&7essa ferramenta.'
+      - ''
+      - '&bEncantamentos:'
+      - '{enchants}'
+      - ''
+      - ' &fSkin de Diamante'
+      - ' &8▶ &7Bônus 70%'
+      - ''
+    bonus: 70.0
+
+  op:
+    order: 5
+    type: 'DIAMOND'
+    item:
+      material: '748b49e8bafb1fefb49539be4e82cc7e2a244bf0428134b9a80591a17c1ae3cb'
+      glow: true
+      name: '&bSkin OP'
+      lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &7150%', '', '&bArraste para sua foice.']
+    menu:
+      equip:
+        material: '748b49e8bafb1fefb49539be4e82cc7e2a244bf0428134b9a80591a17c1ae3cb'
+        name: '&bSkin OP'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &7150%', '', '&bClique para equipar.' ]
+      equipped:
+        material: '748b49e8bafb1fefb49539be4e82cc7e2a244bf0428134b9a80591a17c1ae3cb'
+        name: '&bSkin OP'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &7150%', '', '&bSkin equipada!' ]
+      has:
+        material: '748b49e8bafb1fefb49539be4e82cc7e2a244bf0428134b9a80591a17c1ae3cb'
+        name: '&cSkin OP'
+        lore: ['&7Aumente seu bônus de', '&7cash e plantas.', '' ,' &8▶ &fBônus: &7150%', '', ' &cAdquira essa skin', ' &cem nosso &l/site&c!' ]
+    lore:
+      - '&7Quebre plantações usando'
+      - '&7essa ferramenta.'
+      - ''
+      - '&bEncantamentos:'
+      - '{enchants}'
+      - ''
+      - ' &fSkin OP'
+      - ' &8▶ &7Bônus 150%'
+      - ''
+    bonus: 150.0

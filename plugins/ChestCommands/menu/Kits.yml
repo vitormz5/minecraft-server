@@ -1,0 +1,84 @@
+##############################
+#+                          +#
+#   CONFIGURAAÅˆA?ES DO MENU    #
+#+                          +#
+##############################
+
+menu-settings:
+
+  # Nome - AÅÒ o titulo do menu - OBRIGATAÅgRIO
+  name: '&8Categorias de Kits'
+
+  # Linhas - O nAomero de linhas que tera o seu menu - OBRIGATAÅgRIO
+  # O nAomero de linhas sera ignorado caso o tipo nao for CHEST!
+  rows: 3
+  
+  # Tipo - O tipo do inventario que sera aberto(bau, dispenser etc..) - OBRIGATAÅgRIO
+  # Para ver a lista dos tipos validos acesse o arquivo ajuda.yml
+  type: CHEST
+
+  # Comando - Comando usado para abrir o menu. - OPCIONAL
+  # Para nao queira usar um comando para abrir o menu deixe apenas as duas aspas em brancos. Exemplo: ''
+  # Caso voce queira criar aliases para o comando coloque um ; depois do comando. Exemplo: 'menu; abrirmenu; abre;'
+  command: 'kit; kits; ekit; ekits; essentials:ekits; essentials:kit; essentials:kits; system:kits'
+
+  # Atualizacao automatica - OPCIONAL
+  # Isto serve para atualizar os itens do menu automaticamente a cada X segundos.
+  auto-refresh: 5
+
+  # Comandos ao abrir - Comandos ou tarefas executadas ao abrir o menu - OPCIONAL
+  # Util caso voce queira colocar um SOM ao abrir o MENU ou caso voce queira colocar uma mensagem.
+  open-action: 'sound: note pling; tell: &eVoce abriu o menu de kits!'
+
+  # Abrir menu com - Item que ao ser clicado abre o menu - OPCIONAL
+  # Este menu sera aberto quando o player clicar com o botao direito segurando uma la laranja [35:1]
+  open-with-item:
+    id: wool:1
+    left-click: false
+    right-click: true
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+1:
+  LEFT-CLICK-COMMAND: 'open:kitsbasicos.yml'
+  RIGHT-CLICK-COMMAND: 'open:kitsbasicos.yml'
+  NAME: '&eBasicos'
+  LORE:
+    - '&7Kits Basicos'
+  ID: 270
+  SLOT: 11
+  KEEP-OPEN: true
+  HIDE-ATTRIBUTES: true
+  ENCHANTMENT: durability, 10
+2:
+  LEFT-CLICK-COMMAND: 'open:kitsvips.yml'
+  RIGHT-CLICK-COMMAND: 'open:kitsvips.yml'
+  NAME: '&bVIP'
+  LORE:
+    - '&7Kits Vips'
+  ID: 278
+  SLOT: 15
+  KEEP-OPEN: true
+  HIDE-ATTRIBUTES: true
+  ENCHANTMENT: durability, 10
+3:
+  LEFT-CLICK-COMMAND: 'open:investidor.yml'
+  RIGHT-CLICK-COMMAND: 'open:investidor.yml'
+  NAME: '&9Investidor &f- &7[&2$200,00&7]'
+  LORE:
+    - ''
+    - '&7Adquira esse cargo investidor e ganhe'
+    - '&7Vantagens exclusivas, basta abrir ticket'
+    - '&7No discord, e descobri mais sobre!'
+  ID: 257
+  SLOT: 13
+  KEEP-OPEN: true
+  HIDE-ATTRIBUTES: true
+  ENCHANTMENT: durability, 10  
+  

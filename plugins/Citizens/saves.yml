@@ -1,0 +1,182 @@
+# Citizens NPC Storage
+
+last-created-npc-id: 9
+npc:
+  '4':
+    metadata:
+      cached-skin-uuid: 9ac8f519-5fc9-49f6-8b72-00eb8aee5f1f
+      cached-skin-uuid-name: dominas
+    name: §ehigor7
+    uuid: 5124b99d-af1f-452a-9a89-b3991c71b269
+    traits:
+      skintrait:
+        fetchDefaultSkin: true
+        signature: oAFFA6tJeBjXG97L/jWr7e0FYXhx16INSfqf05TndSfMIFRYXVyVitGS4J3KhiD4Mut491zzxRbxbwPxZHBUhm5Ttkga090J9IHa9A6Jq2MSZBqaR/WDHF1xrjoiqiTLWe4Wvw5BIHjsHwqONKbmndKz6j5Y+Wq5tvApxNuPdkexXm0yPEpIqduzNrCAfIue2WlvlSwhMcBvbHw+gIh86J6Yg/HHQqD77LB+EPMIEjMNLUJP0QGuAdkB3gFzEpw7PedjxQi2LWhXc6jqumnFkHsu4TkYke4SlJOUfjhXAo4s7KV7NrP74VzqbqTghPgGeRDUp8WDI6ty7zZy0lVzE0EhW/R4u8uhmditZ9v8Y5VpakqJjqTWObO1DhZhiEyfcweQLx5Ibrw9VdzWHxiTLKOWCbhqgDbd94TdiG+Ue2YFMaHCna7GyhQfgszM+tTK/XNzcdqDsePdqDzjeJjolY8oWBJTJrJUrqXZH6LbCKQf2NuRubWKpGFkcMQwKmmLaHfwvovICmVqjbd1TFigpvLMS7fsXSeKggu7RXxA9GB0DFZzGvR5mR0bnjWPazFjMCjq2ZQydZxlSrnOK5u+PH8cPTHhDCRZY+fL53+Qq+Guxyrx36dTpYv4I2WLfeS7TXZxUAUSiCCe0nNF9sTrL4JyBcr9vPE1yRDD9AtzQjo=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc1NDk3MTQxMTE0MCwKICAicHJvZmlsZUlkIiA6ICI5YWM4ZjUxOTVmYzk0OWY2OGI3MjAwZWI4YWVlNWYxZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEb21pbmFzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2QzZmQ0MDg4ODJmM2JlOGM4MDFiYTQ3NWExMDU0ZDUzYWFjODRiMjQyNmVhOTA5MDhjMjk3MWMzN2MyODQ4ZTIiCiAgICB9CiAgfQp9
+        updateSkins: false
+      spawned: true
+      location:
+        bodyYaw: -15.363609
+        world: Spawn
+        x: '-1753.302'
+        y: '163.0'
+        z: '-15074.4704'
+        yaw: '-15.3636'
+        pitch: '-3.7653'
+      owner:
+        uuid: b50469b2-0653-4da6-b960-cca60944500a
+      scoreboardtrait: {}
+      type: PLAYER
+      inventory: {}
+      age:
+        age: 0
+        locked: true
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        randomLookDelay: 60
+        realisticlooking: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+    traitnames: type,mounttrait,location,hologramtrait,inventory,owner,spawned,lookclose,smoothrotationtrait,skintrait,scoreboardtrait,age
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '3':
+    name: §1
+    uuid: c285d9ec-7e46-4722-b3b5-ddd19c304424
+    traits:
+      skintrait:
+        fetchDefaultSkin: true
+        updateSkins: false
+      spawned: true
+      location:
+        bodyYaw: -17.164719
+        world: Spawn
+        x: '-1752.9128'
+        y: '162.0'
+        z: '-15093.1772'
+        yaw: '-17.1647'
+        pitch: '-27.5301'
+      owner:
+        uuid: b50469b2-0653-4da6-b960-cca60944500a
+      scoreboardtrait: {}
+      type: PLAYER
+      inventory: {}
+      age:
+        age: 0
+        locked: true
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        randomLookDelay: 60
+        realisticlooking: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      hologramtrait:
+        direction: BOTTOM_UP
+        lineHeight: -1.0
+    traitnames: type,mounttrait,location,inventory,hologramtrait,owner,lookclose,spawned,smoothrotationtrait,skintrait,scoreboardtrait,age
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '5':
+    metadata:
+      cached-skin-uuid: e02ea924-0d79-4632-ad41-568e4aa83d2b
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: chain
+    name: Chain
+    uuid: d1da8eb3-f3a8-4ec8-bf66-86ea7666edde
+    traits:
+      scoreboardtrait: {}
+      location:
+        bodyYaw: -123.44557
+        world: Spawn
+        x: '-283.3539'
+        y: '81.0'
+        z: '-15551.4683'
+        yaw: '-123.4456'
+        pitch: '11.8908'
+      owner:
+        uuid: b50469b2-0653-4da6-b960-cca60944500a
+      skintrait:
+        fetchDefaultSkin: true
+        signature: McbXDbOFmO8+CrDhuwxHWilGe+ZS4eFBSfVzjjmRg+s25d/99Qf8pLprYxl9iDCMqk2L7ScDWRQYQAxYiiwHWniyURVb+DfuH8x1ZtIXp8zwfGOB7ptKoqu9WcLT05fPMBHd1E+uac+HgUiVaIatT+WNfc7EleYu9q+pfcI1fYdyZOrVp2Dqj/Da1rE7bgyY9mYTmJdpNjZrJ5IevS0AxZDCXRaWrwA0Em4bp7JVHniQPwwQsVbORG3vR/Cf7EodyaferupUh+r38JZ4jpS3ewUpnDF3vnRh9w3wnB0/CdOtYcNUzf1IOTQCdcmtrjRh0nJxjPbAzIQWMp8zGNDTsYovIsrDFkogzeQTmTKpccar5J8PNc3FenjNAxPscZsiTyeJ4bUrTPstFrXtrV0XWKsc0CiIZ3jzFE+5IWgyXSi9dL6ZW68hRO7AqD6wEN1SNOlEnrlFRFOhTFbBQ+LuZ2aAl0MG28oPXFHIHzzZzoFP7kI7uQxFTDhUETtTFGlHBlseG00gufyEpxZJrdcTob6S41upPG5LdKaijkd0VCXOV/1js9qor0Ma8WXqlIFmXBQai5/xtk60SIESH50r5mhcJqE5EhJ/ujaDS0ZRwzTck/iTw6gOQqkFeVqypOEL1nXEwN9GUEIzcdT2Fg1woMF5MGqPUAD0Nv9TlbS9Q68=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc1NTA2MTMxNzE2NCwKICAicHJvZmlsZUlkIiA6ICJlMDJlYTkyNDBkNzk0NjMyYWQ0MTU2OGU0YWE4M2QyYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDaGFpbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81NGVjZmQyZGRkMzk1MTMyZWM4YThiZThjODVmODNkZmZmODVjOTBlYzlkZjEyYjBkYTFhNzQ5YTY2NDJjMjJiIgogICAgfQogIH0KfQ==
+        updateSkins: false
+      age:
+        age: 0
+        locked: true
+      lookclose:
+        range: '5.0'
+        disablewhilenavigating: true
+        enabled: true
+        enableRandomLook: false
+        randomLookDelay: 60
+        realisticlooking: false
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      type: PLAYER
+      inventory: {}
+      spawned: true
+    traitnames: type,mounttrait,location,inventory,owner,lookclose,spawned,smoothrotationtrait,skintrait,scoreboardtrait,age
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '6':
+    metadata:
+      cached-skin-uuid: b50469b2-0653-4da6-b960-cca60944500a
+      cached-skin-uuid-name: manoslower
+    name: §8Pescador
+    uuid: daa9df20-7afd-43a3-baa2-40c6916613e6
+    traits:
+      scoreboardtrait: {}
+      location:
+        bodyYaw: -123.61865
+        world: Spawn
+        x: '-319.5443'
+        y: '80.0'
+        z: '-15577.5447'
+        yaw: '-123.6187'
+        pitch: '-3.9618'
+      owner:
+        uuid: b50469b2-0653-4da6-b960-cca60944500a
+      skintrait:
+        fetchDefaultSkin: true
+        signature: hn67wVkKryOKG+ScWOyTZkA4aLKf1PPwscrOeNhtLyupqcRJxcaupbzQ9ZenuA+RlFWFBdSphoupiI8vyZs4aRNqdNbEFpvyGPZh7BTiaM81bSv2QL+dmOd3a+AaR60rt/RZJ7ixIkD7RvNLuDQDAiSoRSzAmSrWRnlpjbSNnwfKE1+4V++4Ry5Ktu5u7KSzM62erV+SOh+drZlRsYgGR004txu7opqSP6Elycncu1HMCEKpjKVIYDhzjoeSYoCOLVdQ770Te/8tqXuUm/lLOLVSGQZyxOmBX+7V4XQzRU+BpomcdgAX+W8xHMWLRdg7lPe0EuOTXGPwa4mi467vCk0G+xoQH47yxlKVhn6lW7gDWPZBfNZxAq95rcFYLMso6VHjZZ0br6xcnuZ6eM/megfzFb81FEZI4riKv+azUoUqe47blTsX1VViRpoiYZvKL2Q4lXzb6a/RLZmUoyylz9eT6g5T2ZAOkVevMvzAkwrIKwqeGrpRL5A2L4EFL9dlMumfRJGcF1P4jC+DoFqoqq5rwcDwqIriAGB2xzrizAOjABVpw4XUuqzaPpJkPIqkiepDf8kdg194bBWnlgmsvgtPoU1VhDwlxHvElS/Mq5vTVocNYTCDueSGf8U7v2JBFgEIKXx2fB8A+6aTkIwu8b5/zEQ3KTXjWxgKZzc/nHY=
+        skinName: Manoslower
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc1NTEzMzcxNTIwMiwKICAicHJvZmlsZUlkIiA6ICJiNTA0NjliMjA2NTM0ZGE2Yjk2MGNjYTYwOTQ0NTAwYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYW5vU2xvd2VyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVmZGIyMDUzOGZhMjJlZTczN2NlMWI4NzczYTY3ZTFkOTZmZTE0NjYwNzIwZmNkYWY0ZjJiYWVmOWZhOTc5MjAiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzNDBjMGUwM2RkMjRhMTFiMTVhOGIzM2MyYTdlOWUzMmFiYjIwNTFiMjQ4MWQwYmE3ZGVmZDYzNWNhN2E5MzMiCiAgICB9CiAgfQp9
+        updateSkins: false
+      age:
+        age: 0
+        locked: true
+      type: PLAYER
+      inventory: {}
+      spawned: true
+    traitnames: type,mounttrait,location,inventory,owner,spawned,skintrait,scoreboardtrait,age
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true

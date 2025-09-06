@@ -1,0 +1,69 @@
+# Delay entre as mensagens
+# em segundos
+Delay: 600
+# Ativar o AutoMessage
+Ativar: true
+# Ativar o aleatório para não enviar na sequência da ordem
+Aleatorio: false
+# mensagens
+Messages:
+  msg1:
+    # A ordem começa do 1
+    Ordem: 1
+    Chat: |
+    
+      &f &f® &9&lTORNE-SE VIP &f®
+      &6▮ ®&b&lCUPOM - &f60%OFF
+      &6▮ &eAcesse nosso discord para mais info.
+      &6▮ &6Use o comando: &f/discord.
+
+    Actionbar: ''
+    Title: '' # HEADER<nl>FOOTER
+    Sound: 'LEVEL_UP'
+    BypassPermission: '' # permissão para não receber a mensagem
+    World blacklist:
+      - 'nenhum'
+  msg2:
+    # A ordem começa do 1
+    Ordem: 2
+    Chat: |   
+      &f[&c!&f] &dVagas abertas para staff, faça o formulario em nosso discord. use: /discord.      
+    Actionbar: ''
+    Title: '' # HEADER<nl>FOOTER
+    Sound: 'LEVEL_UP'
+    BypassPermission: '' # permissão para não receber a mensagem
+    World blacklist:
+      - 'nenhum'
+  msg3:
+    # A ordem começa do 1
+    Ordem: 3
+    Chat: |
+      &7[&c!&7] Servidor na sua primeira temporada! Apoie nosso projeto.    
+    Actionbar: ''
+    Title: '' # HEADER<nl>FOOTER
+    Sound: 'LEVEL_UP'
+    BypassPermission: '' # permissão para não receber a mensagem
+    World blacklist:
+      - 'nenhum'
+  msg4:
+    # A ordem começa do 1
+    Ordem: 4
+    Chat: |
+      &7[&c!&7] Servidor buscando o tema 1.5.2, sistema simples e focado para o pvp.    
+    Actionbar: ''
+    Title: '' # HEADER<nl>FOOTER
+    Sound: 'LEVEL_UP'
+    BypassPermission: '' # permissão para não receber a mensagem
+    World blacklist:
+      - 'nenhum'
+  msg5:
+    # A ordem começa do 1
+    Ordem: 5
+    Chat: |
+      &7[&c!&7] Use /warp portal para se locomover melhor ou /warp {nome da warp}.   
+    Actionbar: ''
+    Title: '' # HEADER<nl>FOOTER
+    Sound: 'LEVEL_UP'
+    BypassPermission: '' # permissão para não receber a mensagem
+    World blacklist:
+      - 'nenhum'

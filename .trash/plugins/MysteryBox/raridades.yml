@@ -1,0 +1,46 @@
+Raridades:
+ avancada-raro:
+  Broadcast: false
+  BroadcastMsg: "§r\n &e$player &facaba de ganhar um item &d&nraro&f na caixa Avançada!\n§r §r"
+  Raio: false
+  Particulas: true
+ avancada-epico:
+  Broadcast: false
+  BroadcastMsg: "§r\n &e$player &facaba de ganhar um item &5&népico&f na caixa Avançada!\n§r §r"
+  Raio: false
+  Particulas: false
+ avancada-lendario:
+  Broadcast: false
+  BroadcastMsg: "§r\n &e$player &facaba de ganhar um item &6&nlendário&f na caixa Avançada!\n§r §r"
+  Raio: false
+  Particulas: false
+ suprema-raro:
+  Broadcast: false
+  BroadcastMsg: "§r\n &e$player &facaba de ganhar um item &d&nraro&f na caixa Suprema!\n§r §r"
+  Raio: false
+  Particulas: false
+ suprema-epico:
+  Broadcast: false
+  BroadcastMsg: "§r\n &e$player &facaba de ganhar um item &5&népico&f na caixa Suprema!\n§r §r"
+  Raio: false
+  Particulas: true
+ suprema-lendario:
+  Broadcast: false
+  BroadcastMsg: "§r\n &e$player &facaba de ganhar um item &6&nlendário&f na caixa Suprema!\n§r §r"
+  Raio: false
+  Particulas: true
+ joias-raro:
+  Broadcast: false
+  BroadcastMsg: "§r\n &e$player &facaba de ganhar um item &d&nraro&f na caixa Jóias!\n§r §r"
+  Raio: false
+  Particulas: true
+ joias-epico:
+  Broadcast: false
+  BroadcastMsg: "§r\n &e$player &facaba de ganhar um item &5&népico&f na caixa Jóias!\n§r §r"
+  Raio: false
+  Particulas: true
+ joias-lendario:
+  Broadcast: false
+  BroadcastMsg: "§r\n &e$player &facaba de ganhar um item &6&nlendário&f na caixa Jóias!\n§r §r"
+  Raio: false
+  Particulas: true

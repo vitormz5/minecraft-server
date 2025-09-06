@@ -1,0 +1,397 @@
+Spawners:
+  1:
+    # Item do spawner.
+    Item:
+      CustomSkull: true
+      URL: '5d6c6eda942f7f5f71c3161c7306f4aed307d82895f9d2b07ab4525718edc5'
+      ID: 383
+      Data: 92
+      Glow: false
+      Name: '&cGerador de Monstros'
+      Lore:
+        - ''
+        - '&fTipo: &7Vaca&f.'
+        - '&fPreço p/ drop: &7$1,5&f.'
+        - ''
+        - '&fPreço: &72.5m pratas&F.'
+        - ''
+        - '&c&lFORMAS DE COMPRA'
+        - ''
+        - '&7&l• &fBotão direito: &7Comprar 1&f.'
+        - '&7&l• &fBotão Q: &7Comprar limite&f.'
+        - '&7&l• &fBotão esquerdo: &7Escolher quantia&f.'
+        - ''
+    # Display name do spawner
+    Display: '&7Vaca'
+    # Data de liberação para comprar
+    Libera em: '05/09/2025-10:00'
+    # Tempo reduzido (não mexa aqui :) )
+    Deduced: 0
+    # Valor para somar no gasto do jogador
+    Gasto: 1000.0
+    # Comando que será executado quando o jogador comprar
+    Comandos:
+      - 'spawner givespawner {player} COW {quantia}' # {quantia} para a quantia digitada
+    # Placeholder {rank} na lore da compra indisponível
+    Rank: '&7[Membro]'
+    Comprar:
+      # Preço de cada spawner.
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money' #tipos: Money, plugin de pontos
+          Custo: 2500000.0
+      # Permissão para comprar o spawner.
+      Permissao: 'ysshop.vaca'
+  2:
+    # Item do spawner.
+    Item:
+      CustomSkull: true
+      URL: '84e5cdb0edb362cb454586d1fd0ebe971423f015b0b1bfc95f8d5af8afe7e810'
+      ID: 383
+      Data: 92
+      Glow: false
+      Name: '&cGerador de Monstros'
+      Lore:
+        - ''
+        - '&fTipo: &7Ovelha&f.'
+        - '&fPreço p/ drop: &72 pratas.'
+        - ''
+        - '&fPreço: &74m pratas&F.'
+        - ''
+        - '&c&lFORMAS DE COMPRA'
+        - ''
+        - '&7&l• &fBotão direito: &7Comprar 1&f.'
+        - '&7&l• &fBotão Q: &7Comprar limite&f.'
+        - '&7&l• &fBotão esquerdo: &7Escolher quantia&f.'
+        - ''
+    # Display name do spawner
+    Display: '&7Ovelha'
+    # Data de liberação para comprar
+    Libera em: '05/09/2025-10:30'
+    # Tempo reduzido (não mexa aqui :) )
+    Deduced: 0
+    # Valor para somar no gasto do jogador
+    Gasto: 1000.0
+    # Comando que será executado quando o jogador comprar
+    Comandos:
+      - 'spawner givespawner {player} sheep {quantia}' # {quantia} para a quantia digitada
+    # Placeholder {rank} na lore da compra indisponível
+    Rank: '&7[Membro]'
+    Comprar:
+      # Preço de cada spawner.
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money' #tipos: Money, plugin de pontos
+          Custo: 4000000.0
+      # Permissão para comprar o spawner.
+      Permissao: 'ysshop.sheep'
+  3:
+    # Item do spawner.
+    Item:
+      CustomSkull: true
+      URL: '7388173f4f82a14153e086bf137907256e512b21731f0470047bf2d453545d21'
+      ID: 383
+      Data: 92
+      Glow: false
+      Name: '&cGerador de Monstros'
+      Lore:
+        - ''
+        - '&fTipo: &7Aranha&f.'
+        - '&fPreço p/ drop: &72.5 Prata&f.'
+        - ''
+        - '&fPreço: &78.5m pratas&F.'
+        - ''
+        - '&c&lFORMAS DE COMPRA'
+        - ''
+        - '&7&l• &fBotão direito: &7Comprar 1&f.'
+        - '&7&l• &fBotão Q: &7Comprar limite&f.'
+        - '&7&l• &fBotão esquerdo: &7Escolher quantia&f.'
+        - ''
+    # Display name do spawner
+    Display: '&7Aranha'
+    # Data de liberação para comprar
+    Libera em: '10/09/2025-10:30'
+    # Tempo reduzido (não mexa aqui :) )
+    Deduced: 0
+    # Valor para somar no gasto do jogador
+    Gasto: 1000.0
+    # Comando que será executado quando o jogador comprar
+    Comandos:
+      - 'spawner givespawner {player} spider {quantia}' # {quantia} para a quantia digitada
+    # Placeholder {rank} na lore da compra indisponível
+    Rank: '&7[Membro]'
+    Comprar:
+      # Preço de cada spawner.
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money' #tipos: Money, plugin de pontos
+          Custo: 8500000.0
+      # Permissão para comprar o spawner.
+      Permissao: 'ysshop.aranha'
+  4:
+    # Item do spawner.
+    Item:
+      CustomSkull: true
+      URL: '9c50f5de31219c4a2a985a2f3c1f35f046932d79fed42cea0f30ac6bce3c098e'
+      ID: 383
+      Data: 92
+      Glow: false
+      Name: '&cGerador de Monstros'
+      Lore:
+        - ''
+        - '&fTipo: &7Zombie&f.'
+        - '&fPreço p/ drop: &73 Prata&f.'
+        - ''
+        - '&fPreço: &713m pratas&F.'
+        - ''
+        - '&c&lFORMAS DE COMPRA'
+        - ''
+        - '&7&l• &fBotão direito: &7Comprar 1&f.'
+        - '&7&l• &fBotão Q: &7Comprar limite&f.'
+        - '&7&l• &fBotão esquerdo: &7Escolher quantia&f.'
+        - ''
+    # Display name do spawner
+    Display: '&7Zombie'
+    # Data de liberação para comprar
+    Libera em: '15/09/2025-10:30'
+    # Tempo reduzido (não mexa aqui :) )
+    Deduced: 0
+    # Valor para somar no gasto do jogador
+    Gasto: 1000.0
+    # Comando que será executado quando o jogador comprar
+    Comandos:
+      - 'spawner givespawner {player} zumbi {quantia}' # {quantia} para a quantia digitada
+    # Placeholder {rank} na lore da compra indisponível
+    Rank: '&7[Membro]'
+    Comprar:
+      # Preço de cada spawner.
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money' #tipos: Money, plugin de pontos
+          Custo: 13000000.0
+      # Permissão para comprar o spawner.
+      Permissao: 'ysshop.zombie'
+  5:
+    # Item do spawner.
+    Item:
+      CustomSkull: true
+      URL: '4a35e76492d42d72cf56dfc4b7d5347d48cc88940dfd6a9d6235bc718f4c6bab'
+      ID: 383
+      Data: 92
+      Glow: false
+      Name: '&cGerador de Monstros'
+      Lore:
+        - ''
+        - '&fTipo: &7Esqueleto&f.'
+        - '&fPreço p/ drop: &73.5 Prata&f.'
+        - ''
+        - '&fPreço: &718m pratas&F.'
+        - ''
+        - '&c&lFORMAS DE COMPRA'
+        - ''
+        - '&7&l• &fBotão direito: &7Comprar 1&f.'
+        - '&7&l• &fBotão Q: &7Comprar limite&f.'
+        - '&7&l• &fBotão esquerdo: &7Escolher quantia&f.'
+        - ''
+    # Display name do spawner
+    Display: '&7Esqueleto'
+    # Data de liberação para comprar
+    Libera em: '20/09/2025-10:30'
+    # Tempo reduzido (não mexa aqui :) )
+    Deduced: 0
+    # Valor para somar no gasto do jogador
+    Gasto: 1000.0
+    # Comando que será executado quando o jogador comprar
+    Comandos:
+      - 'spawner givespawner {player} esqueleto {quantia}' # {quantia} para a quantia digitada
+    # Placeholder {rank} na lore da compra indisponível
+    Rank: '&7[Membro]'
+    Comprar:
+      # Preço de cada spawner.
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money' #tipos: Money, plugin de pontos
+          Custo: 18000000.0
+      # Permissão para comprar o spawner.
+      Permissao: 'ysshop.esqueleto'
+  6:
+    # Item do spawner.
+    Item:
+      CustomSkull: true
+      URL: '7099bee61c48274122266f336b8568dbe2b0880fa046a27f00d8f2ee607414a4'
+      ID: 383
+      Data: 92
+      Glow: false
+      Name: '&cGerador de Monstros'
+      Lore:
+        - ''
+        - '&fTipo: &7Creeper&f.'
+        - '&fPreço p/ drop: &74 Prata&f.'
+        - ''
+        - '&fPreço: &727m pratas&F.'
+        - ''
+        - '&c&lFORMAS DE COMPRA'
+        - ''
+        - '&7&l• &fBotão direito: &7Comprar 1&f.'
+        - '&7&l• &fBotão Q: &7Comprar limite&f.'
+        - '&7&l• &fBotão esquerdo: &7Escolher quantia&f.'
+        - ''
+    # Display name do spawner
+    Display: '&7Creeper'
+    # Data de liberação para comprar
+    Libera em: '25/09/2025-10:30'
+    # Tempo reduzido (não mexa aqui :) )
+    Deduced: 0
+    # Valor para somar no gasto do jogador
+    Gasto: 1000.0
+    # Comando que será executado quando o jogador comprar
+    Comandos:
+      - 'spawner givespawner {player} creeper {quantia}' # {quantia} para a quantia digitada
+    # Placeholder {rank} na lore da compra indisponível
+    Rank: '&7[Membro]'
+    Comprar:
+      # Preço de cada spawner.
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money' #tipos: Money, plugin de pontos
+          Custo: 27000000.0
+      # Permissão para comprar o spawner.
+      Permissao: 'ysshop.creeper'
+  7:
+    # Item do spawner.
+    Item:
+      CustomSkull: true
+      URL: 'dc41c92c7feae12c8f2b9644496907dd535d2b6c985b6cbaf613de891bd9cb88'
+      ID: 383
+      Data: 92
+      Glow: false
+      Name: '&cGerador de Monstros'
+      Lore:
+        - ''
+        - '&fTipo: &7Slime&f.'
+        - '&fPreço p/ drop: &74,75 Prata&f.'
+        - ''
+        - '&fPreço: &742m pratas&F.'
+        - ''
+        - '&c&lFORMAS DE COMPRA'
+        - ''
+        - '&7&l• &fBotão direito: &7Comprar 1&f.'
+        - '&7&l• &fBotão Q: &7Comprar limite&f.'
+        - '&7&l• &fBotão esquerdo: &7Escolher quantia&f.'
+        - ''
+    # Display name do spawner
+    Display: '&7Slime'
+    # Data de liberação para comprar
+    Libera em: '30/09/2025-10:30'
+    # Tempo reduzido (não mexa aqui :) )
+    Deduced: 0
+    # Valor para somar no gasto do jogador
+    Gasto: 1000.0
+    # Comando que será executado quando o jogador comprar
+    Comandos:
+      - 'spawner givespawner {player} slime {quantia}' # {quantia} para a quantia digitada
+    # Placeholder {rank} na lore da compra indisponível
+    Rank: '&7[Membro]'
+    Comprar:
+      # Preço de cada spawner.
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money' #tipos: Money, plugin de pontos
+          Custo: 42000000.0
+      # Permissão para comprar o spawner.
+      Permissao: 'ysshop.slime'
+  8:
+    # Item do spawner.
+    Item:
+      CustomSkull: true
+      URL: '3dd959bda89f7d91f0d0b7dfcc71ad0642e54d57d974df150c3e5b1bdc76d4d'
+      ID: 383
+      Data: 92
+      Glow: false
+      Name: '&cGerador de Monstros'
+      Lore:
+        - ''
+        - '&fTipo: &7Blaze&f.'
+        - '&fPreço p/ drop: &75,5 Prata&f.'
+        - ''
+        - '&fPreço: &765m pratas&F.'
+        - ''
+        - '&c&lFORMAS DE COMPRA'
+        - ''
+        - '&7&l• &fBotão direito: &7Comprar 1&f.'
+        - '&7&l• &fBotão Q: &7Comprar limite&f.'
+        - '&7&l• &fBotão esquerdo: &7Escolher quantia&f.'
+        - ''
+    # Display name do spawner
+    Display: '&7Blaze'
+    # Data de liberação para comprar
+    Libera em: '05/10/2025-10:30'
+    # Tempo reduzido (não mexa aqui :) )
+    Deduced: 0
+    # Valor para somar no gasto do jogador
+    Gasto: 1000.0
+    # Comando que será executado quando o jogador comprar
+    Comandos:
+      - 'spawner givespawner {player} Blaze {quantia}' # {quantia} para a quantia digitada
+    # Placeholder {rank} na lore da compra indisponível
+    Rank: '&7[Membro]'
+    Comprar:
+      # Preço de cada spawner.
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money' #tipos: Money, plugin de pontos
+          Custo: 65000000.0
+      # Permissão para comprar o spawner.
+      Permissao: 'ysshop.blaze'
+  9:
+    # Item do spawner.
+    Item:
+      CustomSkull: true
+      URL: 'c798236d4528ee534120b00ad662192e69295a8017b15fbee8fb0341a1b074b5'
+      ID: 383
+      Data: 92
+      Glow: false
+      Name: '&cGerador de Monstros'
+      Lore:
+        - ''
+        - '&fTipo: &7Golem&f.'
+        - '&fPreço p/ drop: &77 Prata&f.'
+        - ''
+        - '&fPreço: &795m pratas&F.'
+        - ''
+        - '&c&lFORMAS DE COMPRA'
+        - ''
+        - '&7&l• &fBotão direito: &7Comprar 1&f.'
+        - '&7&l• &fBotão Q: &7Comprar limite&f.'
+        - '&7&l• &fBotão esquerdo: &7Escolher quantia&f.'
+        - ''
+    # Display name do spawner
+    Display: '&7Golem'
+    # Data de liberação para comprar
+    Libera em: '15/10/2025-10:30'
+    # Tempo reduzido (não mexa aqui :) )
+    Deduced: 0
+    # Valor para somar no gasto do jogador
+    Gasto: 1000.0
+    # Comando que será executado quando o jogador comprar
+    Comandos:
+      - 'spawner givespawner {player} Golem {quantia}' # {quantia} para a quantia digitada
+    # Placeholder {rank} na lore da compra indisponível
+    Rank: '&7[Membro]'
+    Comprar:
+      # Preço de cada spawner.
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money' #tipos: Money, plugin de pontos
+          Custo: 95000000.0
+      # Permissão para comprar o spawner.
+      Permissao: 'ysshop.Golem'

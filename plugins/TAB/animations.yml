@@ -1,0 +1,358 @@
+MyAnimation1:
+  change-interval: 100
+  texts:
+  - '&d-&3--------------'
+  - '&3-&d-&3-------------'
+  - '&3--&d-&3------------'
+  - '&3---&d-&3-----------'
+  - '&3----&d-&3----------'
+  - '&3-----&d-&3---------'
+  - '&3------&d-&3--------'
+  - '&3-------&d-&3-------'
+  - '&3--------&d-&3------'
+  - '&3---------&d-&3-----'
+  - '&3----------&d-&3----'
+  - '&3-----------&d-&3---'
+  - '&3------------&d-&3--'
+  - '&3-------------&d-&3-'
+  - '&3--------------&d-'
+  - '&3-------------&d-&3-'
+  - '&3------------&d-&3--'
+  - '&3-----------&d-&3---'
+  - '&3----------&d-&3----'
+  - '&3---------&d-&3-----'
+  - '&3--------&d-&3------'
+  - '&3-------&d-&3-------'
+  - '&3------&d-&3--------'
+  - '&3-----&d-&3---------'
+  - '&3----&d-&3----------'
+  - '&3---&d-&3-----------'
+  - '&3--&d-&3------------'
+  - '&3-&d-&3-------------'
+  - '&d-&3--------------'
+ServerName:
+  change-interval: 300
+  texts:
+  - '&f&lRede &9&lSilex'
+  - '&c&n&lServerName'
+  - '&b&lServerName'
+  - '&b&l&nServerName'
+  - '&e&lServerName'
+  - '&e&n&lServerName'
+web:
+  change-interval: 200
+  texts:
+  - '&7www.silexmc.com'
+  - '&8&nw&7ww.silexmc.com'
+  - '&8&nww&7w.silexmc.com'
+  - '&8&nwww&7.silexmc.com'
+  - '&8&nwww.&7silexmc.com'
+  - '&8&nwww.s&7ilexmc.com'
+  - '&8&nwww.s&7ilexmc.com'
+  - '&8&nwww.si&7lexmc.com'
+  - '&8&nwww.sil&7exmc.com'
+  - '&8&nwww.sile&7xmc.com'
+  - '&8&nwww.silex&7mc.com'
+  - '&8&nwww.silexm&7c.com'
+  - '&8&nwww.silexmc&7.com'
+  - '&8&nwww.silexmc.&7com'
+  - '&8&nwww.silexmc.c&7om'
+  - '&8&nwww.silexmc.co&7m'
+  - '&8&nwww.silexmc.com'
+  - '&8&nwww.silexmc.co&7m'
+  - '&8&nwww.silexmc.c&7om'
+  - '&8&nwww.silexmc.&7com'
+  - '&8&nwww.silexmc&7.com'
+  - '&8&nwww.silexm&7c.com'
+  - '&8&nwww.silex&7mc.com'
+  - '&8&nwww.sile&7xmc.com'
+  - '&8&nwww.sil&7exmc.com'
+  - '&8&nwww.si&7lexmc.com'
+  - '&8&nwww.s&7ilexmc.com'
+  - '&8&nwww.&7silexmc.com'
+  - '&8&nwww&7.silexmc.com'
+  - '&8&nww&7w.silexmc.com'
+  - '&8&nw&7ww.silexmc.com'
+  - '&7www.silexmc.com'
+dc:
+  change-interval: 200
+  texts:
+  - '&9www.silexmc.com'
+  - '&b&nw&9ww.silexmc.com/Discord'
+  - '&b&nww&9w.silexmc.com/Discord'
+  - '&b&nwww&9.silexmc.com/Discord'
+  - '&b&nwww.&9silexmc.com/Discord'
+  - '&b&nwww.s&9ilexmc.com/Discord'
+  - '&b&nwww.s&9ilexmc.com/Discord'
+  - '&b&nwww.si&9lexmc.com/Discord'
+  - '&b&nwww.sil&9exmc.com/Discord'
+  - '&b&nwww.sile&9xmc.com/Discord'
+  - '&b&nwww.silex&9mc.com/Discord'
+  - '&b&nwww.silexm&9c.com/Discord'
+  - '&b&nwww.silexmc&9.com/Discord'
+  - '&b&nwww.silexmc.&9com/Discord'
+  - '&b&nwww.silexmc.c&9om/Discord'
+  - '&b&nwww.silexmc.co&9m/Discord'
+  - '&b&nwww.silexmc.com&9/Discord'
+  - '&b&nwww.silexmc.com/&9Discord'
+  - '&b&nwww.silexmc.com/D&9iscord'
+  - '&b&nwww.silexmc.com/Di&9scord'
+  - '&b&nwww.silexmc.com/Dis&9cord'
+  - '&b&nwww.silexmc.com/Disc&9ord'
+  - '&b&nwww.silexmc.com/Disco&9rd'
+  - '&b&nwww.silexmc.com/Discor&9d'
+  - '&b&nwww.silexmc.com/Discord'
+  - '&b&nwww.silexmc.com/Disco&9rd'
+  - '&b&nwww.silexmc.com/Disc&9ord'
+  - '&b&nwww.silexmc.com/Dis&9cord'
+  - '&b&nwww.silexmc.com/Di&9scord'
+  - '&b&nwww.silexmc.com/D&9iscord'
+  - '&b&nwww.silexmc.com/&9Discord'
+  - '&b&nwww.silexmc.com&9/Discord'
+  - '&b&nwww.silexmc.co&9m/Discord'
+  - '&b&nwww.silexmc.c&9om/Discord'
+  - '&b&nwww.silexmc.&9com/Discord'
+  - '&b&nwww.silexmc&9.com/Discord'
+  - '&b&nwww.silexm&9c.com/Discord'
+  - '&b&nwww.silex&9mc.com/Discord'
+  - '&b&nwww.sile&9xmc.com/Discord'
+  - '&b&nwww.sil&9exmc.com/Discord'
+  - '&b&nwww.si&9lexmc.com/Discord'
+  - '&b&nwww.s&9ilexmc.com/Discord'
+  - '&b&nwww.&9silexmc.com/Discord'
+  - '&b&nwww&9.silexmc.com/Discord'
+  - '&b&nww&9w.silexmc.com/Discord'
+  - '&b&nw&9ww.silexmc.com/Discord'
+  - '&9www.silexmc.com/Discord'
+vote:
+  change-interval: 1000
+  texts:
+  - '&avote.domain.com'
+  - '&a&nvote.domain.com'
+  - '&5vote.domain.com'
+  - '&5&nvote.domain.com'
+tab-footer:
+  change-interval: 5000
+  texts:
+  - '&9&lSERVIDOR &8│ SUPORTE │ IGUALDADE'
+  - '&8SERVIDOR &9&l│ SUPORTE │ &8IGUALDADE'
+  - '&8SERVIDOR │ SUPORTE │ &9&lIGUALDADE'
+tab-footer-servidor:
+  change-interval: 5000
+  texts:
+  - |
+    &9► &fVocê está jogando no &e&lFULLPVP
+    &fdivirta-se com &a%online% &fjogadores.
+  - |
+    &9► &fVocê terá o suporte necessário
+    &fpara aprender a jogar em nosso servidor.
+  - |
+    &9► &fNo SÍLEXMC, somos um servidor justo!
+    &fonde todos possuem odireito de  crescer juntos.
+Welcome:
+  change-interval: 400
+  texts:
+  - '&7&lB_'
+  - '&7&lB_'
+  - '&7&lBe_'
+  - '&7&lBe_'
+  - '&7&lBem_'
+  - '&7&lBem V_'
+  - '&7&lBem Vin_'
+  - '&7&lBem Vindo'
+  - '&7&lBem Vindo'
+  - '&7&lBem Vindo'
+  - '&7&lBem Vindo'
+  - '&7&lBem Vin_'
+  - '&7&lBem V_'
+  - '&7&lBem_'
+  - '&7&lBem_'
+  - '&7&lBe_'
+  - '&7&lB_'
+  - '&7&lB_'
+time:
+  change-interval: 3000
+  texts:
+  - '&7Time &b%time%'
+  - '&7Date &b%date%'
+barcolors:
+  change-interval: 1000
+  texts:
+  - RED
+  - BLUE
+  - GREEN
+  - YELLOW
+master:
+  change-interval: 300
+  texts:
+  - '&6&lGM &6'
+  - '&6&lGM &6'
+  - '&6&l&f&lG&6&LM &6'
+  - '&6&lG&f&lM &6'
+  - '&6&lGM &6'
+  - '&f&lGM &6'
+  - '&6&lGM &6'
+  - '&f&lGM &6'
+  - '&6&lGM &6'
+founder:
+  change-interval: 300
+  texts:
+  - '&b&lFOUNDER &7'
+  - '&b&lF&f&lO&b&lUNDER &7'
+  - '&b&lFO&f&lU&b&lNDER &7'
+  - '&b&lFOU&f&lN&b&lDER &7'
+  - '&b&lFOUN&f&lD&b&lER &7'
+  - '&f&lFOUND&f&lE&b&lR &7'
+  - '&b&lFOUNDE&f&lR &7'
+  - '&b&lFOUNDER &7'
+  - '&f&lFOUNDER &7'
+  - '&f&lFOUNDER &7'
+  - '&b&lFOUNDER &7'
+Diretor:
+  change-interval: 300
+  texts: 
+  - '&9&l[&9Diretor&9&l]&9 '
+  - '&f&l[&9Diretor&9&l]&9 '
+  - '&9&l[&9&fD&9iretor&9&l]&9 '
+  - '&9&l[&9D&fi&9retor&9&l]&9 '
+  - '&9&l[&9Di&fr&9etor&9&l]&9 '
+  - '&9&l[&9Dir&fe&9tor&9&l]&9 '
+  - '&9&l[&9Dire&ft&9or&9&l]&9 '
+  - '&9&l[&9Diret&fo&9r&9&l]&9 '
+  - '&9&l[&9Direto&fr&9&l]&9 '
+  - '&9&l[&9Diretor&f&l]&9 '
+  - '&9&l[&9Diretor&9&l]&9 '
+Gerente:
+  change-interval: 300
+  texts:
+  - '&4&l[&4Gerente&4&l]&4 '
+  - '&f&l[&4Gerente&4&l]&4 '
+  - '&4&l[&fG&4erente&4&l]&4 '
+  - '&4&l[&4G&fe&4rente&4&l]&4 '
+  - '&4&l[&4Ge&fr&4ente&4&l]&4 '
+  - '&4&l[&4Ger&fe&4nte&4&l]&4 '
+  - '&4&l[&4Gere&fn&4te&4&l]&4 '
+  - '&4&l[&4Geren&ft&4e&4&l]&4 '
+  - '&4&l[&4Gerent&fe&4&l]&4 '
+  - '&4&l[&4Gerente&f&l]&4 '
+  - '&4&l[&4Gerente&4&l]&4 '
+Sub-Gerente:
+  change-interval: 300
+  texts:
+  - '&4&l[&4Gerente&4&l]&4 '
+  - '&f&l[&4Gerente&4&l]&4 '
+  - '&4&l[&fG&4erente&4&l]&4 '
+  - '&4&l[&4G&fe&4rente&4&l]&4 '
+  - '&4&l[&4Ge&fr&4ente&4&l]&4 '
+  - '&4&l[&4Ger&fe&4nte&4&l]&4 '
+  - '&4&l[&4Gere&fn&4te&4&l]&4 '
+  - '&4&l[&4Geren&ft&4e&4&l]&4 '
+  - '&4&l[&4Gerent&fe&4&l]&4 '
+  - '&4&l[&4Gerente&f&l]&4 '
+  - '&4&l[&4Gerente&4&l]&4 '
+Admin:
+  change-interval: 300
+  texts:
+  - '&c&l[&cAdmin&c&l]&c '
+  - '&f&l[&cAdmin&c&L]&c '
+  - '&c&l[&fA&cdmin&c&L]&c '
+  - '&c&l[&cA&fd&cmin&c&L]&c '
+  - '&c&l[&cAd&fm&cin&c&L]&c '
+  - '&c&l[&cAdm&fi&cn&c&L]&c '
+  - '&c&l[&cAdmi&fn&c&l]&c '
+  - '&c&l[&cAdmin&f&l]&c '
+  - '&c&l[&cAdmin&c&l]&c '
+Mod:
+  change-interval: 300
+  texts:
+  - '&2&l[&2Mod&2&l]&2 '
+  - '&f&l[&2Mod&2&l]&2 '
+  - '&2&l[&fM&2od&2&l]&2 '
+  - '&2&l[&2M&fo&2d&2&l]&2 '
+  - '&2&l[&2Mo&fd&2&l]&2 '
+  - '&2&l[&2Mod&f&l]&2 '
+  - '&2&l[&2Mod&2&l]&2 '
+Ajudante:
+  change-interval: 300
+  texts:
+  - '&e&l[&eAjudante&e&l]&e '
+  - '&f&l[&eAjudante&e&l]&e '
+  - '&e&l[&fA&ejudante&e&l]&e '
+  - '&e&l[&eA&fj&eudante&e&l]&e '
+  - '&e&l[&eAj&fu&edante&e&l]&e '
+  - '&e&l[&eAju&fd&eante&e&l]&e '
+  - '&e&l[&eAjud&fa&ente&e&l]&e '
+  - '&e&l[&eAjuda&fn&ete&e&l]&e '
+  - '&e&l[&eAjudan&ft&ee&e&l]&e '
+  - '&e&l[&eAjudant&fe&e&e&l]&e '
+  - '&e&l[&eAjudante&f&l]&e '
+  - '&e&l[&eAjudante&e&l]&e '
+Investidor:
+   change-interval: 300
+   texts:
+   - '&9&l&9&lINVEST&f '
+   - '&f&l&9&lINVEST&f '
+   - '&9&l&f&lI&9&lNVEST&f '
+   - '&9&l&9&lI&f&lN&9&lVEST&f '
+   - '&9&l&9&lIN&f&lV&9&lEST&f '
+   - '&9&l&9&lINV&f&lE&9&lST&f '
+   - '&9&l&9&lINVE&f&lS&9&lT&f '
+   - '&9&l&9&lINVES&f&lT&f '
+   - '&9&l&9&lINVEST&f '
+youtuber:
+  change-interval: 700
+  texts: null
+Staffs:
+  change-interval: 300
+  texts:
+  - '&9&lStaff'
+  - '&f&lS&9&ltaff'
+  - '&9&lS&f&lt&9&laff'
+  - '&9&lSt&f&la&9&lff'
+  - '&9&lSta&f&lf&9&lf'
+  - '&9&lStaf&f&lf&9&l'
+  - '&9&lStaff'
+  - '&9&lStaff'
+silex:
+  change-interval: 600
+  texts:
+  - '&6&lSÍ&a&lL&b&lE&9&lX'
+  - '&e&lS&a&lÍ&b&lL&9&lE&d&lX'
+  - '&a&lS&b&lÍ&9&lL&d&lE&c&lX'
+  - '&b&lS&9&lÍ&d&lL&c&lE&6&lX'
+  - '&9&lS&d&lÍ&c&lL&6&lE&e&lX'
+title_scoreboards:
+  change-interval: 600
+  texts:
+  - '&c&lFULLPVP&8&l│'
+  - '&c&lFULLPV&8&l│'
+  - '&c&lFULLP&8&l│'
+  - '&c&lFULL&8&l│'
+  - '&c&lFUL&8&l│'
+  - '&c&lFU&8&l│'
+  - '&c&lF&8&l│'
+  - '&8&l│'
+  - '&8&l│'
+  - '&9&lS&8&l│'
+  - '&9&lSÍ&8&l│'
+  - '&9&lSÍL&8&l│'
+  - '&9&lSÍLE&8&l│'
+  - '&9&lSÍLEX&8&l│'
+  - '&9&lSÍLEX&f&lM&8&l│'
+  - '&9&lSÍLEX&f&lMC&8&l│'
+  - '&9&lSÍLEX&f&lMC&8&l│'
+  - '&9&lSÍLEX&f&lM&8&l│'
+  - '&9&lSÍLEX&8&l│'
+  - '&9&lSÍLE&8&l│'
+  - '&9&lSÍL&8&l│'
+  - '&9&lSÍ&8&l│'
+  - '&9&lS&8&l│'
+  - '&8&l│'
+  - '&8&l│'
+  - '&c&lF&8&l│'
+  - '&c&lFU&8&l│'
+  - '&c&lFUL&8&l│'
+  - '&c&lFULL&8&l│'
+  - '&c&lFULLP&8&l│'
+  - '&c&lFULLPV&8&l│'
+  - '&c&lFULLPVP&8&l│'

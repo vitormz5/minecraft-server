@@ -1,0 +1,894 @@
+dScript: {}
+a_saves:
+  version: '2'
+Entities:
+  C7: {}
+  AA: {}
+  AB: {}
+  7A: {}
+  '47': {}
+  '51': {}
+  5F: {}
+  4A: {}
+  E6: {}
+  '57': {}
+  8F: {}
+  '89': {}
+  2F: {}
+  CD: {}
+  '22': {}
+  D4: {}
+  5C: {}
+  '00': {}
+  BE: {}
+  BF: {}
+  4E: {}
+  '69': {}
+  '97': {}
+  D9: {}
+  D2: {}
+  '25': {}
+  '50': {}
+  '43': {}
+  E7: {}
+  '39': {}
+  7D: {}
+  F1: {}
+  2B: {}
+  EE: {}
+  '85': {}
+  '54': {}
+  '06': {}
+  '88': {}
+  '16': {}
+  '37': {}
+  '60': {}
+  F3: {}
+  '83': {}
+  '07': {}
+  D8: {}
+  0F: {}
+  FE: {}
+  '05': {}
+  F8: {}
+  '78': {}
+  '40': {}
+  '48': {}
+  1A: {}
+  8D: {}
+  '70': {}
+  7B: {}
+  '17': {}
+  DC: {}
+  0C: {}
+  D0: {}
+  '90': {}
+  6A: {}
+  8A: {}
+  B5: {}
+  C6: {}
+  3C: {}
+  '03': {}
+  '31': {}
+  3D: {}
+  C1: {}
+  B6: {}
+  DA: {}
+  CB: {}
+  A7: {}
+  F0: {}
+  3A: {}
+  FD: {}
+  '91': {}
+  '87': {}
+  4D: {}
+  CF: {}
+  3B: {}
+  '10': {}
+  A9: {}
+  '79': {}
+  '46': {}
+  EA: {}
+  '04': {}
+  '12': {}
+  1C: {}
+  F5: {}
+  '55': {}
+  '29': {}
+  2A: {}
+  F2: {}
+  F6: {}
+  '53': {}
+  '98': {}
+  '62': {}
+  FF: {}
+  '86': {}
+  '01': {}
+  A1: {}
+  '42': {}
+  7F: {}
+  2C: {}
+  2E: {}
+  '63': {}
+  D3: {}
+  '49': {}
+  ED: {}
+  C8: {}
+  0B: {}
+  EF: {}
+  9C: {}
+  4F: {}
+  CC: {}
+  '44': {}
+  6B: {}
+  '34': {}
+  '33': {}
+  BA: {}
+  '59': {}
+  7C: {}
+  FA: {}
+  0E: {}
+  DE: {}
+  1E: {}
+  '30': {}
+  '11': {}
+  '74': {}
+  EB: {}
+  5E: {}
+  FC: {}
+  BC: {}
+  E2: {}
+  C2: {}
+  '18': {}
+  '56': {}
+  '24': {}
+  E4: {}
+  4B: {}
+  '61': {}
+  '84': {}
+  '71': {}
+  B2: {}
+  A8: {}
+  D1: {}
+  '82': {}
+  5D: {}
+  '80': {}
+  '81': {}
+  9F: {}
+  8C: {}
+  6C: {}
+  '32': {}
+  E8: {}
+  9A: {}
+  '66': {}
+  A5: {}
+  '58': {}
+  BD: {}
+  FB: {}
+  '27': {}
+  E3: {}
+  F4: {}
+  A0: {}
+  '28': {}
+  E0: {}
+  AE: {}
+  B8: {}
+  '19': {}
+  8B: {}
+  3E: {}
+  5B: {}
+  A2: {}
+  C3: {}
+  1B: {}
+  '75': {}
+  '02': {}
+  A4: {}
+  BB: {}
+  F7: {}
+  C4: {}
+  '08': {}
+  C0: {}
+  '65': {}
+  D7: {}
+  '93': {}
+  '68': {}
+  6F: {}
+  AD: {}
+  0A: {}
+  '64': {}
+  E5: {}
+  4C: {}
+  DB: {}
+  '35': {}
+  '95': {}
+  AC: {}
+  2D: {}
+  '73': {}
+  B9: {}
+  C5: {}
+  E1: {}
+  E9: {}
+  AF: {}
+  1F: {}
+  '13': {}
+  B7: {}
+  '67': {}
+  '92': {}
+  6E: {}
+  '20': {}
+  CE: {}
+  CA: {}
+  DD: {}
+  '45': {}
+  6D: {}
+  D5: {}
+  '94': {}
+  DF: {}
+  B1: {}
+  5A: {}
+  '15': {}
+  D6: {}
+  1D: {}
+  '21': {}
+  7E: {}
+  EC: {}
+  8E: {}
+  B0: {}
+  F9: {}
+  9B: {}
+  B3: {}
+  '14': {}
+  '23': {}
+  '36': {}
+  '99': {}
+  0D: {}
+  3F: {}
+  '72': {}
+  '96': {}
+  '76': {}
+  9E: {}
+  '09': {}
+  '41': {}
+  '52': {}
+  '77': {}
+  '38': {}
+  C9: {}
+  B4: {}
+  '26': {}
+  A3: {}
+  9D: {}
+  A6: {}
+NPCs: {}
+Players:
+  F4:
+    F4E9B8C013A03D718167854EAF2C386E:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    F4274B13F001423E92206D660DBCD9E7:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  8F:
+    8F7B9A7C6F43410682B729BC04308953:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+    8FE030EC5ADA373794B3BF1B6B4604CF:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  F7:
+    F73F641977D04BDABFE433A2CA96010A:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+    F7D5071702934044A4D17EF62782D8E7:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  F5:
+    F5D3B47F8D4443B4998981575091356C:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  1D:
+    1D5AE929B3773CABBCC53559945113D7:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    1D70A0FB9B7F46B889864473E33173E9:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  EE:
+    EE8E8668E16C40AE950EB221D6DF941E:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+  B5:
+    B50469B206534DA6B960CCA60944500A:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '95':
+    9566642C081D4B06A54F34C9F975E309:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '19':
+    196BBB5D2A6F35478F54CCCAC23EC96F:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  5A:
+    5A46978D1D8A30A59F2088970BEAFD27:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    5A5A232447993BA6A0149584FC383061:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '38':
+    38FA134E11D844A591F3DCA7D147BA37:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    381440DF40343623AD261DD7847D9489:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  6A:
+    6AB6D2A04A703EB58A5BE31FC06E8B8D:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  D9:
+    D9C7EE259C7331E6A6D0979F77859E65:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+    D988324F1883464F83968DA75075CA81:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  CF:
+    CF28ADA0A3623BAFA7410A987BE52103:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  ED:
+    EDAF38C077854CB08FDE1827DE8C0D54:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  0D:
+    0DD289EC31214FEFB3317C069D6D2187:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  F9:
+    F943E2F3A3C24FCDAA6748DB8FB56DB5:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  4F:
+    4FD2A5B91F7332729A25BE11DE61BCA8:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  6C:
+    6C80E63325604B81B0B48C9B7FEEC351:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    6CCA1A24E859485B9D6A9CF913CDE0D2:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    6C4A268B0F764ABE8B5814693D7B1F16:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  9D:
+    9D8D3BBA3519320588C0A46A670DD90A:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '59':
+    594C26D94AD440EEBC7059C924AF4269:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '89':
+    894FEEBFC4AF350FA4A02483C540DDCB:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  A8:
+    A87250FD0C2F3BDE9A39C539E1B92B70:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    A84F8B308492407E8C45505B43F60ADA:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '56':
+    569E8B6DA38F4B9FB14A422BC5BA8F5D:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  '58':
+    58B615AE848543CCBAA3305B0BDE44E9:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    5813E492E11A4B50AE09B1D42A84AFB3:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  E2:
+    E27815A545804B058F65B94BDF6329E7:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  AD:
+    AD89BBC09D4F43DD838B316CE3AFAF91:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  B9:
+    B9D589654B8C46598258EF36748621C8:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+    B9375A65FAA23E6BA5771373549E7055:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  EA:
+    EAC47AEF317E420C9EB44D33CB37702A:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    EA186D6162883743BC1D603938AE418D:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '52':
+    52CA8C8478C13653966AB10E621CAC9C:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    5250CD284FD330259D949A6321AA0E12:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '64':
+    64A750A851334EE2B05B1E3CEE264EDF:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  B8:
+    B827F46F9F513EFBA2300588F5A41B92:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '66':
+    669823F790964F4CBCF8FDC260E6A8F7:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '91':
+    9186BAF00DD644CAB0048A998BDF02D3:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    91560878E387477C980CE19AEF03BE69:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  C4:
+    C465C317877439549F0A98FB14C6EA57:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  B2:
+    B28954457DA73D84BE389D7C65B62F35:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+    B2A70B446B0C46EAAA48AA824E7C00D9:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '69':
+    69F799949D8432D1A51641C005B8DB1A:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '01':
+    01DD361BE9373E3F899ED93AB3993753:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '05':
+    05FB0E1F62BC31D9A9422F5EF8AF6173:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '79':
+    791354C2055A4B798CC68F577965B096:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '75':
+    758192245D4B46B58C83B68E66375619:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  C7:
+    C722FFB02F2E40589B1A43FAE5889DA6:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    C70A8F7E1BF43AA0A1F8FB9EC84FB436:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  3C:
+    3C07BAE8BF044F0C95FA0DCA26D2B5ED:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  1F:
+    1FF2621F9A9C345D8DCABB9D8830A25F:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    1FFCBE695F164C11838046A879377A91:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    1F6A3F4CE2883773A9E9C57414E38A86:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  E9:
+    E9125E6ECA3E3F1FA5EE98A1D28BB3FD:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '00':
+    0020A04BFFA345918B71490D7DC2822E:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    0000000000000000000901F31528B312:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    0000000000000000000901F71A6C5811:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+    0000000000000000000901FF903B8F68:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '06':
+    06E648B68745444F972BF9787D75973B:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    0654DC86E76E4505A407FCDD005D1DDA:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  F0:
+    F06A262C29DB41589628AFE92D9E017D:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '53':
+    53EBE3AF29283C108982626CAEE32D75:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    53B614E91DD23ABC8AC0B6F83FCEC5F3:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  F1:
+    F143B37F76593FB5878D0BD792AF0C9D:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    F1BC6C94EDBC32F6940F86C0BEB2C096:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    F18CF36BD1AE4AA2AF78F5D675FD7DA2:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  F6:
+    F668EB5EBD8E34339CB054B86C6FE58D:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '39':
+    39F6F77B41F04355B973884F292DC1D8:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  D0:
+    D068E6389FC84221AC85DACE51600660:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+    D030105114273405AD0385A0688B9D09:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  E4:
+    E427DAB7303E3073BB3F1F7DC76CEDEF:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '73':
+    73C096C9D7FB408C858C9129B0D600A8:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    737F83E46AF84CC5AAFFFF908E1845D6:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    732BDAB239A2454F9F4199A0799A28AC:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '04':
+    047C5C11701342FD98ADFC278B1ABB87:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  D7:
+    D72F1CE41C503493957B29136AE12EF6:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  A5:
+    A5AF17DAE66E48E59B5FEFA5CCBA8320:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+  '20':
+    206D0C9727FB45A48D852CB5FB02FBA0:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '28':
+    28E8D1D66B7D4EB8AD42F6B5700E0DD5:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  7A:
+    7A9A0B9C3BD64022B7F66B7FD852D113:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '22':
+    2235321DA092405483EE3BD79F5A4C22:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  8E:
+    8EA60AB20E8B462C993F660F06F64999:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  BB:
+    BB10BB3F677F3514AD033A19D30CFAFB:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  BA:
+    BAB02D7C115B3363AD76218CC0ABEEAB:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '80':
+    8038EE2292B34352B84FABE189B3B906:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    8075454197F7498C9A30F1E52BD66D22:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  B6:
+    B65A90A749DE36648F76847EC7755E8A:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  FD:
+    FD4AD17DC6EF4467AFEB3870DB705B86:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  E6:
+    E636F5B0CD534842BCDF33AC6622131E:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+    E66B495AECB13D0B8E1C33104A83E5C8:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '42':
+    423C6ABC2EC3435E8C373835B9F5CBE6:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    425AF0FBB11C3430AA9CCE63F0C9CDFD:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    42E63B0A369A4656819DD716EC01FB27:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '92':
+    92855844EFB04242BF8B2083FE7F270A:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    926F071C45583D1CA7B52BE47495BA93:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  1C:
+    1C7181E7A8BB36E2BA5300309423F486:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    1C4D46703CCB47A7910122018421F0D0:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  7E:
+    7EC52195D2314A24A5CB3EC370B0E6CD:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  E0:
+    E03D0E7BEF664A98925A52C1D152FC73:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  5C:
+    5C2959AA761743C38E360C44D7F4E439:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    5CE6135CB3A1300C9E9719173303702E:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  D3:
+    D35754BB307742A486D264BDE5936E5D:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    D38B25FADCF040F9AB0AC155D6D4D90C:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '85':
+    85EB7C51B4CE40CBA511C0AB651786BB:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    85AA88B060BD33FBAE7235B5A34F676E:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  7C:
+    7C324C4265B54065A019B9AFC9714AC1:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    7CC6F85C85D54243A305F04C6F29AD5D:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '13':
+    13446B38208C3937BA0EDB33FAB2965A:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+  BE:
+    BEC52659E3E14A78AF60A69533122CD5:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  D1:
+    D153DC6B8AF6395DA0C51057A3C38573:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  A3:
+    A38931B0421631DFAF3223F6F751CDAC:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  6F:
+    6F0A52FB53314344ADC31DB9172FC91C:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    6F257BF9A5B94D388B6BB3FB32E962F4:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  A4:
+    A46836A1223A34C6880058D55641E0D5:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    A468DDDE47033DB4A3744167946A9050:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  8B:
+    8B41F1A3C593391B9883D210A1E0CA85:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '63':
+    63C2E44610A647D0B030613C1DF2E65C:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  0A:
+    0A9FF0139E1446E5A66B8909329EAD9B:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '49':
+    49FB51D2572630C48778E3FCA604444A:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '47':
+    475087606AE943B99CDE1762D92243A4:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+    478EF816CDC43E189BA59812AA88DE15:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+  '27':
+    27E068BFB64341ACADB3DC6270087C70:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '96':
+    96B67B53C9624480BDBD53651401A625:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  F3:
+    F36F4314D2283B54994CBF073297E29C:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '55':
+    55489309170546DCB74FB31D6D096542:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    55C9CCE0CD554DE2A164AA39CE16B750:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+  '30':
+    3041440E585A3AB1B3A7DA63861213D8:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  EB:
+    EBBCD88019E938B3963C87D76CB64C35:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  C6:
+    C6B0A3B7143632489D5EA46B089615A9:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  3F:
+    3F0E7434D5FA4EBCA214D4F7B70988B5:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  0B:
+    0BDC256F4B0D4C6799476CE793D73D7B:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+        FALOU_COM_NPC_22: 'true'
+  2F:
+    2F8E4826F5953F7D81EB6833DD7E3B1C:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  '02':
+    02EE46273FA53D02A5FA36EEEC99C91E:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+    0222BB6ACB5C3311852019C0E30A9360:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  CD:
+    CDE20D1DC2403B75BC3935A44510B94C:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  C9:
+    C90CA838796F43578F6A323246E1F56B:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  3D:
+    3DF00A82CC4033798ADD584DC8E82C64:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  9E:
+    9EB86434E39A318B998614360223576E:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  B3:
+    B39C991ADA55439FB267EDE3D3BAC82F:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+    B347B9052E54441490E93AEEAA85F2D8:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  '71':
+    718C2F3848D64D2BBD839EA0EFA63992:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '12':
+    1286A225E91F4855B2528104CC02623F:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  5D:
+    5D2AB9A1ED6A41ABB17164A54BF665D2:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  F2:
+    F21E8A589C8045548CBAE02DF386D96C:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  F8:
+    F8D9F881F8713049AFFAE7405B4D4606:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  B4:
+    B426197CA87335FFAF42C4B046365292:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+        FALOU_COM_NPC_18: 'true'
+  E5:
+    E560B5BA1F2C36F3AF7298A36379938B:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  7D:
+    7DC64E6F13113681A6717B7A5921FCDB:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '57':
+    5717F61E27F34F9CBCB04C47AA694604:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  '11':
+    1117FD13456F4291BEDA090B41EAC331:
+      Flags:
+        FALOU_COM_NPC_18: 'true'
+  EC:
+    ECE3963ED9E840FE9E2067FF3C83C99F:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  5B:
+    5B23DE71C5763DE69208420DE0B0CFDF:
+      Flags:
+        FALOU_COM_NPC_22: 'true'
+  B1:
+    B117D246CDFB351CAC4F6F8B9FE476FD:
+      Flags:
+        FALOU_COM_NPC_22: 'true'

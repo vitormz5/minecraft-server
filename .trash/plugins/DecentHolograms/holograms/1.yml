@@ -1,0 +1,24 @@
+location: world:0.517:112.000:-10.700
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f&lRANKUP &6&lMINER'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: Olá &6%player_displayname%&f, seja bem-vindo ao nosso
+    height: 0.3
+  - content: mais novo &6&lRANKUP!
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&fCompre &6&lVIP &fe &6&lOURO&f acessando o nosso site:'
+    height: 0.3
+  - content: '&e&nloja.hyramx.net'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,145 @@
+head: '621668ef7cb79dd9c22ce3d1f3f4cb6e2559893b6df4a469514e667c16aa4'
+egg: 'MONSTER_EGG:90'
+
+item:
+  material: 'MOB_SPAWNER'
+  name: '&2Spawner de Porco'
+  lore:
+    - ''
+    - '&f Tipo: &7Porco'
+    - '&f Stack: &7{stack}'
+    - ''
+    - '&aColoque este spawner no chão'
+    - '&apara começar a gerar porcos.'
+
+name: '&7Spawner de Porco'
+entity-name: 'Porco'
+permission: ''
+permission-kill: ''
+entity: 'PIG'
+health: 1.0
+speed: 5
+silk-touch: false
+above: false
+distance: 2
+generate-online: true
+custom-entity:
+  enabled: false
+  entity: 'Boxer.mpet'
+
+stack-spawners:
+  max: 0
+  default-limit: 0
+  radius: 5
+
+stack-mobs:
+  enabled: true
+  name: '&7{amount}x &e{mob}'
+  max: 100000000000000
+  no-ai: true
+  slow: true
+  radius: 5
+  shift-unit: true
+  no-shift-unit: false
+  shift-reward: false
+  no-shift-reward: false
+  mob-natural-damage: false
+  mob-attack: false
+  creeper-explode: false
+  rewards: [ '' ]
+
+break:
+  chance: 0.0001
+  prices:
+    price1:
+      provider: 'money'
+      amount: 1000.0
+
+glass:
+  enabled: true
+  material: 'STAINED_GLASS'
+  data: 0
+  off-set: -1.2
+  animation-enabled: true
+  animation-speed: 3
+
+particle:
+  type: ''
+  red: 0.2
+  green: 0.2
+  blue: 0.2
+
+hologram:
+  enabled: true
+  off-set: 2.25
+  lines:
+  - '&2Spawner de Porco'
+  - '&fDono: &7{owner}'
+  - '&fStack: &7x{amount}'
+  - '&fStatus: &r{status}'
+
+upgrades:
+  drops:
+    prices-per-level:
+      price1:
+        provider: 'money'
+        amount: 1.0
+    max: 1
+    default: 1
+    add-per-level: 1
+  speed:
+    prices-per-level:
+      price1:
+        provider: 'money'
+        amount: 1.0
+    max: 0
+    default: 0
+    add-per-level: 1
+
+mcmmo:
+  swords: 1
+  axes: 1
+  unarmed: 1
+
+drop:
+  storage: true
+  published-drop: false
+  collect: false
+  sell: true
+  sell-button: 'LEFT'
+  collect-button: ''
+  collect-permission: 'coletar.desativado'
+  sell-permission: ''
+  types:
+    carne:
+      drop:
+        material: '319:0'
+      name: '&dCarne de Porco'
+      icon:
+        material: '319:0'
+        name: '&dCarne de Porco'
+        lore:
+          - ''
+          - ' &fDrops: &a{drops_stored}'
+          - ' &fTokens total: &5❖&d{yrankup}'
+          - ' &fCoins total: &2$&a{money}'
+          - ''
+          - '&aClique com o botão esquerdo para'
+          - '&avender os seus drops armazenados.'
+      currencies:
+        preco1:
+          provider: 'money'
+          amount: 528.0
+        preco2:
+          provider: 'yrankup'
+          amount: 2.0
+
+  command:
+    enabled: false
+    price: 0.0
+    use-amount: true
+    multiply-price: true
+    inv-bypass: true
+    collect-chat-bypass: true
+    amount-format: true
+    commands: [ '' ]

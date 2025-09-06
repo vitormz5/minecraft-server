@@ -1,0 +1,30 @@
+Recompensas:
+   1:
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 388
+         Data: 0
+         Glow: true
+         Name: '&aMoney'
+         Lore: 
+         - '&7Mate jogador e ganhe 1k'
+      Item: #se o ( Command -> Use ) tiver true, isso não vai funcionar
+         CustomSkull: false
+         URL: ''
+         ID: 1
+         Data: 0
+         Glow: true
+         Name: '&8Pedra'
+         Amount: 64
+         Lore:
+         - ''
+         - '&aTu ganhou uma pedra.'
+         - ''
+         Enchants: #se não desejar, deixe assim:
+         - ''
+      Kills: 1
+      Command:
+         Use: true
+         List: #se o ( Use ) tiver false, isso não funcionar.
+         - 'money add {player} 1000'

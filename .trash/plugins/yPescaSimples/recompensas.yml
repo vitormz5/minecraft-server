@@ -1,0 +1,41 @@
+Recompensas:
+   Recompensa1:
+      Command:
+         Use: true
+         List:
+         - 'giveitemcomando {player} cash1 1 1'
+   Recompensa2:
+      Command:
+         Use: true
+         List:
+         - 'crates give item {player} miner 3'
+   Recompensa3:
+      Command:
+         Use: true
+         List:
+         - 'crates give item {player} farm 3'
+   Recompensa4:
+      Command:
+         Use: true
+         List:
+         - 'spawners givelimite {player} 25'
+   Recompensa5:
+      Command:
+         Use: true
+         List:
+         - 'giveitemcomando {player} cash5p 1 1'
+   Recompensa6:
+      Command:
+         Use: true
+         List:
+         - 'crates give item {player} miner 10'
+   Recompensa7:
+      Command:
+         Use: true
+         List:
+         - 'crates give item {player} farm 5'
+   Recompensa8:
+      Command:
+         Use: true
+         List:
+         - 'spawners givelimite {player} 50'

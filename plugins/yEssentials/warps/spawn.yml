@@ -1,0 +1,9 @@
+Name: spawn
+Permission: yessentials.warp.spawn
+Chat: §aVocê foi teleportado para a warp spawn
+Title: §aVocê foi teleportado
+Actionbar: §aVocê foi teleportado
+Location: Spawn;616.3700988134358;24.5;632.5280155895705;183.0362;-2.096185
+Sound: NONE
+Particula: NONE
+Tempo: 0

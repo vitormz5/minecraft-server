@@ -1,0 +1,71 @@
+enabled: false
+
+scoreboards:
+  score1:
+    # Vai sempre pegar a de maior prioridade
+    priority: 1
+    # Utilize ALL para todos
+    world: 'ALL'
+    permission: ''
+    title: '&9&lFULL PVP'
+    lines:
+      - ''
+      - '&7[&9%ykillrank_tag%/09&7] &f%yessentials_custom_nick%'
+      - '&7[%ykillrank_progressbar%&7][&9%ykillrank_nexttag%&7]'
+      - ''
+      - '&f&lP&frata: &a$ %yeconomy_money%'
+      - '&f&lC&fobre: &6✺ %yplantacoes_moedas%'
+      - '&f&lO&furo: &e✪ %yeconomias_yeconomias-ouro_amount%'
+      - ''
+      - '&fClan: %yclans_formatted_tag%'
+      - '&8• &fKDR: &a%deluxecombat_ranking_kd%'
+      - '&8• &fAbates: &a%deluxecombat_ranking_kills%'
+      - '&8• &fMortes: &a%deluxecombat_ranking_deaths%'
+      - '&8• &fPontos: &a%deluxecombat_ranking_points%'
+      - ''
+      - '&ewww.silexmc.store'
+  score2:
+    # Vai sempre pegar a de maior prioridade
+    priority: 2
+    # Utilize ALL para todos
+    world: 'Terrenos'
+    permission: ''
+    title: '&9&lFULL PVP'
+    lines:
+      - ''
+      - '&7[&9%ykillrank_tag%/09&7] &f%yessentials_custom_nick%'
+      - '&7[%ykillrank_progressbar%&7][&9%ykillrank_nexttag%&7]'
+      - ''
+      - '&f&lP&frata: &a$ %yeconomy_money%'
+      - '&f&lC&fobre: &6✺ %yplantacoes_moedas%'
+      - '&f&lO&furo: &e✪ %yeconomias_yeconomias-ouro_amount%'
+      - ''
+      - '&9&lTerreno &f&l↴'
+      - '&8• &fHora: &7%tempopvp_time_24h%'
+      - '&8• &fPvP: %tempopvp_pvp_color%'
+      - '&8• &fPeríodo: &7%tempopvp_period_pt%'
+      - ''
+      - '&ewww.silexmc.store'
+  score3:
+    # Vai sempre pegar a de maior prioridade
+    priority: 3
+    # Utilize ALL para todos
+    world: 'world'
+    permission: ''
+    title: '&9&lFULL PVP'
+    lines:
+      - ''
+      - '&7[&9%ykillrank_tag%/09&7] &f%yessentials_custom_nick%'
+      - '&7[%ykillrank_progressbar%&7][&9%ykillrank_nexttag%&7]'
+      - ''
+      - '&f&lP&frata: &a$ %yeconomy_money%'
+      - '&f&lC&fobre: &6✺ %yplantacoes_moedas%'
+      - '&f&lO&furo: &e✪ %yeconomias_yeconomias-ouro_amount%'
+      - '&f&lC&frédito: &d%nameless_store_credits%'
+      - ''
+      - '&9&lTerreno &f&l↴'
+      - '&8• &fHora: &7%tempopvp_time_24h%'
+      - '&8• &fPvP: %tempopvp_pvp_color%'
+      - '&8• &fPeríodo: &7%tempopvp_period_pt%'
+      - ''
+      - '&ewww.silexmc.store'

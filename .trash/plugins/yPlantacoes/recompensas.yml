@@ -1,0 +1,41 @@
+Recompensas:
+  1keyfarm:
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: ''
+      Actionbar: ''
+      Chat: ''
+    Command:
+      Use: true
+      List:
+        - 'crate give item {player} farm 1'
+
+  3keyfarm:
+    Item:
+      CustomSkull: false
+      URL: ''
+      ID: 1
+      Data: 0
+      Name: ''
+      Amount: 1
+      Lore: []
+      Enchants:
+        - ''
+    Mensagens:
+      Title: ''
+      Actionbar: ''
+      Chat: ''
+    Command:
+      Use: true
+      List:
+        - 'crate give item {player} farm 3'
+            

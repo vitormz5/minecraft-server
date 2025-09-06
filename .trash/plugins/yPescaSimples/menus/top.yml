@@ -1,0 +1,21 @@
+Nome: '&8Pesca » Ranking'
+Tamanho: 36
+Slots: [10, 11, 12, 13, 14, 15, 16]
+BackSlot: 30
+
+Item:
+   Name: '&8#{pos} &7- &e{player}'
+   Lore:
+   - ''
+   - '&fPescados: &6{pescados}'
+   - '&fPosição: &6{pos}'
+   - ''
+
+Item p:
+   Slot: 32
+   Name: '&8#{pos} &7- &aVocê &7({player})'
+   Lore:
+   - ''
+   - '&fPescados: &6{pescados}'
+   - '&fPosição: &6{pos}'
+   - ''

@@ -1,0 +1,41 @@
+boosters:
+   BoosterBlocos25:
+      # Duração do booster em segundos
+      time: 1800
+      bonus: 0.0
+      bonus-block: 25.0
+      item:
+         material: EXP_BOTTLE
+         glow: true
+         name: '&e&lBOOSTER DE BLOCOS'
+         lore: [ '&7Utilize este item para ganhar', '&7um &7bônus em &6&LBLOCOS &7na sua', '&7área de mineração.', '', '&6&l│ &fTempo: &6{time}', '&6&l│ &fBônus: &6{bonus-block}&f%', ]
+   BoosterCoins25:
+      # Duração do booster em segundos
+      time: 1800
+      bonus: 25.0
+      bonus-block: 0.0
+      item:
+         material: EXP_BOTTLE
+         glow: true
+         name: '&a&lBOOSTER DE COINS'
+         lore: [ '&7Utilize este item para ganhar', '&7um &7bônus em &2&lCOINS &7na sua', '&7área de mineração.', '', '&2&l│ &fTempo: &2{time}', '&2&l│ &fBônus: &2{bonus}&f%' ]
+   BoosterSupremo75:
+      # Duração do booster em segundos
+      time: 1800
+      bonus: 75.0
+      bonus-block: 75.0
+      item:
+         material: EXP_BOTTLE
+         glow: true
+         name: '&c&lBOOSTER SUPREMO'
+         lore: [ '&7Utilize este item para ganhar', '&7um &7bônus em &2&lCOINS &7e &6&lBLOCOS', '&7na sua área de mineração.', '', '&4&l│ &fTempo: &c{time}', '&4&l│ &fBônus de coins: &c{bonus}&f%', '&4&l│ &fBônus de blocos: &c{bonus-block}&f%' ]
+   BoosterALL50:
+      # Duração do booster em segundos
+      time: 1800
+      bonus: 50.0
+      bonus-block: 50.0
+      item:
+         material: EXP_BOTTLE
+         glow: true
+         name: '&c&lBOOSTER SUPREMO'
+         lore: [ '&7Utilize este item para ganhar', '&7um &7bônus em &2&lCOINS &7e &6&lBLOCOS', '&7na sua área de mineração.', '', '&4&l│ &fTempo: &c{time}', '&4&l│ &fBônus de coins: &c{bonus}&f%', '&4&l│ &fBônus de blocos: &c{bonus-block}&f%' ]

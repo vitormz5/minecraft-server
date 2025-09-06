@@ -1,0 +1,143 @@
+mobs:
+  ZOMBIE1:
+    entity: ZOMBIE
+    name: §2§lZOMBIE
+    life: 100.0
+    delay-to-respawn: 60
+    drop-value: 15.0
+    effects:
+    - INCREASE_DAMAGE:4-970299
+    - DAMAGE_RESISTANCE:1-970299
+    - SPEED:1-970299
+    armor:
+      LEATHER_HELMET:
+        color: 86:147:245
+        enchants:
+        - PROTECTION_ENVIRONMENTAL:1
+        - DURABILITY:1
+      LEATHER_CHESTPLATE:
+        color: 86:147:245
+        enchants:
+        - PROTECTION_ENVIRONMENTAL:1
+        - DURABILITY:1
+      LEATHER_LEGGINGS:
+        color: 86:147:245
+        enchants:
+        - PROTECTION_ENVIRONMENTAL:1
+        - DURABILITY:1
+      LEATHER_BOOTS:
+        color: 86:147:245
+        enchants:
+        - PROTECTION_ENVIRONMENTAL:1
+        - DURABILITY:1
+    spawns:
+    - caverna@-39.0@220.0@1.0@0.0@0.0
+    - caverna@-29.0@196.0@-49.0@0.0@0.0
+    - caverna@-32.0@196.0@-51.0@0.0@0.0
+    - caverna@-33.0@196.0@-48.0@0.0@0.0
+    - caverna@-36.0@196.0@-50.0@0.0@0.0
+    - caverna@-37.0@196.0@-46.0@0.0@0.0
+    - caverna@-42.0@196.0@-43.0@0.0@0.0
+    - caverna@-43.0@196.0@-40.0@0.0@0.0
+    - caverna@-45.0@196.0@-36.0@0.0@0.0
+    - caverna@-45.0@195.0@-32.0@0.0@0.0
+    - caverna@-44.0@195.0@-27.0@0.0@0.0
+    - caverna@-39.0@193.0@-24.0@0.0@0.0
+    - caverna@-36.0@192.0@-19.0@0.0@0.0
+    - caverna@-36.0@191.0@-14.0@0.0@0.0
+    - caverna@-37.0@191.0@-11.0@0.0@0.0
+    - caverna@-38.0@191.0@-8.0@0.0@0.0
+    - caverna@-42.0@190.0@-7.0@0.0@0.0
+    - caverna@-46.0@190.0@-8.0@0.0@0.0
+    - caverna@-50.0@190.0@-10.0@0.0@0.0
+    - caverna@-54.0@190.0@-11.0@0.0@0.0
+    - caverna@-58.0@190.0@-12.0@0.0@0.0
+    - caverna@-61.0@190.0@-15.0@0.0@0.0
+    - caverna@-63.0@191.0@-18.0@0.0@0.0
+    - caverna@-63.0@191.0@-22.0@0.0@0.0
+    - caverna@-65.0@191.0@-28.0@0.0@0.0
+    - caverna@-66.0@190.0@-33.0@0.0@0.0
+    - caverna@-68.0@190.0@-38.0@0.0@0.0
+    - caverna@-68.0@190.0@-43.0@0.0@0.0
+    - caverna@-66.0@191.0@-49.0@0.0@0.0
+    - caverna@-63.0@191.0@-50.0@0.0@0.0
+    - caverna@-61.0@191.0@-52.0@0.0@0.0
+    - caverna@-57.0@191.0@-53.0@0.0@0.0
+    - caverna@-54.0@191.0@-54.0@0.0@0.0
+    - caverna@-50.0@192.0@-54.0@0.0@0.0
+    - caverna@-47.0@193.0@-54.0@0.0@0.0
+    - caverna@-24.0@196.0@-47.0@0.0@0.0
+    - caverna@-22.0@196.0@-50.0@0.0@0.0
+    - caverna@-24.0@195.0@-53.0@0.0@0.0
+    - caverna@-27.0@195.0@-56.0@0.0@0.0
+    - caverna@-29.0@196.0@-60.0@0.0@0.0
+    - caverna@-24.0@195.0@-60.0@0.0@0.0
+    - caverna@-23.0@195.0@-56.0@0.0@0.0
+    - caverna@-20.0@195.0@-59.0@0.0@0.0
+    - caverna@-17.0@195.0@-58.0@0.0@0.0
+    - caverna@-15.0@196.0@-56.0@0.0@0.0
+    - caverna@-11.0@196.0@-58.0@0.0@0.0
+    - caverna@-9.0@196.0@-58.0@0.0@0.0
+    - caverna@-6.0@196.0@-58.0@0.0@0.0
+    - caverna@-5.0@196.0@-62.0@0.0@0.0
+    - caverna@-6.0@195.0@-65.0@0.0@0.0
+    - caverna@-4.0@195.0@-69.0@0.0@0.0
+    - caverna@-4.0@195.0@-72.0@0.0@0.0
+    - caverna@-4.0@195.0@-76.0@0.0@0.0
+    - caverna@-6.0@194.0@-79.0@0.0@0.0
+    - caverna@-8.0@194.0@-82.0@0.0@0.0
+    - caverna@-11.0@194.0@-84.0@0.0@0.0
+    - caverna@-14.0@194.0@-86.0@0.0@0.0
+    - caverna@-17.0@195.0@-87.0@0.0@0.0
+    - caverna@-21.0@195.0@-87.0@0.0@0.0
+    - caverna@-25.0@195.0@-85.0@0.0@0.0
+    - caverna@-30.0@194.0@-82.0@0.0@0.0
+    - caverna@-33.0@194.0@-80.0@0.0@0.0
+    - caverna@-38.0@195.0@-77.0@0.0@0.0
+    - caverna@-41.0@195.0@-74.0@0.0@0.0
+    - caverna@-43.0@195.0@-69.0@0.0@0.0
+    - caverna@-46.0@195.0@-67.0@0.0@0.0
+    - caverna@-48.0@195.0@-62.0@0.0@0.0
+    - caverna@-49.0@193.0@-57.0@0.0@0.0
+    - caverna@-45.0@194.0@-52.0@0.0@0.0
+    - caverna@-41.0@196.0@-50.0@0.0@0.0
+    - caverna@-35.0@196.0@-50.0@0.0@0.0
+    - caverna@-32.0@196.0@-48.0@0.0@0.0
+    - caverna@-29.0@196.0@-51.0@0.0@0.0
+    - caverna@-24.0@195.0@-53.0@0.0@0.0
+    - caverna@-19.0@196.0@-51.0@0.0@0.0
+    - caverna@4.0@189.0@-41.0@0.0@0.0
+    - caverna@9.0@187.0@-37.0@0.0@0.0
+  SKELETON1:
+    entity: SKELETON
+    name: §f§lSKELETON
+    life: 200.0
+    delay-to-respawn: 60
+    drop-value: 15.0
+    effects:
+    - INCREASE_DAMAGE:4-970299
+    - DAMAGE_RESISTANCE:1-970299
+    - SPEED:1-970299
+    armor:
+      LEATHER_HELMET:
+        color: 86:147:245
+        enchants:
+        - PROTECTION_ENVIRONMENTAL:1
+        - DURABILITY:1
+      LEATHER_CHESTPLATE:
+        color: 86:147:245
+        enchants:
+        - PROTECTION_ENVIRONMENTAL:1
+        - DURABILITY:1
+      LEATHER_LEGGINGS:
+        color: 86:147:245
+        enchants:
+        - PROTECTION_ENVIRONMENTAL:1
+        - DURABILITY:1
+      LEATHER_BOOTS:
+        color: 86:147:245
+        enchants:
+        - PROTECTION_ENVIRONMENTAL:1
+        - DURABILITY:1
+    spawns:
+    - caverna@-41.0@221.0@-1.0@0.0@0.0

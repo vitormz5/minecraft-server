@@ -1,0 +1,56 @@
+
+# name of enchantment
+name: 'Destruidor'
+# default level of enchantment
+default-level: 0
+# max level of enchantment
+max-level: 500
+# default price of enchantment
+default-price: 700
+# price per level (default_price + user_level * price_per_level)
+price-per-level: 1500
+# slot of item in inventory
+slot: 12
+# chance of enchantment (user_level * chance_per_level)
+chance-per-level: 1
+
+# items
+items:
+  # icon when player can upgrade
+  upgrade:
+    skull:
+      enabled: false
+      url: ''
+    material: 'HOPPER'
+    data: 0
+    name: '&e{enchantment_name} &7[&f{user_enchantment_level}&7]'
+    lore:
+      - '&7Nível máximo: &f{enchantment_max_level}'
+      - '&7Preço para o próximo nível: &f{user_enchantment_price}'
+      - ''
+      - '&eClique para upar sua picareta!'
+
+  # icon when user does not have gems
+  blocked-upgrade:
+    skull:
+      enabled: false
+      url: ''
+    material: 'HOPPER'
+    data: 0
+    name: '&e{enchantment_name} &7[&f{user_enchantment_level}&7]'
+    lore:
+      - '&7Nível máximo: &f{enchantment_max_level}'
+      - '&7Preço para o próximo nível: &f{user_enchantment_price}'
+      - ''
+      - '&cVocê não tem gemas suficientes para upar.'
+
+  # icon when user has reached the max level of this upgrade
+  max-upgrade:
+    skull:
+      enabled: false
+      url: ''
+    material: 'HOPPER'
+    data: 0
+    name: '&e{enchantment_name} &cMáximo'
+    lore:
+      - '&cVocê chegou ao nível máximo!'

@@ -1,0 +1,20 @@
+# Providers disponíveis:
+#
+#   AtlasEconomiaSecundaria, AtlasMinas, AtlasMinasV2,
+#   JH_Shop, LegendaryEconomy, NextCash, PlayerPoints,
+#   StormEconomiaSecundaria, StormMinas, TGCash,
+#   yAlmas, yPoints, yRankup, Vault
+
+economies:
+  money:
+    provider: 'Money'
+    display: 'Dinheiro'
+    abbreviated: 'coins'
+    allow-offline: false
+    permission: ''
+  tokens:
+    provider: 'yRankup'
+    display: 'Tokens'
+    abbreviated: 'Tokens'
+    allow-offline: false
+    permission: ''

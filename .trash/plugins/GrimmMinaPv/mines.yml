@@ -1,0 +1,477 @@
+mines:
+  coal:
+    schematic: 'coal.schematic'
+    icon:
+      skull:
+        enabled: true
+        url: 'https://textures.minecraft.net/texture/7095de908b23a6fc04129a2ec952dfface5cee992473eaac853b7ca97b35a6'
+      id-data: ''
+      name: '&8&lMINERADORA DE CARVAO'
+      lore:
+        - '&7Coloque sua mineradora em sua plot'
+        - '&7e começe a minerar nela para ganhar'
+        - '&7muitos recompensas valiosas!'
+        - '&f'
+        - '&aColoque-a em sua plot.'
+
+    composition:
+      coalblock:
+        id: 173
+        data: 0
+        coins: 500
+        gems: 2
+      coalore:
+        id: 16
+        data: 0
+        coins: 150
+        gems: 1
+
+    rewards:
+      1:
+        chance: 0.03
+        messages:
+          action-bar: ''
+          title: '&b&lLIMITE!'
+          subtitle: '&f+ &b5 Limites!'
+        commands:
+          - 'spawners givelimite {player} 5'
+      2:
+        chance: 0.09
+        messages:
+          action-bar: ''
+          title: '&e&lKEY MINER!'
+          subtitle: '&f+ &e4 Key Miner!'
+        commands:
+          - 'crates give direto {player} miner 4'
+      3:
+        chance: 0.02
+        messages:
+          action-bar: ''
+          title: '&8&lKEY PERDIDA!'
+          subtitle: '&f+ &82 Key Perdida!'
+        commands:
+          - 'crates give direto {player} perdida 2'
+      4:
+        chance: 0.04
+        messages:
+          action-bar: ''
+          title: '&b&lKEY LIMITE!'
+          subtitle: '&f+ &23 Key Limite!'
+        commands:
+          - 'crates give direto {player} limite 3'
+      5:
+        chance: 0.01
+        messages:
+          action-bar: ''
+          title: '&9&lCRISTAIS!'
+          subtitle: '&f+ &9150 Cristais!'
+        commands:
+          - 'giveitemcomando {player} mineradora1 1 1'
+  lapis:
+    schematic: 'lapis.schematic'
+    icon:
+      skull:
+        enabled: true
+        url: 'https://textures.minecraft.net/texture/7095de908b23a6fc04129a2ec952dfface5cee992473eaac853b7ca97b35a6'
+      id-data: ''
+      name: '&9&lMINERADORA DE LAPIS-LAZULI'
+      lore:
+        - '&7Coloque sua mineradora em sua plot'
+        - '&7e começe a minerar nela para ganhar'
+        - '&7muitos recompensas valiosas!'
+        - '&f'
+        - '&aColoque-a em sua plot.'
+
+    composition:
+      lapisblock:
+        id: 22
+        data: 0
+        coins: 750
+        gems: 2
+      lapisore:
+        id: 21
+        data: 0
+        coins: 300
+        gems: 1
+
+    rewards:
+      1:
+        chance: 0.03
+        messages:
+          action-bar: ''
+          title: '&b&lLIMITE!'
+          subtitle: '&f+ &b10 Limites!'
+        commands:
+          - 'spawners givelimite {player} 10'
+      2:
+        chance: 0.09
+        messages:
+          action-bar: ''
+          title: '&e&lKEY MINER!'
+          subtitle: '&f+ &e8 Key Miner!'
+        commands:
+          - 'crates give direto {player} miner 8'
+      3:
+        chance: 0.02
+        messages:
+          action-bar: ''
+          title: '&8&lKEY PERDIDA!'
+          subtitle: '&f+ &85 Key Perdida!'
+        commands:
+          - 'crates give direto {player} perdida 5'
+      4:
+        chance: 0.04
+        messages:
+          action-bar: ''
+          title: '&b&lKEY LIMITE!'
+          subtitle: '&f+ &28 Key Limite!'
+        commands:
+          - 'crates give direto {player} limite 8'
+      5:
+        chance: 0.05
+        messages:
+          action-bar: ''
+          title: '&9&lCRISTAIS!'
+          subtitle: '&f+ &9250 Cristais!'
+        commands:
+          - 'giveitemcomando {player} mineradora2 1 1'
+  iron:
+    schematic: 'iron.schematic'
+    icon:
+      skull:
+        enabled: true
+        url: 'https://textures.minecraft.net/texture/7095de908b23a6fc04129a2ec952dfface5cee992473eaac853b7ca97b35a6'
+      id-data: ''
+      name: '&7&lMINERADORA DE FERRO'
+      lore:
+        - '&7Coloque sua mineradora em sua plot'
+        - '&7e começe a minerar nela para ganhar'
+        - '&7muitos recompensas valiosas!'
+        - '&f'
+        - '&aColoque-a em sua plot.'
+
+    composition:
+      ironblock:
+        id: 42
+        data: 0
+        coins: 850
+        gems: 2
+      ironore:
+        id: 15
+        data: 0
+        coins: 450
+        gems: 1
+
+    rewards:
+      1:
+        chance: 0.03
+        messages:
+          action-bar: ''
+          title: '&b&lLIMITE!'
+          subtitle: '&f+ &b25 Limites!'
+        commands:
+          - 'spawners givelimite {player} 25'
+      2:
+        chance: 0.09
+        messages:
+          action-bar: ''
+          title: '&e&lKEY MINER!'
+          subtitle: '&f+ &e12 Key Miner!'
+        commands:
+          - 'crates give direto {player} miner 12'
+      3:
+        chance: 0.02
+        messages:
+          action-bar: ''
+          title: '&8&lKEY PERDIDA!'
+          subtitle: '&f+ &85 Key Perdida!'
+        commands:
+          - 'crates give direto {player} perdida 5'
+      4:
+        chance: 0.04
+        messages:
+          action-bar: ''
+          title: '&b&lKEY LIMITE!'
+          subtitle: '&f+ &212 Key Limite!'
+        commands:
+          - 'crates give direto {player} limite 12'
+      5:
+        chance: 0.05
+        messages:
+          action-bar: ''
+          title: '&9&lCRISTAIS!'
+          subtitle: '&f+ &9350 Cristais!'
+        commands:
+          - 'giveitemcomando {player} mineradora3 1 1'
+  gold:
+    schematic: 'gold.schematic'
+    icon:
+      skull:
+        enabled: true
+        url: 'https://textures.minecraft.net/texture/fbc8f2f5f32c1673ec276cf3de6ed53a5a88b951d609c3bcc49ae8fa98168'
+      id-data: ''
+      name: '&6&lMINERADORA DE OURO'
+      lore:
+        - '&7Coloque sua mineradora em sua plot'
+        - '&7e começe a minerar nela para ganhar'
+        - '&7muitos recompensas valiosas!'
+        - '&f'
+        - '&aColoque-a em sua plot.'
+
+    composition:
+      goldblock:
+        id: 41
+        data: 0
+        coins: 1000
+        gems: 2
+      goldore:
+        id: 14
+        data: 0
+        coins: 570
+        gems: 1
+
+    rewards:
+      1:
+        chance: 0.03
+        messages:
+          action-bar: ''
+          title: '&b&lLIMITE!'
+          subtitle: '&f+ &b75 Limites!'
+        commands:
+          - 'spawners givelimite {player} 75'
+      2:
+        chance: 0.09
+        messages:
+          action-bar: ''
+          title: '&e&lKEY MINER!'
+          subtitle: '&f+ &e16 Key Miner!'
+        commands:
+          - 'crates give direto {player} miner 16'
+      3:
+        chance: 0.02
+        messages:
+          action-bar: ''
+          title: '&8&lKEY PERDIDA!'
+          subtitle: '&f+ &87 Key Perdida!'
+        commands:
+          - 'crates give direto {player} perdida 7'
+      4:
+        chance: 0.04
+        messages:
+          action-bar: ''
+          title: '&b&lKEY LIMITE!'
+          subtitle: '&f+ &217 Key Limite!'
+        commands:
+          - 'crates give direto {player} limite 17'
+      5:
+        chance: 0.05
+        messages:
+          action-bar: ''
+          title: '&9&lCRISTAIS!'
+          subtitle: '&f+ &9450 Cristais!'
+        commands:
+          - 'giveitemcomando {player} mineradora4 1 1'
+  diamond:
+    schematic: 'diamond.schematic'
+    icon:
+      skull:
+        enabled: true
+        url: 'https://textures.minecraft.net/texture/7095de908b23a6fc04129a2ec952dfface5cee992473eaac853b7ca97b35a6'
+      id-data: ''
+      name: '&b&lMINERADORA DE DIAMANTE'
+      lore:
+        - '&7Coloque sua mineradora em sua plot'
+        - '&7e começe a minerar nela para ganhar'
+        - '&7muitos recompensas valiosas!'
+        - '&f'
+        - '&aColoque-a em sua plot.'
+
+    composition:
+      diamondblock:
+        id: 57
+        data: 0
+        coins: 1350
+        gems: 2
+      diamondore:
+        id: 56
+        data: 0
+        coins: 750
+        gems: 1
+
+    rewards:
+      1:
+        chance: 0.03
+        messages:
+          action-bar: ''
+          title: '&b&lLIMITE!'
+          subtitle: '&f+ &b95 Limites!'
+        commands:
+          - 'spawners givelimite {player} 95'
+      2:
+        chance: 0.09
+        messages:
+          action-bar: ''
+          title: '&e&lKEY MINER!'
+          subtitle: '&f+ &e32 Key Miner!'
+        commands:
+          - 'crates give direto {player} miner 32'
+      3:
+        chance: 0.02
+        messages:
+          action-bar: ''
+          title: '&8&lKEY PERDIDA!'
+          subtitle: '&f+ &810 Key Perdida!'
+        commands:
+          - 'crates give direto {player} perdida 10'
+      4:
+        chance: 0.04
+        messages:
+          action-bar: ''
+          title: '&b&lKEY LIMITE!'
+          subtitle: '&f+ &228 Key Limite!'
+        commands:
+          - 'crates give direto {player} limite 28'
+      5:
+        chance: 0.05
+        messages:
+          action-bar: ''
+          title: '&9&lCRISTAIS!'
+          subtitle: '&f+ &9550 Cristais!'
+        commands:
+          - 'giveitemcomando {player} mineradora5 1 1'
+  emerald:
+    schematic: 'emerald.schematic'
+    icon:
+      skull:
+        enabled: true
+        url: 'https://textures.minecraft.net/texture/7095de908b23a6fc04129a2ec952dfface5cee992473eaac853b7ca97b35a6'
+      id-data: ''
+      name: '&a&lMINERADORA DE ESMERALDA'
+      lore:
+        - '&7Coloque sua mineradora em sua plot'
+        - '&7e começe a minerar nela para ganhar'
+        - '&7muitos recompensas valiosas!'
+        - '&f'
+        - '&aColoque-a em sua plot.'
+
+    composition:
+      emeraldblock:
+        id: 133
+        data: 0
+        coins: 1750
+        gems: 2
+      emeraldore:
+        id: 129
+        data: 0
+        coins: 900
+        gems: 1
+
+    rewards:
+      1:
+        chance: 0.03
+        messages:
+          action-bar: ''
+          title: '&b&lLIMITE!'
+          subtitle: '&f+ &b125 Limites!'
+        commands:
+          - 'spawners givelimite {player} 125'
+      2:
+        chance: 0.09
+        messages:
+          action-bar: ''
+          title: '&e&lKEY MINER!'
+          subtitle: '&f+ &e64 Key Miner!'
+        commands:
+          - 'crates give direto {player} miner 64'
+      3:
+        chance: 0.02
+        messages:
+          action-bar: ''
+          title: '&8&lKEY PERDIDA!'
+          subtitle: '&f+ &812 Key Perdida!'
+        commands:
+          - 'crates give direto {player} perdida 12'
+      4:
+        chance: 0.04
+        messages:
+          action-bar: ''
+          title: '&b&lKEY LIMITE!'
+          subtitle: '&f+ &232 Key Limite!'
+        commands:
+          - 'crates give direto {player} limite 32'
+      5:
+        chance: 0.05
+        messages:
+          action-bar: ''
+          title: '&9&lCRISTAIS!'
+          subtitle: '&f+ &9750 Cristais!'
+        commands:
+          - 'giveitemcomando {player} mineradora6 1 1'
+  quartz:
+    schematic: 'quartz.schematic'
+    icon:
+      skull:
+        enabled: true
+        url: 'https://textures.minecraft.net/texture/7095de908b23a6fc04129a2ec952dfface5cee992473eaac853b7ca97b35a6'
+      id-data: ''
+      name: '&f&lMINERADORA DE QUARTZ'
+      lore:
+        - '&7Coloque sua mineradora em sua plot'
+        - '&7e começe a minerar nela para ganhar'
+        - '&7muitos recompensas valiosas!'
+        - '&f'
+        - '&aColoque-a em sua plot.'
+
+    composition:
+      qurtzblock:
+        id: 155
+        data: 0
+        coins: 2000
+        gems: 2
+      quartzore:
+        id: 153
+        data: 0
+        coins: 1300
+        gems: 1
+
+    rewards:
+      1:
+        chance: 0.15
+        messages:
+          action-bar: ''
+          title: '&b&lLIMITE!'
+          subtitle: '&f+ &b165 Limites!'
+        commands:
+          - 'spawners givelimite {player} 165'
+      2:
+        chance: 0.25
+        messages:
+          action-bar: ''
+          title: '&e&lKEY MINER!'
+          subtitle: '&f+ &e128 Key Miner!'
+        commands:
+          - 'crates give direto {player} miner 128'
+      3:
+        chance: 0.05
+        messages:
+          action-bar: ''
+          title: '&8&lKEY PERDIDA!'
+          subtitle: '&f+ &815 Key Perdida!'
+        commands:
+          - 'crates give direto {player} perdida 15'
+      4:
+        chance: 0.15
+        messages:
+          action-bar: ''
+          title: '&b&lKEY LIMITE!'
+          subtitle: '&f+ &248 Key Limite!'
+        commands:
+          - 'crates give direto {player} limite 48'
+      5:
+        chance: 0.10
+        messages:
+          action-bar: ''
+          title: '&9&lCRISTAIS!'
+          subtitle: '&f+ &91000 Cristais!'
+        commands:
+          - 'giveitemcomando {player} mineradora7 1 1'

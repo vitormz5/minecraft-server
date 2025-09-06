@@ -1,0 +1,44 @@
+Comando:
+  Mercador:
+    Comando: 'mercador'
+    Aliases: [ mercadores ]
+Formatacao: 'LETRA'
+Opcoes:
+  Maximo por compra: 64
+  Formatador:
+    Desconto: '{desconto}'
+Mensagens:
+  Permissao: '&4&lEPA! &cVocê não tem permissão para isto.'
+  Lista: '&cMercadores disponíveis: &7{lista}&c.'
+  Cancelou: '&4&lOPS! &cVocê cancelou a compra.'
+  Nao e numero: '&4&lOPS! &cO argumento não é um número.'
+  Maximo: '&4&lEPA! &cO valor máximo por compra é de {maximo}.'
+  Inv cheio: '&4&lEPA! &cSeu inventário não tem espaço suficiente.'
+  Nao possui: '&4&lOPS! &cVocê não possui &9{quantia} {tipo}&c.'
+  Cadastrado: '&cEste plugin &f{plugin}&c não está implementado no plugin de shop.'
+  Desabilitado: ''
+  Estoque: '&4&lOPS! &cEste item não possui esta quantia em estoque.'
+  Forcou: ''
+  ForcouSaida: ''
+  NaoChegou: '&cO minerador ainda não chegou da exploração.'
+  Ajuda: |
+    &bComandos disponíveis:
+    &b-> &3/mercador setmercador <mercador>
+    &b-> &3/mercador delmercador <mercador>
+    &b-> &3/mercador forcar <mercador> <duracao>
+    &b-> &3/mercador forcarsaida <mercador>
+    &b-> &3/mercador reload
+Formats:
+  - ''
+  - ''
+  - 'K'
+  - 'M'
+  - 'B'
+  - 'T'
+  - 'Q'
+  - 'QQ'
+  - 'S'
+  - 'SS'
+  - 'O'
+  - 'N'
+  - 'D'

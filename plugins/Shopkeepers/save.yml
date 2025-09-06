@@ -1,0 +1,555 @@
+'2':
+  uniqueId: 394ee634-b8f4-478b-b11c-d0848015054c
+  name: Ferramentas
+  world: Mundo_Oficial
+  x: 654
+  y: 112
+  z: -68
+  type: admin
+  object:
+    type: villager
+    uuid: 926875c7-07e8-4b5f-b207-4f339d2d7aeb
+    prof: BLACKSMITH
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_SPADE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aPá
+          enchants:
+            DIG_SPEED: 5
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aPicareta
+          enchants:
+            DIG_SPEED: 5
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_AXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMachado
+          enchants:
+            DIG_SPEED: 5
+            DAMAGE_ALL: 5
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HOE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aEnxada
+          enchants:
+            DIG_SPEED: 5
+    '4':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_SPADE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aPá
+          enchants:
+            DIG_SPEED: 5
+            DURABILITY: 3
+            LOOT_BONUS_BLOCKS: 3
+    '5':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aPicareta
+          enchants:
+            DIG_SPEED: 5
+            DURABILITY: 3
+            LOOT_BONUS_BLOCKS: 3
+    '6':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_AXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMachado
+          enchants:
+            DIG_SPEED: 5
+            DURABILITY: 3
+            LOOT_BONUS_BLOCKS: 3
+    '7':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 30
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HOE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aEnxada
+          enchants:
+            DIG_SPEED: 5
+            DURABILITY: 3
+            LOOT_BONUS_BLOCKS: 3
+'3':
+  uniqueId: efc1eb02-a0ce-470b-8f93-2105438c86c9
+  name: Armaduras
+  world: Mundo_Oficial
+  x: 665
+  y: 112
+  z: -68
+  type: admin
+  object:
+    type: villager
+    uuid: 18931c29-394a-4b3c-9c55-c6b2ec7453db
+    prof: FARMER
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aCapacete
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_CHESTPLATE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aPeitoral
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_LEGGINGS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aCalça
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 16
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_BOOTS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aBota
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+    '4':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aCapacete
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+            DURABILITY: 3
+    '5':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_CHESTPLATE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aPeitoral
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+            DURABILITY: 3
+    '6':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_LEGGINGS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aCalça
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+            DURABILITY: 3
+    '7':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DOUBLE_PLANT
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aMoeda
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_BOOTS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §eSky §8- §aBota
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+            DURABILITY: 3
+'4':
+  uniqueId: 84e4983b-1a12-4bb4-860e-c728c35a025d
+  name: Chaves
+  world: Mundo_Oficial
+  x: 676
+  y: 112
+  z: -68
+  type: admin
+  object:
+    type: villager
+    uuid: 24a914c2-5894-43a5-a777-4f4ec2170a3f
+    prof: FARMER
+  recipes: {}
+'5':
+  uniqueId: ed2e7493-0044-4c8e-b6a9-4a2aee24028f
+  name: ''
+  world: Spawn
+  x: -292
+  y: 80
+  z: -15538
+  type: admin
+  object:
+    type: villager
+    uuid: 28f97b92-c2ec-4650-acbc-66ea789df565
+    prof: FARMER
+  recipes: {}
+'6':
+  uniqueId: c90c1a9f-2266-4c41-be4e-35e70f7bdc77
+  name: ''
+  world: Spawn
+  x: -1772
+  y: 163
+  z: -15008
+  type: admin
+  object:
+    type: iron-golem
+    uuid: 118c9b97-a736-4394-967b-bba37055f127
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND
+        amount: 32
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DIG_SPEED: 5
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND
+        amount: 16
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DURABILITY: 3
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND
+        amount: 16
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            LOOT_BONUS_BLOCKS: 3
+'8':
+  uniqueId: 1dfb1d11-9584-43e3-bc30-053624c87098
+  name: ''
+  world: Spawn
+  x: -1758
+  y: 162
+  z: -15060
+  type: admin
+  object:
+    type: villager
+    uuid: 1c7039b4-1f8e-4486-ab5c-f55f3b1813fe
+    prof: LIBRARIAN
+  recipes: {}
+'9':
+  uniqueId: bfc8d257-783b-4d03-9dc6-366d68bbc1a3
+  name: ''
+  world: Spawn
+  x: -1758
+  y: 162
+  z: -15053
+  type: admin
+  object:
+    type: villager
+    uuid: e1c2e32a-8ffc-47ef-a28e-7d084cc42d98
+    prof: PRIEST
+  recipes: {}
+'10':
+  uniqueId: 0e056f28-8b09-49c4-a7f4-bccd2db73a3c
+  name: ''
+  world: Spawn
+  x: -1758
+  y: 162
+  z: -15046
+  type: admin
+  object:
+    type: villager
+    uuid: 809af469-43a6-4538-8378-066025e9fa1e
+    prof: FARMER
+  recipes: {}

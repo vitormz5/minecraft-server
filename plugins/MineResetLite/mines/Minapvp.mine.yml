@@ -1,0 +1,23 @@
+mine:
+  ==: com.koletar.jj.mineresetlite.Mine
+  resetDelay: 10
+  surface: ''
+  maxZ: -15097
+  maxY: 157
+  maxX: -1744
+  ignoreLadders: false
+  fillMode: false
+  world: Spawn
+  minY: 142
+  resetWarnings: []
+  minX: -1784
+  composition:
+    '73:0': 0.997
+    '56:0': 0.003
+  name: Minapvp
+  resetClock: 3
+  minZ: -15133
+  isSilent: true
+  tpY: -1
+  tpX: 0
+  tpZ: 0

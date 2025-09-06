@@ -1,0 +1,20 @@
+uuid: 38dedba7-d8a5-3686-9da5-7d5eda7e9a32
+timestamps:
+  login: 1494878034320
+  logout: 1494878422029
+ipAddress: 200.232.171.183
+lastlocation:
+  world: world
+  x: -35.823598700121416
+  y: 133.00133597911216
+  z: -1.8419735713186198
+  yaw: 222.78194
+  pitch: 8.09325
+money: '0.0'
+logoutlocation:
+  world: world
+  x: 53.58777571853747
+  y: 162.22985301145445
+  z: 170.39398658234762
+  yaw: 331.25735
+  pitch: 34.548607

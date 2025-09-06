@@ -1,0 +1,26 @@
+# 
+# Configurações v2    
+
+Nome: '&4Sua&2Escolha'
+Cor: '&a'
+Prefix: "\xbb"
+Site: '&7 ZoNA DE GUERRa '
+Pro: 150
+YT: 450
+Aviso: '&7[&cAVISO&7]'
+Dica: '&7[&aDICA&7]'
+Formulario: https://docs.google.com/forms/d/e/1FAIpQLSfn8tqqfalE7edXiFp-6IsoEWmhD_8pJPmiEnnHytFaoDYzvQ/viewform
+Dono do Servidor: JoaoKRl
+CombatLog: true
+Classe em Espera: "&7\xbb &cAguarde um pouco para usar o kit novamente!"
+Usar o Classe: "&7\xbb &aVoce ja pode usar o kit novamente!"
+Pegar o Classe: "&7\xbb &aVoce pegou o kit: &a"
+Mensagem1: '&cDa o cu pra min Gui vai ?'
+Mensagem2: '&7Edite pela config!'
+Mensagem3: '&bPlugin especial para guizin!'
+Mensagem4: '&dRaidz e Lindo <3'
+Mensagem5: '&1Muito sexo'
+MSG_Kick: '&6Voce foi kikado do servidor! <linha> &cRelogue!'
+MSG_Manutencao: '&7Estamos em &cMANUTENCAO! <linha>&5Ja voltamos!'
+MSG_Ban: '&7Voce foi &cBANIDO <linha2>&6Compre desban na loja! <linha>&9www.seusite.com.br'
+Motd: "&4Legal&2Kits &f\xbb &7Venha treinar seu pvp <linha>        &9Vagas Na Staff"

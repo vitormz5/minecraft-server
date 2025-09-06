@@ -1,0 +1,200 @@
+chat:
+  syntax: '&cUse: /{command} {syntax}'
+  target: '&cJogador {player} não encontrado.'
+  number: '&cO argumento não é um número.'
+  permission: '&cVocê não tem permissão para fazer isto.'
+  console: '&cApenas jogadores in-game podem realizar esta ação.'
+  cancelled: '&cVocê cancelou a ação.'
+  reload: '&aConfigurações recarregadas com sucesso.'
+  no-balance: '&cVocê não tem {provider_display} suficiente para isto.'
+  mine-exists: '&cEssa mina já existe.'
+  mine-found: |
+    &cEssa mina não existe.
+    &cDisponiveis: {minas}
+  mine-created: '&aMina &f{mina}&a criada com sucesso.'
+  mine-deleted: '&aMina &f{mina}&a deletada com sucesso.'
+  mine-admin-help: |
+    &cComandos disponíveis:
+    &c> /minaadmin criar <mina>
+    &c> /minaadmin editar <mina>
+    &c> /minaadmin resetar <mina>
+    &c> /minaadmin resetarpicareta <player>
+    &c> /minaadmin darnivel <player> <quantia>
+    &c> /minaadmin removernivel <player> <quantia>
+    &c> /minaadmin darenergia <player> <quantia>
+    &c> /minaadmin removerenergia <player> <quantia>
+    &c> /minaadmin lista
+    &c> /minaadmin setsaida
+    &c> /minaadmin reload
+  change-name: '&aVocê alterou o nome da arena mina &e{nome}&a.'
+  change-time: '&aVocê alterou o tempo de reset da mina para &e{tempo} segundos&a.'
+  change-percentage: '&aVocê alterou a porcentagem de reset da mina para &e{porcentagem}%&a.'
+  change-chance: '&aVocê alterou a chance para {chance}.'
+  change-price: '&aVocê alterou o preço para {preco}.'
+  change-xp: '&aVocê alterou o xp para {xp}.'
+  change-mcmmo: '&aVocê alterou o xp do mcMMO para {xp}.'
+  change-priority: '&aVocê alterou a prioridade para {prioridade}.'
+  change-order: '&aVocê alterou a ordem para {ordem}.'
+  change-level: '&aVocê alterou o nível para {nivel}.'
+  change-permission: '&aVocê alterou a permissao para {permissao}.'
+  change-server: '&aVocê alterou o servidor para {server}.'
+  change-icon: '&aÍcone alterado com sucesso.'
+  item-no: '&cO item não pode ser nulo.'
+  local-set: '&aLocal definido com sucesso.'
+  local-deleted: '&aLocal deletado com sucesso.'
+  local-not-set: '&cO local não foi definido ainda.'
+  teleported: '&aTeleportado para a mina com sucesso.'
+  pos1-set: '&aPosição 1 da mina &f{mina}&a setada.'
+  pos2-set: '&aPosição 2 da mina &f{mina}&a setada.'
+  chance: '&cA chance não pode ser maior que 100 nem menor que 0.'
+  block: '&cVocê deve inserir um bloco.'
+  block-already: '&cEsta mina já possui este bloco.'
+  block-add: '&aBloco adicionado com sucesso.'
+  invalid-percentage: '&cA porcentagem deve ser maior que 0% e menor que 100%.'
+  reward-added: '&aRecompensa adicionada com sucesso.'
+  none: '&cNenhuma mina foi encontrada disponível para você.'
+  spawn: '&cO spawn da mina &f{mina}&c não foi setado.'
+  exit: '&cA saída das minas não foi setada.'
+  exit-set: '&aA saída das minas foi setada com sucesso.'
+  slot-empty: '&cO slot {slot} deve estar vazio para poder receber a picareta.'
+  inv-full: '&cSeu inventário está cheio!'
+  not-in: '&cVocê não está em uma mina.'
+  command: '&cVocê não pode usar este comando na mina. Utilize /mina para sair dela.'
+  evolved: '&6&lMINA! &fO encantamento &6{encantamento} &ffoi evoluido para o nível &6{nivel}&f.'
+  mine-permission: '&cVocê não tem permissão para ir até a mina {mina}.'
+  mine-level: '&cSua picareta não tem nível suficiente para ir até a mina {mina}.'
+  exceeds: '&cEstes níveis excedem o nível máximo do encantamento.'
+  has: '&cVocê não possui a quantia de {blocos} &cminerais.'
+  has-level: '&cVocê não possui a quantia de {nivel} &cníveis necessários.'
+  already-in: '&cVocê já está em uma mina. Utilize /mina para sair dela.'
+  blocks: '&e&lMINERAIS! &fO seu saldo é de &e{blocos} &fminerais.'
+  blocks-player: '&e&lMINERAIS! &fO jogador &e{player} &fpossui &e{blocos} &fminerais.'
+  blocks-added: '&e&lMINERAIS! &fVocê adicionou &e{blocos} &fminerais ao jogador &e{player}&f.'
+  blocks-removed: '&e&lMINERAIS! &fVocê removeu &e{blocos} &fminerais do jogador &e{player}&f.'
+  blocks-set: '&e&lMINERAIS! &fVocê setou &e{blocos} &fminerais para o jogador &e{player}&f.'
+  blocks-give: '&e&lMINERAIS! &fVocê deu &e{blocos} &fminerais para o jogador &e{player}&f.'
+  blocks-converted: '&e&lMINERAIS! &fVocê compactou todos seus minerais em 1.'
+  blocks-activated: '&e&lMINERAIS! &fVocê ativou &e{blocos} &fminerais.'
+  blocks-sent: '&e&lMINERAIS! &fVocê enviou &e{blocos} &fminerais para o jogador &e{player}&f.'
+  blocks-received: '&e&lMINERAIS! &fVocê recebeu &e{blocos} &fminerais do jogador &e{player}&f.'
+  yourself: '&cVocê não pode realizar esta ação à si mesmo.'
+  reset-mine: '&aVocê resetou a mina &f{mina}&a.'
+  reset-tool: '&aVocê resetou a picareta do jogador &f{player}&a.'
+  give-level: '&aVocê deu &f{nivel}&a níveis para o jogador &f{player}&a.'
+  removed-level: '&aVocê removeu &f{nivel}&a níveis do jogador &f{player}&a.'
+  give-energy: '&aVocê deu &f{energia}&a em energia para o jogador &f{player}&a.'
+  removed-energy: '&aVocê removeu &f{energia}&a de energia do jogador &f{player}&a.'
+  clear: '&cVocê deve esvaziar seu inventário.'
+  classe-bought: ''
+  classe-permission: '&cVocê não tem permissão para evoluir para este traje.'
+  classe-previous: '&cVocê deve possuir o traje anterior primeiro.'
+  classe-reset: '&aVocê resetou o traje do jogador &f{player}&a.'
+  classe-set: ''
+  classe-found: '&aEste traje não existe. Disponíveis: {classes}'
+  added-all: '&e&lMINERAIS! &fVocê adicionou &e{blocos} &fminerais para todos os jogadores online.'
+  give-all: '&e&lMINERAIS! &fO usuário &e{player} &fdeu &e{blocos} &fminerais para todos os jogadores online.'
+  bomb-shift: '&cVocê não pode usar shift no arsenal.'
+  bomb-numkeys: '&cVocê não pode usar as teclas numéricas no arsenal.'
+  bomb-creative: '&cVocê não pode usar clicar no arsenal estando no criativo.'
+  bomb-blocked: '&cVocê pode colocar apenas bombas no arsenal.'
+  cant-buy: '&cVocê não pode comprar esse encantamento.'
+  wait: '&aVocê será teletransportado em {quantia} segundos...'
+  desenchanted: '&aVocê desencantou {level} níveis do encantamento {enchant}&a.'
+  skin-found: '&cEsta skin não foi encontrada.'
+  skin-give: '&b&lSKIN! &fVocê deu uma skin para o jogador &b{player}&f.'
+  skin-has: '&b&lSKIN! &fVocê já possui esta skin ativada.'
+  skin-activated: '&b&lSKIN! &fVocê ativou uma skin com sucesso.'
+  skin-no-has: '&cA ferramenta não possui essa skin.'
+  skin-removed: '&b&lSKIN! &fVocê removeu a skin com sucesso.'
+  skin-has-player: '&b&lSKIN! &fO jogador já possui esta skin.'
+  digit-name: |
+
+    &aDigite o nome para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-time: |
+
+    &aDigite o tempo (em seg) para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-percentage: |
+
+    &aDigite a porcentagem para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-chance: |
+
+    &aDigite a chance para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-price: |
+
+    &aDigite o preço para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-xp: |
+
+    &aDigite o xp para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-mcmmo: |
+
+    &aDigite o xp do mcMMO para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-priority: |
+
+    &aDigite a prioridade para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-order: |
+
+    &aDigite a ordem para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-level: |
+
+    &aDigite o nivel para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-permission: |
+
+    &aDigite a permissão para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-server: |
+
+    &aDigite o servidor para qual deseja alterar.
+    &7Para cancelar digite &ncancelar&7.
+
+  digit-enchant: |
+
+    &aDigite a quantia de níveis que você quer adquirir.
+    &7Para cancelar digite &ncancelar&7.
+
+  blocks-help: |
+    &r
+    &e&lMINERAIS - AJUDA
+    &r
+    &e/minerais &8- &7Ver os seus minerais.
+    &e/minerais <player> &8- &7Ver os minerais de alguém.
+    &e/minerais enviar <player> <quantia> &8- &7Envia seus minerais para alguém.
+    &r
+  mine-help: |
+    &r
+    &6&lMINA - AJUDA
+    &r
+    &6/mina &8- &7Abre o menu principal.
+    &6/mina ir &8- &7Vai até a sua maior mina.
+    &6/mina ir <mina> &8- &7Vai até uma mina específica.
+    &6/mina sair &8- &7Sai da mina.
+    &6/mina lista &8- &7Abre o menu de minas.
+    &r
+  booster-give: '&aVocê deu &7{amount}x Booster(s)&a para o jogador &7{player}&a.'
+  booster-received: '&aVocê recebeu um booster de mineração no seu inventário.'
+  booster-list: |
+    &cBooster não encontrado.
+    &cBooster disponíveis: &f{list}
+  booster-finished: '&cO seu booster de mineração acabou.'
+  booster-already: '&cVocê já está utilizando um booster.'
+  booster-activated: '&aVocê ativou um booster de mineração com sucesso.'

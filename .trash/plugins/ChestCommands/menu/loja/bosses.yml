@@ -1,0 +1,120 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  name: 'Loja de Ouro - Bosses'
+
+  rows: 4
+  
+  type: CHEST
+
+  command: ''
+ 
+  open-action: ''
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+zumbi:
+  LEFT-CLICK-COMMAND: 'console: boss giveboss {player} zumbi 1'
+  RIGHT-CLICK-COMMAND: 'console: boss giveboss {player} zumbi 1'
+  KEEP-OPEN: true
+  NAME: '&2&lBOSS ZUMBI'
+  LORE:
+    - '&fHP: &4❤&c5K&f.'
+    - ''
+    - '&fPreço: &710K'
+  ID: 397
+  POINTS: 10000
+  SKULL-URL: 'http://textures.minecraft.net/texture/a43654d76a6f2cdbae898acd7ddcd01a7af9ee259d96edfb0ae2b9e8fe3e6c'  
+  DATA-VALUE: 3
+  SLOT: 10
+aranha:
+  LEFT-CLICK-COMMAND: 'console: boss giveboss {player} aranha 1'
+  RIGHT-CLICK-COMMAND: 'console: boss giveboss {player} aranha 1'
+  KEEP-OPEN: true
+  NAME: '&8&lBOSS ARANHA'
+  LORE:
+    - '&fHP: &4❤&c25K&f.'
+    - ''
+    - '&fPreço: &715K'
+  ID: 397
+  POINTS: 15000
+  SKULL-URL: 'http://textures.minecraft.net/texture/c87a96a8c23b83b32a73df051f6b84c2ef24d25ba4190dbe74f11138629b5aef'  
+  DATA-VALUE: 3
+  SLOT: 11  
+pigman:
+  LEFT-CLICK-COMMAND: 'console: boss giveboss {player} pigman 1'
+  RIGHT-CLICK-COMMAND: 'console: boss giveboss {player} pigman 1'
+  KEEP-OPEN: true
+  NAME: '&c&lBOSS PORCO-ZUMBI'
+  LORE:
+    - '&fHP: &4❤&c50K&f.'
+    - ''
+    - '&fPreço: &720K'
+  ID: 397
+  POINTS: 20000
+  SKULL-URL: 'http://textures.minecraft.net/texture/1ed80bf99dfb075192b02a5dd6bf91eddd4cb1f481892321211fe2142d9df22c'  
+  DATA-VALUE: 3
+  SLOT: 12
+blaze:
+  LEFT-CLICK-COMMAND: 'console: boss giveboss {player} blaze 1'
+  RIGHT-CLICK-COMMAND: 'console: boss giveboss {player} blaze 1'
+  KEEP-OPEN: true
+  NAME: '&6&lBOSS BLAZE'
+  LORE:
+    - '&fHP: &4❤&c80K&f.'
+    - ''
+    - '&fPreço: &730K'
+  ID: 397
+  POINTS: 30000
+  SKULL-URL: 'http://textures.minecraft.net/texture/b78ef2e4cf2c41a2d14bfde9caff10219f5b1bf5b35a49eb51c6467882cb5f0'  
+  DATA-VALUE: 3
+  SLOT: 13
+guardian:
+  LEFT-CLICK-COMMAND: 'console: boss giveboss {player} guardian 1'
+  RIGHT-CLICK-COMMAND: 'console: boss giveboss {player} guardian 1'
+  KEEP-OPEN: true
+  NAME: '&3&lBOSS GUARDIAN'
+  LORE:
+    - '&fHP: &4❤&c150K&f.'
+    - ''
+    - '&fPreço: &735K'
+  ID: 397
+  POINTS: 35000
+  SKULL-URL: 'http://textures.minecraft.net/texture/cc89dc504a5c6fce317347ffd484ecca22022e624c034eb9c82463e848a5a897'  
+  DATA-VALUE: 3
+  SLOT: 14
+coelho:
+  LEFT-CLICK-COMMAND: 'console: boss giveboss {player} coelho 1'
+  RIGHT-CLICK-COMMAND: 'console: boss giveboss {player} coelho 1'
+  KEEP-OPEN: true
+  NAME: '&3&lBOSS COELHO'
+  LORE:
+    - '&fHP: &4❤&c300K&f.'
+    - ''
+    - '&fPreço: &765K'
+  ID: 397
+  POINTS: 65000
+  SKULL-URL: 'http://textures.minecraft.net/texture/23389a3243a29dbf88990bd42c8945ec201f6981499e78e51d01572430e9398a'  
+  DATA-VALUE: 3
+  SLOT: 15
+shop:
+  LEFT-CLICK-COMMAND: 'open: shop.yml'
+  RIGHT-CLICK-COMMAND: 'open: shop.yml'
+  NAME: '&cVoltar'
+  LORE:
+    - '&7Clique para voltar para o menu anterior!'
+  ID: ARROW
+  SKULL-URL: 'http://textures.minecraft.net/texture/2eb4357edae429fbad95f32812625c6112cf17ad9646a6e8e7e03666eb954ac8'  
+  DATA-VALUE: 0
+  SLOT: 31

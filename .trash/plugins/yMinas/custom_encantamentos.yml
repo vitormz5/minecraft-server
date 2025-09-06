@@ -1,0 +1,170 @@
+# Você pode criar quantos quiser
+Encantamentos:
+  Chaveiro:
+    Displays: # Item que aparecerá no menu de evolução
+      Pode: # quando puder evoluir
+        CustomSkull: false
+        URL: ''
+        ID: 131
+        Data: 0
+        Name: '&e&lCHAVEIRO &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7encontre limites ao minerar.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ' &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode: # quando não puder evoluir
+        CustomSkull: false
+        URL: ''
+        ID: 131
+        Data: 0
+        Name: '&e&lCHAVEIRO &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7encontre limites ao minerar.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo: # quando já estiver no máximo
+        CustomSkull: false
+        URL: ''
+        ID: 131
+        Data: 0
+        Name: '&e&lCHAVEIRO &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7encontre limites ao minerar.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Chaveiro'
+    # Nível da picareta necessário para poder evoluir o encantamento
+    NivelPicareta: 0
+    Ordem: 5
+    MostrarMenu: true
+    PodeComprar: true
+    # chance,comando
+    Comandos:
+      - '0.0095,crate give direto {player} miner 1'
+    Mensagens:
+      Title: '&e&lKEY MINER <nl> &7Encontrada!' # deixe '' para não usar
+      Actionbar: '' # deixe '' para não usar
+      Chat: []
+    Nivel:
+      Padrao: 1.0
+      Maximo: 1000.0 # Use -1 para ser infinito
+      Porcentagem: 0.0095 # porcentagem adquirida por nível (ele acrescenta na chance do comando)
+    Preco:
+      Padrao: 500.0
+      PerLevel: 1000.0
+      Multiplicador: 1.00
+    Prices-Default:
+      price1:
+        provider: 'money'
+        price: 1.0
+    Prices-PerLevel:
+      price1:
+        provider: 'money'
+        price: 1.0
+    Prices-Desencantador:
+      price1:
+        provider: 'money'
+        price: 1.0
+      price2:
+        provider: 'yminas'
+        price: 1.0
+  Bencao:
+    Displays: # Item que aparecerá no menu de evolução
+      Pode: # quando puder evoluir
+        CustomSkull: false
+        URL: ''
+        ID: 371
+        Data: 0
+        Name: '&6&lBENÇAO &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7encontre limites ao minerar.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ' &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode: # quando não puder evoluir
+        CustomSkull: false
+        URL: ''
+        ID: 371
+        Data: 0
+        Name: '&6&lBENÇAO &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7encontre limites ao minerar.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo: # quando já estiver no máximo
+        CustomSkull: false
+        URL: ''
+        ID: 371
+        Data: 0
+        Name: '&6&lBENÇAO &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Este encantamento permite que você'
+          - '&7encontre limites ao minerar.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Benção'
+    # Nível da picareta necessário para poder evoluir o encantamento
+    NivelPicareta: 0
+    Ordem: 8
+    MostrarMenu: true
+    PodeComprar: true
+    # chance,comando
+    Comandos:
+      - '0.0095,spawners givelimite {player} 1'
+    Mensagens:
+      Title: '&b&lLIMITE <nl> &7Encontrada!' # deixe '' para não usar
+      Actionbar: '' # deixe '' para não usar
+      Chat: []
+    Nivel:
+      Padrao: 1.0
+      Maximo: 1000.0 # Use -1 para ser infinito
+      Porcentagem: 0.0095 # porcentagem adquirida por nível (ele acrescenta na chance do comando)
+    Preco:
+      Padrao: 500.0
+      PerLevel: 1000.0
+      Multiplicador: 1.00
+    Prices-Default:
+      price1:
+        provider: 'money'
+        price: 1.0
+    Prices-PerLevel:
+      price1:
+        provider: 'money'
+        price: 1.0
+    Prices-Desencantador:
+      price1:
+        provider: 'money'
+        price: 1.0
+      price2:
+        provider: 'yminas'
+        price: 1.0

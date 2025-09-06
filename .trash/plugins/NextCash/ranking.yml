@@ -1,0 +1,32 @@
+ranking:
+  update-delay: 5
+  limit: 14
+  model:
+    type: 'INVENTORY'
+    chat:
+      header:
+        - ''
+        - ' &6&lOURO TOP &8&l➡ &fJogadores com mais ouro'
+        - ''
+      body: ' &f$positionº &8- &6$prefix$player$suffix &7(&6✪ &f$amount&7)'
+      footer:
+        - ''
+        - ' &7Atualiza automaticamente.'
+        - ''
+    inventory:
+      title: 'Ranking - Ouro'
+      head-display-name: '&f$positionº &8- &e$prefix$player$suffix'
+      head-lore:
+        - ''
+        - ' &7Quantia: &7(&6✪ &f$amount&7)'
+        - ''
+  npc:
+    hologram:
+      lines:
+        - '&f$positionº'
+        - '&6$prefix$player$suffix'
+        - '&7(&6✪&f $amount&7)'
+      nobody:
+        - '&f$positionº'
+        - '&cNenhum jogador elegível'
+        - ''

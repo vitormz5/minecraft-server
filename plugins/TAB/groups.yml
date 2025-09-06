@@ -1,0 +1,112 @@
+4#Owner: null
+Player:
+  tabprefix: "&0&l[&7&lPlayer&0&l] &3"
+  tagprefix: "&2&lPlayer &3"
+example_group:
+  header:
+  - This is an example of per-group header/footer
+  footer:
+  - applied to a group
+_DEFAULT_:
+  tabprefix: "&7"
+  tagprefix: "%luckperms-prefix%"
+  customtabname: "%player%"
+  tabsuffix: " %yclans_clan_colortag%"
+  tagsuffix: " %yclans_clan_colortag%" 
+Founder:
+  tabprefix: "%animation:founder%"
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabsuffix: " %yclans_clan_colortag%"
+Master:
+  tabprefix: "%animation:master%"
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabsuffix: " %yclans_clan_colortag%"
+Diretor: 
+  tabprefix: '%animation:Diretor%'
+  tabsuffix: " %yclans_clan_colortag%"
+  tagsuffix: " %yclans_clan_colortag%" 
+Gerente:
+  tabprefix: "%animation:Gerente%"
+  tagsuffix: ''
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+Sub-Gerente:
+  tabprefix: "%animation:Sub-Gerente%"
+  tagsuffix: ''
+  tabsuffix: " &7[%yclans_clan_colortag%&7"
+Admin:
+  tabprefix: '%animation:Admin%'
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+  tagsuffix: " %yclans_clan_colortag%" 
+Mod:
+  tabprefix: "&2[Mod] "
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+Mod-gc:
+  tabprefix: "&5[Mod-Gc] "
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+Ajudante:
+  tabprefix: "&e[Ajudante] "
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+Aprendiz:
+  tabprefix: "%animation:Investidor%"
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+youtuber:
+  tagprefix: '&c[Youtuber] '
+  tagsuffix: ''
+  tabprefix: '&c[Youtuber] '
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+MiniYT:
+  tagprefix: '&d[MiniYT] &f'
+  tagsuffix: ''
+  tabprefix: '&d[MiniYT] &f'
+  tabsuffix: " %yclans_clan_colortag%"
+SíLEX:
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabprefix: '%animation:silex% &r'
+  tabsuffix: " %yclans_clan_colortag%"
+Premium:
+  tagprefix: '&2[Esmeralda] &2'
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabprefix: '&2[Esmeralda] &2'
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+MVP:
+  tagprefix: '&b[Diamante] &b'
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabprefix: '&b[Diamante] &b' 
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+VIP:
+  tagprefix: "&8[Ferro] &8"
+  tabprefix: '&8[Ferro] &8'
+  tabsuffix: " %yclans_clan_colortag%"
+  tagsuffix: " %yclans_clan_colortag%" 
+BETA:
+  tagprefix: "&dBETA &d"
+  tagsuffix: " %yclans_clan_colortag%" 
+  tabprefix: '&dBETA &d'
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+acesse-mpvp:
+  tagprefix: "&7[Membro] "
+  tagsuffix: ''
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+  tagsuffix: ''
+Beta:
+  tagprefix: '&9&lBeta&7 '
+  tagsuffix: ''
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+Fly:
+  tagprefix: '&f[&lFLY&f]&7 '
+  tagsuffix: ''
+  tabsuffix: " &7%yclans_clan_colortag%&7"
+  tagsuffix: ''
+Couro:
+  tagprefix: '&5[Couro]&7 '
+GGF:
+  tagprefix: '&f[GG] '
+per-world:
+  world1:
+    Owner:
+      tabprefix: '&0&l[&a&lOwner&0&l] &a'
+      tagprefix: '&2&lOwner &a'

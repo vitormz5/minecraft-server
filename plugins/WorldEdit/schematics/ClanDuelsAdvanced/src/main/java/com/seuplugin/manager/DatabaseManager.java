@@ -1,0 +1,1 @@
+// Estrutura pronta para futura implementação com MySQL ou SQLite.

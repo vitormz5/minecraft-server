@@ -1,0 +1,150 @@
+Encantamentos:
+  Chaveiro:
+    Ordem: 5
+    Display: 'Chaveiro'
+    Padrao: 1
+    Maximo: 50
+    BonusPorLevel: 0.01 # em porcentagem
+    ChancePorLevel: 0.01 # em porcentagem
+    Preco:
+      Padrao: 100.0
+      PerLevel: 140000.0.0
+    Prices-Default:
+      price1:
+        provider: 'money'
+        price: 1.0
+    Prices-PerLevel:
+      price1:
+        provider: 'money'
+        price: 1.0
+    # Aparecer no menu de evolução
+    MostrarMenu: true
+    # chance,comando
+    Comandos:
+      - '25.0,crate give item {player} farm 1'
+    Mensagens:
+      Title: '' # deixe '' para não usar
+      Actionbar: '' # deixe '' para não usar
+      Chat: []
+    Displays: # Item que aparecerá no menu de evolução
+      Pode: # quando puder evoluir
+        CustomSkull: false
+        URL: ''
+        ID: 131
+        Data: 0
+        Glow: false
+        Name: '&aChaveiro &l{atual} &7[{porcentagem}%]'
+        Lore:
+          - '&7Tenha a chance de conseguir'
+          - '&7chaves ao quebrar plantações.'
+          - ''
+          - ' &fNível: &7{atual}/{maximo}'
+          - ' &fCusto: &a&l✧&a{moedas} '
+          - ''
+          - '&aOpções de evolução:'
+          - '&8 ▶ &fEsquerdo: &7Evoluir 1x'
+          - '&8 ▶ &fDireto: &7Escolher quantia'
+          - '&8 ▶ &fBotão Q: &7Máximo possível'
+      NaoPode: # quando não puder evoluir
+        CustomSkull: false
+        URL: ''
+        ID: 131
+        Data: 0
+        Name: '&cChaveiro &l{atual} &7[{porcentagem}%]'
+        Lore:
+          - '&7Tenha a chance de conseguir'
+          - '&7chaves ao quebrar plantações.'
+          - ''
+          - ' &fNível: &7{atual}/{maximo}'
+          - ' &fCusto: &a&l✧&a{moedas} '
+          - ''
+          - '&cPlantas insuficientes.'
+      Maximo: # quando já estiver no máximo
+        CustomSkull: false
+        URL: ''
+        ID: 131
+        Data: 0
+        Name: '&8Chaveiro &l{atual} &7[{porcentagem}%]'
+        Lore:
+          - '&7Tenha a chance de conseguir'
+          - '&7chaves ao quebrar plantações.'
+          - ''
+          - ' &fNível: &7{atual}/{maximo}'
+          - ''
+          - '&8Nível máximo atingido.'
+          
+  LuckBlock:
+    Ordem: 6
+    Display: 'LuckBlock'
+    Padrao: 300
+    Maximo: 300
+    BonusPorLevel: 0.01 # em porcentagem
+    ChancePorLevel: 0.01 # em porcentagem
+    Preco:
+      Padrao: 100.0
+      PerLevel: 15000.0
+    Prices-Default:
+      price1:
+        provider: 'money'
+        price: 1.0
+    Prices-PerLevel:
+      price1:
+        provider: 'money'
+        price: 1.0
+    # Aparecer no menu de evolução
+    MostrarMenu: true
+    # chance,comando
+    Comandos:
+      - '1.0,luckyblock summon {player} normal'
+    Mensagens:
+      Title: '' # deixe '' para não usar
+      Actionbar: '' # deixe '' para não usar
+      Chat: []
+    Displays: # Item que aparecerá no menu de evolução
+      Pode: # quando puder evoluir
+        CustomSkull: true
+        URL: 'ac4970ea91ab06ece59d45fce7604d255431f2e03a737b226082c4cce1aca1c4'
+        ID: 131
+        Data: 0
+        Glow: false
+        Name: '&aLuckBlock &l{atual} &7[{porcentagem}%]'
+        Lore:
+          - '&7Tenha a chance de conseguir'
+          - '&7luckblocks ao colher.'
+          - ''
+          - ' &fNível: &7{atual}/{maximo}'
+          - ' &fCusto: &a&l✧&a{moedas} '
+          - ''
+          - '&aOpções de evolução:'
+          - '&8 ▶ &fEsquerdo: &7Evoluir 1x'
+          - '&8 ▶ &fDireto: &7Escolher quantia'
+          - '&8 ▶ &fBotão Q: &7Máximo possível'
+      NaoPode: # quando não puder evoluir
+        CustomSkull: true
+        URL: 'ac4970ea91ab06ece59d45fce7604d255431f2e03a737b226082c4cce1aca1c4'
+        ID: 131
+        Data: 0
+        Glow: false
+        Name: '&cLuckBlock &l{atual} &7[{porcentagem}%]'
+        Lore:
+          - '&7Tenha a chance de conseguir'
+          - '&7luckblocks ao colher.'
+          - ''
+          - ' &fNível: &7{atual}/{maximo}'
+          - ' &fCusto: &a&l✧&a{moedas} '
+          - ''
+          - '&cPlantas insuficientes.'
+      Maximo: # quando já estiver no máximo
+        CustomSkull: true
+        URL: 'ac4970ea91ab06ece59d45fce7604d255431f2e03a737b226082c4cce1aca1c4'
+        ID: 131
+        Data: 0
+        Glow: false
+        Name: '&8LuckBlock &l{atual} &7[{porcentagem}%]'
+        Lore:
+          - '&7Tenha a chance de conseguir'
+          - '&7luckblocks ao colher.'
+          - ''
+          - ' &fNível: &7{atual}/{maximo}'
+          - ''
+          - '&8Nível máximo atingido.'

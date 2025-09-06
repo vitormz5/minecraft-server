@@ -1,0 +1,16 @@
+Ativar: true
+Default: 100
+LimiteTotal: false
+Maximo: 0
+Item:
+  CustomSkull: false
+  URL: ''
+  ID: 390
+  Data: 0
+  Glow: true
+  Name: '&2&lLIMITE DE ARMAZEM'
+  Lore:
+    - '&7Utilize este limite para conseguir'
+    - '&7armazenar mais &2&lCACTOS &7na plot.'
+    - ''
+    - '&fQuantia: &2{quantia}'

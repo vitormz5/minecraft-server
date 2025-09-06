@@ -1,0 +1,213 @@
+Encantamentos:
+  DestruidorInvertido:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: 154
+        Data: 0
+        Name: '&4&lBAGGER 288 &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com este encantamento permite que'
+          - '&7você tenha a chance de quebrar a coluna'
+          - '&7inteira de blocos da mina.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ' &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: 154
+        Data: 0
+        Name: '&4&lBAGGER 288 &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com este encantamento permite que'
+          - '&7você tenha a chance de quebrar a coluna'
+          - '&7inteira de blocos da mina.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: 154
+        Data: 0
+        Name: '&4&lBAGGER 288 &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Com este encantamento permite que'
+          - '&7você tenha a chance de quebrar a coluna'
+          - '&7inteira de blocos da mina.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Bagger 288'
+    NivelPicareta: 0
+    Ordem: 12
+    MostrarMenu: true
+    PodeComprar: true
+    MostrarInfinito: false
+    Animacao: true
+    Nivel:
+      Padrao: 0.0
+      Maximo: 50000.0
+      Porcentagem: 0.00015
+    Preco:
+      Padrao: 8500.0
+      PerLevel: 12500.0
+      Multiplicador: 1.00
+    Mensagens:
+      Title: '&c&lENCANTAMENTO!<nl>&fO Bagger 288 foi ativado!'
+      Actionbar: ''
+      Chat: []
+  Linear:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: 369
+        Data: 0
+        Name: '&6&lESCAVADEIRA &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com este encantamento permite que'
+          - '&7você tenha a chance de escavar a mina.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ' &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: 'false'
+        ID: 369
+        Data: 0
+        Name: '&6&lESCAVADEIRA &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com este encantamento permite que'
+          - '&7você tenha a chance de escavar a mina.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: 369
+        Data: 0
+        Name: '&6&lESCAVADEIRA &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Com este encantamento permite que'
+          - '&7você tenha a chance de escavar a mina.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Escavadeira'
+    NivelPicareta: 0
+    Ordem: 12
+    MostrarMenu: true
+    PodeComprar: true
+    # Mostrar um ícone de infinito no lugar do nível
+    # do encantamento na lore
+    MostrarInfinito: false
+    Animacao: true
+    Nivel:
+      Padrao: 0.0
+      Maximo: 10000.0
+      Porcentagem: 0.00085
+    Preco:
+      Padrao: 6500.0
+      PerLevel: 9500.0
+      Multiplicador: 1.00
+    Mensagens:
+      Title: '&c&lENCANTAMENTO!<nl>&fA escavadeira foi ativada!'
+      Actionbar: ''
+      Chat: []
+  Esfera:
+    Displays:
+      Pode:
+        CustomSkull: false
+        URL: ''
+        ID: 385
+        Data: 0
+        Name: '&c&lMETEORO &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com este encantamento permite que'
+          - '&7você tenha a chance de sumonar um'
+          - '&7meteoro para quebrar a mina.'
+          - ''
+          - ' &fCusto: &e{blocos} Minerais'
+          - ' &fNível: &7{atual}&8/&7{maximo}'
+          - ' &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&a&l│ &fBotão esquerdo: &aUpar 1 nível'
+          - '&a&l│ &fBotão direito: &aescolher a quantia'
+          - '&a&l│ &fBotão Q: &aUpar o máximo possível'
+      NaoPode:
+        CustomSkull: false
+        URL: ''
+        ID: 385
+        Data: 0
+        Name: '&c&lMETEORO &8[&f{atual} &7➡ &f{proximo}&8]'
+        Lore:
+          - '&7Com este encantamento permite que'
+          - '&7você tenha a chance de sumonar um'
+          - '&7meteoro para quebrar a mina.'
+          - ''
+          - '&e&l│ &fCusto: &e{blocos} Minerais'
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê não tem blocos ou nível suficientes.'
+      Maximo:
+        CustomSkull: false
+        URL: ''
+        ID: 385
+        Data: 0
+        Name: '&c&lMETEORO &8[&f{atual} &7➡ &cMáximo&8]'
+        Lore:
+          - '&7Com este encantamento permite que'
+          - '&7você tenha a chance de sumonar um'
+          - '&7meteoro para quebrar a mina.'
+          - ''
+          - '&e&l│ &fNível: &7{atual}&8/&7{maximo}'
+          - '&e&l│ &fPorcentagem: &7{porcentagem}'
+          - ''
+          - '&cVocê já está no máximo.'
+    Nome: 'Meteoro'
+    NivelPicareta: 0
+    Ordem: 10
+    Raio: 5
+    MostrarMenu: true
+    PodeComprar: true
+    # Mostrar um ícone de infinito no lugar do nível
+    # do encantamento na lore
+    MostrarInfinito: false
+    Animacao: true
+    Nivel:
+      Padrao: 0.0
+      Maximo: 10000.0
+      Porcentagem: 0.00025
+    Preco:
+      Padrao: 6500.0
+      PerLevel: 9500.0
+      Multiplicador: 1.00
+    Mensagens:
+      Title: '&c&lENCANTAMENTO!<nl>&fO Meteoro foi ativada!'
+      Actionbar: ''
+      Chat: []

@@ -1,0 +1,43 @@
+Nome: '&8Plantação'
+Tamanho: 27
+Itens:
+  Encantamentos:
+    Slot: 11
+    CustomSkull: true
+    URL: 'b2f79016cad84d1ae21609c4813782598e387961be13c15682752f126dce7a'
+    ID: AIR
+    Data: 0
+    Name: '&aEncantamentos'
+    Lore:
+      - '&7Gerencie os encantamentos da'
+      - '&7sua enxada.'
+      - ''
+      - '&aClique para acessar.'
+  Top:
+    Slot: 12
+    CustomSkull: false
+    URL: ''
+    ID: BOOK_AND_QUILL
+    Data: 0
+    Name: '&aTop'
+    Lore:
+      - '&7Veja os jogadores que'
+      - '&7se destacaram ao plantar.'
+      - ''
+      - '&aClique para visualizar.'
+  Enxada:
+    Slot: 15
+    CustomSkull: false
+    URL: ''
+    ID: DIAMOND_HOE
+    Data: 0
+    Name: '&aEnxada'
+    Lore:
+      - '&7Compre sua enxada e começe a farmar'
+      - '&7para ganhar bastante dinheiro!'
+      - ''
+      - '&fValor: &a100 coins&f.'
+      - ''
+      - '&aClique para comprar.'
+
+## CASO QUEIRA CRIAR OUTROS ITENS PARA ENFEITAR TEU MENU, ABAIXO DE ITENS: -> Sair:, COPIE E COLE E MUDE O NOME E AS INFORMAÇÕES :)

@@ -1,0 +1,866 @@
+rewards:
+  minerais100:
+    preview:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '', '&e│ &fQuantia: &e❂&f100', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 100
+      multiply-placeholder: true
+      list: [ 'minerais give {player} {amount}' ]
+      
+  minerais250:
+    preview:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '', '&e│ &fQuantia: &e❂&f250', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 250
+      multiply-placeholder: true
+      list: [ 'minerais give {player} {amount}' ]
+      
+  minerais500:
+    preview:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '', '&e│ &fQuantia: &e❂&f500', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 500
+      multiply-placeholder: true
+      list: [ 'minerais give {player} {amount}' ]
+      
+  minerais750:
+    preview:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '', '&e│ &fQuantia: &e❂&f750', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 750
+      multiply-placeholder: true
+      list: [ 'minerais give {player} {amount}' ]
+      
+  minerais1000:
+    preview:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '348:0'
+      name: '&e&lCHEQUE DE MINERAIS'
+      amount: 1
+      lore: [ '', '&e│ &fQuantia: &e❂&f1000', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1000
+      multiply-placeholder: true
+      list: [ 'minerais give {player} {amount}' ]
+      
+  limitecompra1:
+    preview:
+      material: '370:0'
+      name: '&a&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&b&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '', '&b│ &fQuantia: &b∞&f1', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'spawners givelimite {player} {amount}' ]
+      
+  limitecompra5:
+    preview:
+      material: '370:0'
+      name: '&a&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&a&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '', '&b│ &fQuantia: &b∞&f5', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 5
+      multiply-placeholder: true
+      list: [ 'spawners givelimite {player} {amount}' ]
+      
+  keybooster:
+    preview:
+      material: '131:0'
+      name: '&a&lKEY BOOSTER'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&a&lKEY BOOSTER'
+      amount: 1
+      lore: [ '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crates give item {player} booster {amount}' ]
+      
+  keyboss:
+    preview:
+      material: '131:0'
+      name: '&c&lKEY BOSS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&c&lKEY BOSS'
+      amount: 1
+      lore: [ '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crates give item {player} boss {amount}' ]
+      
+  keylimite:
+    preview:
+      material: '131:0'
+      name: '&b&lKEY LIMITE'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '131:0'
+      name: '&b&lKEY LIMITE'
+      amount: 1
+      lore: [ '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'crates give item {player} limite {amount}' ]
+      
+  nada:
+    preview:
+      material: '30:0'
+      name: '&c&lNADA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '30:0'
+      name: '&c&lNADA'
+      amount: 1
+      lore: [ '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'give' ]
+      
+  limitearmazem:
+    preview:
+      material: '390:0'
+      name: '&2&lLIMITE DE ARMAZEM'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '390:0'
+      name: '&2&lLIMITE DE ARMAZEM'
+      amount: 1
+      lore: [ '', '&b│ &fQuantia: &275', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 75
+      multiply-placeholder: true
+      list: [ 'armazem givelimitearmazem {player} {amount}' ]
+      
+  boosterblocos:
+    preview:
+      material: '384:0'
+      name: '&e&lBOOSTER DE BLOCOS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '384:0'
+      name: '&e&lBOOSTER DE BLOCOS'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'minaadmin givebooster {player} boosterblocos25 {amount}' ]
+      
+  boostercoins:
+    preview:
+      material: '384:0'
+      name: '&a&lBOOSTER DE COINS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '384:0'
+      name: '&a&lBOOSTER DE COINS'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'minaadmin givebooster {player} boostercoins25 {amount}' ]
+      
+  boostervenda:
+    preview:
+      material: '384:0'
+      name: '&d&lBOOSTER DE VENDA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '384:0'
+      name: '&d&lBOOSTER DE VENDA'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'spawner givebooster {player} booster1 {amount}' ]
+      
+  bosszumbi:
+    preview:
+      material: '383:54'
+      name: '&3&lBOSS ZUMBI'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '383:54'
+      name: '&3&lBOSS ZUMBI'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'boss giveboss {player} zumbi {amount}' ]
+      
+  bossskeleton:
+    preview:
+      material: '383:51'
+      name: '&f&lBOSS ESQUELETO'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '383:51'
+      name: '&f&lBOSS ESQUELETO'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'boss giveboss {player} skeleton {amount}' ]
+      
+  bossaranha:
+    preview:
+      material: '383:52'
+      name: '&8&lBOSS ARANHA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '383:52'
+      name: '&8&lBOSS ARANHA'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'boss giveboss {player} aranha {amount}' ]
+      
+  bosscreeper:
+    preview:
+      material: '383:50'
+      name: '&2&lBOSS CREEPER'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '383:50'
+      name: '&2&lBOSS CREEPER'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'boss giveboss {player} creeper {amount}' ]
+      
+  bossslime:
+    preview:
+      material: '383:55'
+      name: '&a&lBOSS SLIME'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '383:55'
+      name: '&a&lBOSS SLIME'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'boss giveboss {player} slime {amount}' ]
+  cash100:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cash1 {amount} 1' ]
+  cash1000:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cash2 {amount} 1' ]
+  cash2500:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cash3 {amount} 1' ]
+  cash5000:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cash4 {amount} 1' ]
+  cash7500:
+    preview:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '266:0'
+      name: '&6&lCHEQUE DE CASH'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cash5 {amount} 1' ]
+  vipamenista:
+    preview:
+      material: '351:13'
+      name: '&d&lVIP AMENISTA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '351:13'
+      name: '&d&lVIP AMENISTA'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'VIP AMENISTA' ]
+  vipsafira:
+    preview:
+      material: '351:4'
+      name: '&9&lVIP SAFIRA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '351:4'
+      name: '&9&lVIP SAFIRA'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'VIP SAFIRA' ]
+  limitecompra15:
+    preview:
+      material: '370:0'
+      name: '&a&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&a&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '', '&b│ &fQuantia: &b∞&f5', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 15
+      multiply-placeholder: true
+      list: [ 'spawners givelimite {player} {amount}' ]
+  limitecompra25:
+    preview:
+      material: '370:0'
+      name: '&a&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&a&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '', '&b│ &fQuantia: &b∞&f5', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 25
+      multiply-placeholder: true
+      list: [ 'spawners givelimite {player} {amount}' ]
+  boostersupremo:
+    preview:
+      material: '384:0'
+      name: '&c&lBOOSTER SUPREMO'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '384:0'
+      name: '&c&lBOOSTER SUPREMO'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'minaadmin givebooster {player} BoosterSupremo75 {amount}' ]
+  limitecompracem:
+    preview:
+      material: '370:0'
+      name: '&a&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '370:0'
+      name: '&a&lLIMITE DE COMPRA'
+      amount: 1
+      lore: [ '', '&b│ &fQuantia: &b∞&f5', '', '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 100
+      multiply-placeholder: true
+      list: [ 'spawners givelimite {player} {amount}' ]
+  money5k:
+    preview:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} money1 {amount} 1' ]
+  money25k:
+    preview:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} money2 {amount} 1' ]
+  money50k:
+    preview:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} money3 {amount} 1' ]
+  money75k:
+    preview:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} money4 {amount} 1' ]
+  money100k:
+    preview:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&2&lCHEQUE DE MONEY'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} money5 {amount} 1' ]
+  plantas10:
+    preview:
+      material: '111:0'
+      name: '&2&lCHEQUE DE PLANTAS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '111:0'
+      name: '&2&lCHEQUE DE PLANTAS'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} plantas1 {amount} 1' ]
+  viprubi:
+    preview:
+      material: '351:1'
+      name: '&c&lVIP RUBI'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '351:1'
+      name: '&c&lVIP RUBI'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'VIP RUBI' ]
+  ganancia:
+    preview:
+      material: '403:0'
+      name: '&c&lGANANCIA&7 [1]'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '403:0'
+      name: '&c&lGANANCIA&7 [1]'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'caverna givebook {player} greed {amount}' ]
+  saqueador:
+    preview:
+      material: '403:0'
+      name: '&c&lSAQUEADOR&7 [1]'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '403:0'
+      name: '&c&lSAQUEADOR&7 [1]'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'caverna givebook {player} marauder {amount}' ]
+  explosao:
+    preview:
+      material: '403:0'
+      name: '&c&lEXPLOSAO&7 [1]'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '403:0'
+      name: '&c&lEXPLOSAO&7 [1]'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'caverna givebook {player} explosion {amount}' ]
+  dano:
+    preview:
+      material: '403:0'
+      name: '&c&lDANO&7 [1]'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '403:0'
+      name: '&c&lDANO&7 [1]'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'caverna givebook {player} damage {amount}' ]
+  cristais5:
+    preview:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cristais1 {amount} 1' ]
+  cristais10:
+    preview:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cristais2 {amount} 1' ]
+  cristais25:
+    preview:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cristais3 {amount} 1' ]
+  cristais30:
+    preview:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cristais4 {amount} 1' ]
+  cristais50:
+    preview:
+      material: '406:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '' ]
+      enchants: []
+    collect:
+      material: '339:0'
+      name: '&9&lCHEQUE DE CRISTAIS'
+      amount: 1
+      lore: [ '&8 ▶ &fArmazenado: &7{amount}', '', '&eClique &7esquerdo &epara receber', '&eClique &7direito &epara deletar' ]
+      enchants: []
+    command:
+      give: true
+      placeholder-amount: 1
+      multiply-placeholder: true
+      list: [ 'giveitemcomando {player} cristais5 {amount} 1' ]

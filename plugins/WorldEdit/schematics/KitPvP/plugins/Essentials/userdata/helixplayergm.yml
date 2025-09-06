@@ -1,0 +1,33 @@
+socialspy: false
+uuid: 62741e71-6588-36ef-ab16-34b4f727ef91
+timestamps:
+  login: 1496704309972
+  logout: 1496704662483
+  lastteleport: 1495658337261
+ipAddress: 127.0.0.1
+logoutlocation:
+  world: world
+  x: 240.99454962012874
+  y: 213.0
+  z: 137.30769334602815
+  yaw: -75.132744
+  pitch: -22.453474
+lastlocation:
+  world: world
+  x: -3.4401134708725905
+  y: 132.0
+  z: -17.6728112503475
+  yaw: 355.8009
+  pitch: -13.817538
+afk: false
+homes:
+  home:
+    world: world
+    x: 445.8132530484552
+    y: 215.0
+    z: 1001.9997459540391
+    yaw: -116.1882
+    pitch: 72.89375
+ban:
+  timeout: 0
+money: '0.0'

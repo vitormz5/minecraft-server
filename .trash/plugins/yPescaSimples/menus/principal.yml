@@ -1,0 +1,51 @@
+Nome: '&8Pesca » Principal'
+Tamanho: 27
+Itens:
+  Vara:
+    Slot: 11
+    CustomSkull: false
+    URL: ''
+    ID: 346
+    Data: 0
+    Name: '&aVara de Pesca'
+    Lore:
+      - '&7Adquira aqui a sua vara de pesca'
+      - '&7totalmente gratuita e começe agora'
+      - '&7a pescar.'
+  Local:
+    Slot: 13
+    CustomSkull: false
+    URL: ''
+    ID: 349
+    Data: 0
+    Name: '&aMundo da Pesca'
+    Lore:
+      - '&7Clique para ir ao mundo da pesca.'
+      - '&7Se preferir pode pescar em seu plot.'
+  Top:
+    Slot: 15
+    CustomSkull: false
+    URL: ''
+    ID: 416
+    Data: 0
+    Name: '&aRanking'
+    Lore:
+      - '&7Clique para ver o top pescadores.'
+  Booster sim:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: 384
+    Data: 0
+    Name: '&c-/-'
+    Lore:
+      - '&c-/-'
+  Booster nao:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: 374
+    Data: 0
+    Name: '&c-/-'
+    Lore:
+      - '&c-/-'

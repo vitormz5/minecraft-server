@@ -1,0 +1,1 @@
+// Não usado separadamente. Está incluso no DesafiarClanCommand.

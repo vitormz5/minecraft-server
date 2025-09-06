@@ -1,0 +1,160 @@
+#         ____  _             _    ____
+#  _   _/ ___|| |_ __ _  ___| | _| __ )  ___  ___ ___  ___  ___
+# | | | \___ \| __/ _` |/ __| |/ /  _ \ / _ \/ __/ __|/ _ \/ __|
+# | |_| |___) | || (_| | (__|   <| |_) | (_) \__ \__ \  __/\__ \
+#  \__, |____/ \__\__,_|\___|_|\_\____/ \___/|___/___/\___||___/
+#  |___/
+# Discord: discord.ystoreplugins.com.br
+# Site: ystoreplugins.com.br
+#
+
+# Modo de depuração para correção de problemas no plugin.
+debug-mode: false
+
+#      ___      _        _
+#     /   \__ _| |_ __ _| |__   __ _ ___  ___
+#    / /\ / _` | __/ _` | '_ \ / _` / __|/ _ \
+#   / /_// (_| | || (_| | |_) | (_| \__ \  __/
+#  /___,' \__,_|\__\__,_|_.__/ \__,_|___/\___|
+#
+# Configurações do banco de dados.
+
+database:
+  # Determina o tipo de banco de dados. Valores válidos: [SQLITE, MYSQL, HIKARI (recomendado)]
+  storage-type: MYSQL
+
+  # Dados para conexão ao banco de dados MYSQL.
+  data:
+    # Endereço de conexão do banco de dados. [EX: 127.0.0.1]
+    host: us5.strawberry.urubuhost.com
+    # Porta de conexão do banco de dados. [EX: 3306]
+    port: 3306
+    # Nome do banco de dados a ser conectado. [EX: minecraft]
+    database: 's1161_rankup'
+    # Usuário de conexão. [EX: root]
+    username: 'u1161_3DbmOXifBH'
+    # Senha do usuário de conexão: [EX: 123]
+    password: '@6B=nJ.R@Xh3f!TAGgKPz4pG'
+
+login-delay: 20
+staff-block: false
+rankup-cmd-menu: true
+heads-disabled: true
+coin-disabled: false
+
+auto-rankup:
+  enabled: false
+  permission: 'yrankup.autorankup'
+  delay: 3
+
+fragment:
+  metadata: 'ySpawnersV2-MobStacked'
+  shift-unit: true
+  no-shift-unit: false
+  world-blacklist: []
+
+head:
+  metadata: ''
+  shift-unit: false
+  no-shift-unit: false
+  world-blacklist: [terrenos]
+
+items:
+  usable-item:
+    material: '351:13'
+    name: '&d&lCHEQUE DE GEMAS'
+    lore:
+      - '&7Utilize este cheque para adicionar'
+      - '&7mais &d&lGEMAS &7a sua conta.'
+      - '&f'
+      - '&fQuantia: &5❖&d{amount}'
+  prestige-item:
+    material: 'WEB'
+    name: '&c-/-'
+    lore:
+      - '&c-/-'
+  rankup-item:
+    material: 'WEB'
+    name: '&c-/-'
+    lore:
+      - '&c-/-'
+
+discounts:
+  vip:
+    order: 1
+    permission: 'vip.vip'
+    discount: 1.0
+  vip+:
+    order: 2
+    permission: 'vip.vip+'
+    discount: 2.0
+  mvp:
+    order: 3
+    permission: 'vip.mvp'
+    discount: 3.0
+  elite:
+    order: 4
+    permission: 'vip.elite'
+    discount: 4.0
+  zenith:
+    order: 5
+    permission: 'vip.zenith'
+    discount: 5.0
+  invest:
+    order: 6
+    permission: 'vip.invest'
+    discount: 7.0
+  invest+:
+    order: 7
+    permission: 'vip.invest+'
+    discount: 10.0
+
+bonus:
+  vip:
+    order: 1
+    permission: 'vip.vip'
+    bonus: 1.0
+  vip+:
+    order: 2
+    permission: 'vip.vip+'
+    bonus: 2.0
+  mvp:
+    order: 3
+    permission: 'vip.mvp'
+    bonus: 3.0
+  elite:
+    order: 4
+    permission: 'vip.elite'
+    bonus: 4.0
+  zenith:
+    order: 5
+    permission: 'vip.zenith'
+    bonus: 5.0
+  invest:
+    order: 6
+    permission: 'vip.invest'
+    bonus: 7.0
+  invest+:
+    order: 7
+    permission: 'vip.invest+'
+    bonus: 10.0
+
+formats:
+  progress-bar-full: '&aUse: /rankup'
+  percentage-full: '{percentage}'
+  progress-bar-none: '&c-/-'
+  percentage-none: '&c-/-'
+  tag-none: '&c-/-'
+  name-none: '&c-/-'
+  actual-tag-none: '&c-/-'
+  actual-name-none: '&c-/-'
+  staff-tag: '&c-/-'
+  staff-name: '&c-/-'
+  staff-progressbar: '&c-/-'
+  staff-percentage: '&c-/-'
+
+progress-bar:
+  amount: 6
+  symbol: '⬛'
+  color-yes: '&a'
+  color-no: '&7'

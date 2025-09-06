@@ -1,0 +1,382 @@
+Database:
+  Tipo: MYSQL #Tipos: MYSQL, SQLITE, MYSQL_FAST
+  IP: us5.strawberry.urubuhost.com:3306
+  DB: s1161_rankup
+  User: u1161_3DbmOXifBH
+  Pass: '@6B=nJ.R@Xh3f!TAGgKPz4pG'
+  Tabela: 'yminas.players'
+  Debug: true
+
+# Comandos e aliases do plugin
+Comando:
+  MinaAdmin:
+    Comando: 'Minaadmin'
+    Aliases: [ minadmin ]
+  Mina:
+    Comando: 'mina'
+    Aliases: [ minas, minerar, mine ]
+  Blocos:
+    Comando: 'minerais'
+    Aliases: [ mineral ]
+
+# Delay para carregar os dados depois do login
+# Necessário para usar em servidor de mina separado
+# Recomendado: 20 ticks
+login-delay: 20
+
+# Resetar as minas ao carregá-las da config
+load-reset: false
+
+# Opções gerais do plugin
+Opcoes:
+  # Abrir o menu ao digitar /mina
+  Mina menu: true
+  # Ativar o livro do yRankup
+  RankupBook: false
+  # Ativar o sistema de minas em bungeecord
+  Bungeecord: false
+  # Ativar o sistema de reset do FastAsyncWorldEdit ou WorldEdit (inclui AsyncWorldEdit)
+  FAWE: true
+  # Opções do FastAsyncWorldEdit ou WorldEdit (inclui AsyncWorldEdit)
+  FAWEOptions:
+    Normal: false # apagar o bloco quebrado usando o FastAsyncWorldEdit ou WorldEdit (inclui AsyncWorldEdit) (recomendo deixar desativado)
+    Destruidor: true # apagar os blocos do raio do destruidor
+    Explosao: true # -- da explosão
+    Furadeira: true # -- da furadeira
+    Laser: true # -- do raio do laser
+  # Opções da luckyblock
+  Luckyblock:
+    Nuclear: false # dar lucky block quando o nuclear for ativado
+    Destruidor: true # dar lucky block quando o destruidor for ativado
+    Explosao: true # dar lucky block quando a explosão for ativada
+    Furadeira: true # dar lucky block quando a furadeira for ativada
+    Laser: true # dar lucky block quando o laser for ativado
+  # Opções da recompensa
+  Recompensa:
+    Nuclear: false # dar recompensa quando o nuclear for ativado
+    Destruidor: true # dar recompensa quando o destruidor for ativado
+    Explosao: true # dar recompensa quando a explosão for ativada
+    Furadeira: true # dar recompensa quando a furadeira for ativada
+    Laser: true # dar recompensa quando o laser for ativado
+  # Esconder o encantamento na lore da picareta caso o player desative ele
+  # caso esteja false, o encantamento ficará riscado na lore da picareta
+  DesativadoEsconder: false
+  # Evoluir a picareta com a ação do botão direito
+  EvoluirDireito: true
+  # Evoluir a picareta com a ação do botão Q
+  EvoluirQ: true
+  # Máximo permitido para evoluir com Q
+  QMax: 500
+  # Acumular os bônus que tiver permissão
+  Acumular bonus: false
+  # Bloquear de quebrar blocos da mina enquanto o inventário estiver cheio
+  Bloquear InvCheio: true
+  # Ativar a picareta custom
+  CustomPickaxe: true
+  # Fazer com que a CustomPickaxe nunca quebre
+  PickaxeUnbreakable: true
+  # Slot em que será setada a picareta do jogador
+  # Deixe -1 para setar no slot que o jogador está selecionado
+  PickaxeSlot: 2
+  # Slot em que será setada a classe do jogador
+  # Deixe -1 para não usar
+  ClassesSlot: 6
+  # Habilitar o menu de evolução ao interagir com a picareta sem shift
+  InteragirEvolucaoNoShift: true
+  # Habilitar o menu de evolução ao interagir com a picareta com shift
+  InteragirEvolucaoYesShift: true
+  # Permitir mover itens do inventário com os números na mina
+  # Ativar esta opção pode causar erros dependendo da versão
+  Numkeys: false
+  # Para evoluir as classes ele deverá seguir a ordem delas?
+  Classe ordem: true
+  # Checar outras minas ao quebrar o bloco
+  # Ideal para fazer 2 minas no mesmo warp
+  Checar outras: false
+  # Valor padrão (sem contar o multiplicador) que irá dar de blocos ao quebrar na mina
+  BlocosDefault: 1
+  # Materiais que irão ser reconhecidos na skin
+  Skin-materiais:
+    - 'WOOD'
+    - 'STONE'
+    - 'IRON'
+    - 'GOLD'
+    - 'DIAMOND'
+  # Sistema de money da mina
+  # Quando o jogador minerar e receber money
+  Money:
+    # Dar o money direto pelo vault
+    VaultAtivar: true
+    # Caso a opção acima esteja desativada
+    # irá executar o comando abaixo
+    # (pode gerar lag)
+    ComandoDar: 'money give {player} {quantia}'
+  # Sistema de tags
+  Tags:
+    Blocos: '&b[B]'
+    Quebrados: '&b[BQ]'
+    Tempo: '&b[T]'
+  # Sistema de energia
+  Energia:
+    # Ativar o sistema de energia
+    Ativar: false
+    # Quantia de energia por bloco quebrado
+    Quantia: 1
+    # Quantia de energia que irá aumentar a cada nível
+    PorNivel: 1
+    # Ativar o sistema de dar encantamento aleatório
+    DarEnchant: true
+    # Comandos que irá dar quando evoluir (com enchant)
+    ComandosEnchant: []
+    # Comandos que irá dar quando evoluir (sem enchant)
+    ComandosSemEnchant: []
+    # Mensagens
+    EvoluiuEnchant:
+      - ''
+      - '&b Sua picareta evoluiu de nível!'
+      - '&b &7(Passe o mouse para ver o encantamento)'
+      - ''
+    EvoluiuSemEnchant:
+      - ''
+      - '&bSua picareta evoluiu de nível!'
+      - '&cInfelizmente todos seus encantamentos estão no máximo.'
+      - ''
+  # Sistema de encantamento aleatório por chance
+  AleatorioChance:
+    Chance: 0
+    Mensagem:
+      - ''
+      - '&bEncantamento adquirido: &f+1 nível de {encantamento}&b.'
+      - ''
+  # Item da custompickaxe
+  Pickaxe:
+    CustomSkull: false
+    URL: ''
+    ID: 270
+    Data: 0
+    Name: '&6&lPICARETA &7[{blocos_quebrados}]'
+    Lore:
+      - '{enchants}'
+      - ''
+  # Item das classes
+  Classes:
+    CustomSkull: false
+    URL: ''
+    ID: 380
+    Data: 0
+    Name: '&dTrajes'
+    Lore:
+      - '&7Upando seu traje você irá'
+      - '&7ganhar bônus na mineração, no'
+      - '&7ganho de &a&lcoins &7e &e&lminerais&7.'
+      - ''
+      - '&fAtual: &7{classe}'
+      - ''
+      - '&dClique para upar.'
+  # Configuração do sistema de livro (yRankup)
+  Livro:
+    Formatador:
+      Tem: '&a✔ {precisa} {tipo} &7(Possui {possui} {tipo})'
+      NaoTem: '&c✖ {precisa} {tipo} &7(Possui {possui} {tipo})'
+    Tipos:
+      MONEY: 'coins'
+      CASH: 'cash'
+      ALMAS: 'almas'
+      FRAGMENTOS: 'fragmentos'
+      KILLS: 'kills'
+      BLOCOS: 'blocos'
+      FENOS: 'fenos'
+      TEMPO: 'tempo'
+    Item:
+      # Slot em que será setada a classe do jogador
+      # Deixe -1 para não usar
+      Slot: -1
+      Titulo: '&1Checklist'
+      Conteudo:
+        - ''
+        - '&0Requisitos para o'
+        - '&0próximo rank:'
+        - ''
+        - '&0Progresso: &7{progressbar} &7{porcentagem}'
+        - ''
+        - '{requisitos}'
+        - ''
+  # Varinha de seleção da mina
+  Wand:
+    CustomSkull: false
+    URL: ''
+    ID: GOLD_AXE
+    Data: 0
+    Glow: true
+    Name: '&eSelecionar região'
+    Lore:
+      - '&fMina: &7{mina}&f.'
+      - ''
+      - '&aBotão esquerdo para selecionar a POS1'
+      - '&aBotão direito para selecionar a POS2'
+  # Item de blocos ativável
+  Bloco:
+    CustomSkull: true
+    URL: '4e129bcdd718172a8e9b454a30a2d37be49ed5244576043ac0e19084a5b1ca1'
+    ID: 0
+    Data: 0
+    Glow: true
+    Name: '&e&lCHEQUE DE MINERAIS'
+    Lore:
+      - '&7Utilize este cheque para ganhar'
+      - '&7mais &e&lMINERAIS &7a sua conta.'
+      - ''
+      - '&fQuantia: &e{quantia}&f.'
+  # Mensagens e ações ao entrar
+  Entrar:
+    Title: ''
+    Actionbar: ''
+    Som: 'ORB_PICKUP'
+    Chat:
+      - '&aVocê entrou na mina &a({mina}&a)&a. Para sair, digite (/sair).  '
+  # Mensagens e ações ao sair
+  Sair:
+    Title: ''
+    Actionbar: ''
+    Som: ''
+    Chat:
+      - '&cVocê saiu da mina ({mina}&c).'
+  # Lista de comandos permitidos na mina
+  Comandos permitidos:
+    - '/g'
+    - '/l'
+    - '/c'
+    - '/a'
+    - '/clan'
+    - '/fly'
+    - '/voar'
+    - '/tell'
+    - '/r'
+    - '/mina'
+    - '/minerar'
+    - '/mine'
+    - '/minas'
+    - '/luz'
+    - '/.'
+    - '/usarkey'
+    - '/token'
+    - '/money'
+    - '/coins'
+    - '/off'
+    - '/on'
+    - '/sc'
+    - '/cash'
+    - '/tp'
+    - '/v'
+    - '/gm'
+    - '/report'
+    - '/matematica'
+    - '/quiz'
+    - '/ranks'
+    - '/crates'
+  # Lista de comandos para sair da mina
+  Comandos saida:
+    - '/sair'
+    - '/spawn'
+    - '/exit'
+
+# Configuração das outras mensagens
+OutrasMensagens:
+  LuckyBlock Encontrou:
+    Title: '' # deixe '' para não usar
+    Actionbar: '' # deixe '' para não usar
+    Chat: []
+  LuckyBlock Nada:
+    Title: '' # deixe '' para não usar
+    Actionbar: '' # deixe '' para não usar
+    Chat: []
+  Vendeu:
+    Title: '' # deixe '' para não usar
+    Actionbar: '&b&lMINA &8- &F&l+&2$&f{money} &l+&e❂&f{blocos} &7{bonus}' # deixe '' para não usar
+    Chat: []
+  VendeuNegativo:
+    Title: '' # deixe '' para não usar
+    Actionbar: '&c-{money}' # deixe '' para não usar
+    Chat: []
+  Resetou: # envia apenas para quem está na mina
+    Title: '' # deixe '' para não usar
+    Actionbar: '' # deixe '' para não usar
+    Chat: []
+  Evoluiu: # envia quando a picareta evolui de nível
+    Title: '&b&lMineração<nl>&fNovo nível: &7{nivel}' # deixe '' para não usar
+    Actionbar: '' # deixe '' para não usar
+    Chat: []
+  InvCheio: # envia quando o jogador quebra um bloco com o inv cheio
+    Title: '&cInventário cheio!' # deixe '' para não usar
+    Actionbar: '&cSeu inventário está cheio!' # deixe '' para não usar
+    Chat: []
+
+#Itens padrões definidos para o jogador.
+items:
+  custom:
+    material: '130:0'
+    slot: 4
+    name: '&bChaves'
+    lore:
+    - '&7Clique para abrir suas caixas.'
+    left-command: '/crates'
+    right-command: '/crates'
+    left-perm: ''
+    right-perm: '' 
+
+# Setas dos menus
+Setas:
+  Voltar:
+    CustomSkull: true
+    URL: 'dfa605e25f4fc2cea5a766d79a8bfa290313e45d8f5e957d958a0f33fcb16'
+    ID: ARROW
+    Data: 0
+    Glow: true
+    Name: '&cVoltar'
+    Lore:
+      - '&7Clique para voltar ao menu anterior.'
+  Anterior:
+    CustomSkull: true
+    URL: 'dfa605e25f4fc2cea5a766d79a8bfa290313e45d8f5e957d958a0f33fcb16'
+    ID: ARROW
+    Data: 0
+    Glow: true
+    Name: '&cAnterior'
+    Lore:
+      - '&7Clique para voltar à página anterior.'
+  Proximo:
+    CustomSkull: true
+    URL: '5a92ad456f76ec7caa3595922d5fcc38dca928dc6715f752e74c8ddde344e'
+    ID: ARROW
+    Data: 0
+    Glow: true
+    Name: '&aPróxima'
+    Lore:
+      - '&7Clique para ir à próxima página.'
+
+# Formatador de mensagens
+Formatador:
+  Bonus tem: '(&l+&7{bonus}%)'
+  Bonus nao tem: ''
+
+# Configuração da barra de progresso
+Progress bar:
+  Quantia: 10
+  Simbolo: ':'
+  Cor sim: '&a'
+  Cor nao: '&7'
+
+# Enviar a mensagem de recompensas ganhas a cada x tempo
+Luckyblock mensagem:
+  ativar: false
+  # delay para enviar a mensagem
+  # em segundos
+  delay: 180
+  mensagem:
+    - ''
+    - ' &d&lLucky Block'
+    - '&7Suas recompensas dos'
+    - '&7últimos 3 minutos.'
+    - ''
+    - '{chat}'
+    - ''

@@ -1,0 +1,22 @@
+mine:
+  ==: com.koletar.jj.mineresetlite.Mine
+  resetDelay: 10
+  surface: ''
+  maxZ: -14441
+  maxY: 56
+  maxX: -2677
+  ignoreLadders: false
+  fillMode: false
+  world: Spawn
+  minY: 35
+  resetWarnings: []
+  minX: -2712
+  composition:
+    '129:0': 1.0
+  name: vip
+  resetClock: 3
+  minZ: -14473
+  isSilent: true
+  tpY: -1
+  tpX: 0
+  tpZ: 0

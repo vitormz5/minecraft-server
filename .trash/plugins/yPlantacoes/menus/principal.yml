@@ -1,0 +1,44 @@
+Nome: '&8Plantação'
+Tamanho: 27
+Itens:
+  Encantamentos:
+    Slot: 12
+    CustomSkull: false
+    URL: 'b2f79016cad84d1ae21609c4813782598e387961be13c15682752f126dce7a'
+    ID: 386
+    Glow: true
+    Data: 0
+    Name: '&aEncantamentos'
+    Lore:
+      - '&7Gerencie os encantamentos do'
+      - '&7seu machado.'
+      - ''
+      - '&aClique para acessar.'
+  Top:
+    Slot: 14
+    CustomSkull: false
+    URL: ''
+    ID: 323
+    Data: 0
+    Name: '&aTOP'
+    Lore:
+      - '&7Veja os jogadores que'
+      - '&7se destacaram ao plantar.'
+      - ''
+      - '&aClique para visualizar.'
+  Enxada:
+    Slot: -1
+    CustomSkull: false
+    URL: ''
+    ID: DIAMOND_AXE
+    Data: 0
+    Name: '&aMachado'
+    Lore:
+      - '&7Compre seu machado e começe a farmar'
+      - '&7para ganhar bastante cash e limites!'
+      - ''
+      - '&fValor: &2$&f100K coins.'
+      - ''
+      - '&aClique para comprar.'
+
+## CASO QUEIRA CRIAR OUTROS ITENS PARA ENFEITAR TEU MENU, ABAIXO DE ITENS: -> Sair:, COPIE E COLE E MUDE O NOME E AS INFORMAÇÕES :)

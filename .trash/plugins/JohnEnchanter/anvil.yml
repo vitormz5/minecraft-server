@@ -1,0 +1,104 @@
+#Please don't Change this
+CONFIG-VERSION: 2
+
+#If true, a Diamond Pick can only be repaired using a diamond pick as a sacrifice item.
+#If false, this pickaxe can also be repaired with a diamond for example.
+ONLY-REPAIR-EQUALTYPE-ITEMS: false
+
+#A sacrifice item will repair how many durability points of the main item?
+#For example: if the value below is 500, and the item to be repaired is a diamond pick that has been
+#used 1500 times (-1500 of durability) 3 diamonds will be needed to repair it.
+ITEM-REPAIR-POINTS: 500
+
+#If someone repairs a diamond pick and it took 1000 points of durability to repair
+#it. Will be took 10 xp levels from player (1000/100) if the value below is 100.
+DURABILITY_DIVIDED_BY: 100
+
+#Sound list: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+#Use Anvil sound: Leave it empty to not play sounds.
+USE-ANVIL-SOUND: BLOCK_ANVIL_USE
+
+#Material List: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+#items on this list cannot be joined.
+ITEM-MATERIAL-BACKLIST:
+  - WOODEN_HOE
+
+#Items that contain any of it in their name cannot be joined
+ITEM-NAME-BACKLIST:
+  - 'This item cannot be joined'
+  - 'Not Join this'
+
+#Below is the price for joining the enchantments. For example, if 2 tools with FORTUNE 1 are added to
+#the anvil it will result in a tool with fortune 2, and the price in levels to complete the join will be
+# 2 (fortune enchant level) multiplied by the value that is on the list below for fortune
+ENCHANTMENT-JOIN-PRICE:
+  ARROW_DAMAGE: 2.5
+  ARROW_KNOCKBACK: 3.0
+  ARROW_FIRE: 3.0
+  ARROW_INFINITE: 4.0
+  BINDING_CURSE: 3.0
+  CHANNELING: 3.0
+  DAMAGE_ALL: 2.7
+  DAMAGE_ARTHROPODS: 2.0
+  DAMAGE_UNDEAD: 2.0
+  DEPTH_STRIDER: 3.0
+  DIG_SPEED: 2.5
+  DURABILITY: 3.5
+  FIRE_ASPECT: 3.5
+  FROST_WALKER: 3.5
+  IMPALING: 3.0
+  KNOCKBACK: 4.0
+  LOOT_BONUS_BLOCKS: 4.0
+  LOOT_BONUS_MOBS: 4.0
+  LOYALTY: 4.0
+  LUCK: 4.0
+  LURE: 4.0
+  MENDING: 4.0
+  MULTISHOT: 4.0
+  OXYGEN: 4.0
+  PIERCING: 4.0
+  PROTECTION_ENVIRONMENTAL: 4.0
+  PROTECTION_EXPLOSIONS: 4.0
+  PROTECTION_FALL: 4.0
+  PROTECTION_FIRE: 4.0
+  PROTECTION_PROJECTILE: 4.0
+  QUICK_CHARGE: 4.5
+  RIPTIDE: 4.5
+  SILK_TOUCH: 4.5
+  SOUL_SPEED: 3.5
+  SWEEPING_EDGE: 3.5
+  THORNS: 3.0
+  VANISHING_CURSE: 3.0
+  WATER_WORKER: 3.0
+
+PUT-FIRST-ITEM:
+  MATERIAL: ITEM_FRAME
+  NAME: '&aColoque um item'
+  LORE:
+    - '&7Coloque o item a ser aprimorado'
+    - '&7no espaço à esquerda'
+
+PUT-SECOND-ITEM:
+  MATERIAL: ITEM_FRAME
+  NAME: '&aColoque um item'
+  LORE:
+    - '&7Coloque o item a ser sacrificado'
+    - '&7no espaço à direita'
+
+ERROR-ITEM:
+  MATERIAL: BARRIER
+  NAME: '&cErro'
+  LORE:
+    - '&cVocê não pode consertar esses itens'
+
+CLICK-FOR-JOIN-LORE:
+  - '&7'
+  - '&fPreço: &a%levels% Níveis de XP'
+  - '&7'
+  - '&aClique para reparar'
+
+ENOUGH-XP-LORE:
+  - '&7'
+  - '&fPreço: &a%levels% Níveis de XP'
+  - '&7'
+  - '&cVocê não tem níveis de xp suficientes'

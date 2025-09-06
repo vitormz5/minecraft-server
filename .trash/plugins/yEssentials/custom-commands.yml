@@ -1,0 +1,44 @@
+Commands:
+  info1:
+    Command: '/site'
+    Permission: ''
+    Actionbar: ''
+    Title: ''
+    Chat: |
+        &r
+        &8  &eLista de endereços do nosso servidor:
+        &8  ◆ &fIP: &6hyraxmc.com
+        &8  ◆ &fSite: &6loja.hyraxmc.net
+        &8  ◆ &fDiscord: &6https://discord.hyraxmc.net
+    ForceCommand: ''
+    Som: ''
+    Argumento: false
+    Uso: '&c&lEI! &cUtilize: /site'
+  info2:
+    Command: '/online'
+    Permission: ''
+    Actionbar: ''
+    Title: ''
+    Chat: |
+        &r
+        &8  &eTotal de jogadores na nossa rede:
+        &8  ◆ &fGeral: &6%bungee_total%
+        &8  ◆ &fR. Miner: &6%server_online%
+    ForceCommand: ''
+    Som: ''
+    Argumento: false
+    Uso: '&c&lEI! &cUtilize: /online'
+  info3:
+    Command: '/on'
+    Permission: ''
+    Actionbar: ''
+    Title: ''
+    Chat: |
+        &r
+        &8  &eTotal de jogadores na nossa rede:
+        &8  ◆ &fGeral: &6%bungee_total%
+        &8  ◆ &fR. Miner: &6%server_online%
+    ForceCommand: ''
+    Som: ''
+    Argumento: false
+    Uso: '&c&lEI! &cUtilize: /on'

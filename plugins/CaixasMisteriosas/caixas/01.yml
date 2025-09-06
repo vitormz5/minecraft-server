@@ -1,0 +1,184 @@
+Icone:
+  ==: org.bukkit.inventory.ItemStack
+  type: NOTE_BLOCK
+  meta:
+    ==: ItemMeta
+    meta-type: TILE_ENTITY
+    enchants:
+      PROTECTION_EXPLOSIONS: 1
+    blockMaterial: NOTE_BLOCK
+Nome: '§2§lCaixa - Básica '
+Itens:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        PROTECTION_ENVIRONMENTAL: 2
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        PROTECTION_ENVIRONMENTAL: 2
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        PROTECTION_ENVIRONMENTAL: 2
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        PROTECTION_ENVIRONMENTAL: 2
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DURABILITY: 2
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DURABILITY: 2
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DURABILITY: 2
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DURABILITY: 2
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    type: GOLD_INGOT
+    amount: 64
+  '9':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_SWORD
+  '10':
+    ==: org.bukkit.inventory.ItemStack
+    type: NOTE_BLOCK
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '§2§lCaixa - Básica '
+      enchants:
+        PROTECTION_EXPLOSIONS: 1
+      blockMaterial: NOTE_BLOCK
+  '11':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND
+    amount: 8
+  '12':
+    ==: org.bukkit.inventory.ItemStack
+    type: GOLDEN_APPLE
+    damage: 1
+    amount: 4
+  '13':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_SWORD
+  '14':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        PROTECTION_ENVIRONMENTAL: 2
+  '15':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        PROTECTION_ENVIRONMENTAL: 2
+  '16':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        PROTECTION_ENVIRONMENTAL: 2
+  '17':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIRT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: §c§lNada.
+  '18':
+    ==: org.bukkit.inventory.ItemStack
+    type: GOLD_BLOCK
+  '19':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_BLOCK
+  '20':
+    ==: org.bukkit.inventory.ItemStack
+    type: IRON_BLOCK
+  '21':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        PROTECTION_ENVIRONMENTAL: 2
+  '22':
+    ==: org.bukkit.inventory.ItemStack
+    type: GOLDEN_APPLE
+    damage: 1
+  '23':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_AXE
+  '24':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_PICKAXE
+  '25':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_PICKAXE
+  '26':
+    ==: org.bukkit.inventory.ItemStack
+    type: DIAMOND_AXE
+  '27':
+    ==: org.bukkit.inventory.ItemStack
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        LOOT_BONUS_BLOCKS: 3
+  '28':
+    ==: org.bukkit.inventory.ItemStack
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        SILK_TOUCH: 1

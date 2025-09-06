@@ -1,0 +1,1809 @@
+#   __                       _
+#  / _\_      _____  _ __ __| |___
+#  \ \\ \ /\ / / _ \| '__/ _` / __|
+#  _\ \\ V  V / (_) | | | (_| \__ \
+#  \__/ \_/\_/ \___/|_|  \__,_|___/
+#
+# Espadas de pilhagem disponíveis
+
+swords:
+  0:
+    priority: 1
+    # Essa é a última looting disponível?
+    latest: true
+    # Pilhagem necessária para comprar essa
+    looting-needed: 0
+    # Pilhagem da espada
+    looting: 0
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 80000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'
+  1:
+    priority: 2
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 0
+    # Pilhagem da espada
+    looting: 1
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 255500.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'   
+  2:
+    priority: 3
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 1
+    # Pilhagem da espada
+    looting: 2
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 479300.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'  
+  3:
+    priority: 4
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 2
+    # Pilhagem da espada
+    looting: 3
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 640700.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'   
+  4:
+    priority: 5
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 3
+    # Pilhagem da espada
+    looting: 4
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 785000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'  
+  5:
+    priority: 6
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 4
+    # Pilhagem da espada
+    looting: 5
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 995000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'    
+  6:
+    priority: 7
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 5
+    # Pilhagem da espada
+    looting: 6
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 1100000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'     
+  7:
+    priority: 8
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 6
+    # Pilhagem da espada
+    looting: 7
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 1350000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'     
+  8:
+    priority: 9
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 7
+    # Pilhagem da espada
+    looting: 8
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 1500000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'     
+  9:
+    priority: 10
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 8
+    # Pilhagem da espada
+    looting: 9
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 1850000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'   
+  10:
+    priority: 11
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 9
+    # Pilhagem da espada
+    looting: 10
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 2450000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'             
+  11:
+    priority: 12
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 10
+    # Pilhagem da espada
+    looting: 11
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 2950000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'   
+  12:
+    priority: 13
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 11
+    # Pilhagem da espada
+    looting: 12
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 3530000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'    
+  13:
+    priority: 14
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 12
+    # Pilhagem da espada
+    looting: 13
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price:  4730000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'    
+  14:
+    priority: 15
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 13
+    # Pilhagem da espada
+    looting: 14
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 6330000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'        
+  15:
+    priority: 16
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 14
+    # Pilhagem da espada
+    looting: 15
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 7880000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'       
+  16:
+    priority: 17
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 15
+    # Pilhagem da espada
+    looting: 16
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 9880000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'   
+  17:
+    priority: 18
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 16
+    # Pilhagem da espada
+    looting: 17
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 14580000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'     
+  18:
+    priority: 19
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 17
+    # Pilhagem da espada
+    looting: 18
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 18780000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'           
+  19:
+    priority: 20
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 18
+    # Pilhagem da espada
+    looting: 19
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 22980000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{PlayerPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'    
+  20:
+    priority: 21
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 19
+    # Pilhagem da espada
+    looting: 20
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 25280000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'       
+  21:
+    priority: 22
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 20
+    # Pilhagem da espada
+    looting: 21
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 32570000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'       
+  22:
+    priority: 23
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 21
+    # Pilhagem da espada
+    looting: 22
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 38370000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'       
+  23:
+    priority: 24
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 22
+    # Pilhagem da espada
+    looting: 23
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 45890000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'   
+  24:
+    priority: 25
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 23
+    # Pilhagem da espada
+    looting: 24
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 52460000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'         
+  25:
+    priority: 26
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 24
+    # Pilhagem da espada
+    looting: 25
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 68240000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'     
+  26:
+    priority: 27
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 25
+    # Pilhagem da espada
+    looting: 26
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 72340000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'    
+  27:
+    priority: 28
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 26
+    # Pilhagem da espada
+    looting: 27
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 77420000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'    
+  28:
+    priority: 29
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 27
+    # Pilhagem da espada
+    looting: 28
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 88210000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'  
+  29:
+    priority: 30
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 28
+    # Pilhagem da espada
+    looting: 29
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 97550000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'         
+  30:
+    priority: 31
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 29
+    # Pilhagem da espada
+    looting: 30
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 116470000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'           
+  31:
+    priority: 32
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 30
+    # Pilhagem da espada
+    looting: 31
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 127370000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'   
+  32:
+    priority: 33
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 31
+    # Pilhagem da espada
+    looting: 32
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 143470000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'           
+  33:
+    priority: 34
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 32
+    # Pilhagem da espada
+    looting: 33
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 167570000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'    
+  34:
+    priority: 35
+    # Essa é a última looting disponível?
+    latest: false
+    # Pilhagem necessária para comprar essa
+    looting-needed: 33
+    # Pilhagem da espada
+    looting: 34
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 186280000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'    
+  35:
+    priority: 36
+    # Essa é a última looting disponível?
+    latest: true
+    # Pilhagem necessária para comprar essa
+    looting-needed: 34
+    # Pilhagem da espada
+    looting: 35
+    # Permissão para poder comprar essa espada
+    permission: ''
+    # Display nas mensagens
+    display: '&eEspada Farmadora'
+    # Preços para compra
+    prices:
+      cost1:
+        type: 'PlayerPoints'
+        price: 196170000.0
+        display: 'Ouro'
+    # Configuração da espada no menu
+    menu:
+      buy-item-cant:
+        material: GOLD_SWORD
+        name: '&aEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&cOuro insuficientes.'
+          - ''
+      buy-item-can:
+        material: GOLD_SWORD
+        name: '&eEspada Farmadora'
+        lore:
+          - ''
+          - '&fNível: &7{looting}'
+          - '&fPreço: &6✪{yPoints}'
+          - ''
+          - '&aClique para comprar.'
+          - ''
+    # Configuração da espada
+    item:
+      material: GOLD_SWORD
+      name: '&eEspada Farmadora'
+      glow: true
+      lore:
+        - '&7Inquebrável ∞'
+        - '&7Pilhagem {looting}'
+      enchants:
+        - 'DAMAGE_ALL:5'             

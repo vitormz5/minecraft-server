@@ -1,0 +1,31 @@
+economies:
+  Money:
+    provider: 'Money'
+    display: 'Dinheiro'
+    abbreviated: 'coins'
+    allow-offline: true
+    permission: ''
+    item-settings:
+      material: '209299a117bee88d3262f6ab98211fba344ecae39b47ec848129706dedc81e4f'
+      name: '&aEconomia'
+      lore:
+        - ''
+        - ' &7Tipo de economia: &fMoney&7.'
+        - ' &7Valor atual: &f{value}&7.'
+        - ''
+        - '&aClique para alterar'
+  yMinas:
+    provider: 'yMinas'
+    display: 'Minerais'
+    abbreviated: 'minerais'
+    allow-offline: true
+    permission: ''
+    item-settings:
+      material: '209299a117bee88d3262f6ab98211fba344ecae39b47ec848129706dedc81e4f'
+      name: '&aEconomia'
+      lore:
+        - ''
+        - ' &7Tipo de economia: &fMinerais&7.'
+        - ' &7Valor atual: &f{value}&7.'
+        - ''
+        - '&aClique para alterar'

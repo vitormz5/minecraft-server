@@ -1,0 +1,24 @@
+uuid: 0b134c93-af42-3ab1-8010-304cd67a21b1
+timestamps:
+  login: 1495659720015
+  logout: 1495660059067
+ipAddress: 187.75.76.37
+lastlocation:
+  world: world
+  x: 363.9618843067354
+  y: 198.15372961758862
+  z: 368.8752260716679
+  yaw: -214.6501
+  pitch: 7.9499936
+logoutlocation:
+  world: world
+  x: 367.52454809904685
+  y: 202.0
+  z: 365.73631957419065
+  yaw: 115.8
+  pitch: 0.60001266
+ban:
+  reason: |-
+    §4Banned:
+    §rkill-aura 1 segundo
+  timeout: 0

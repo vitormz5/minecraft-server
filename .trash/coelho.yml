@@ -1,0 +1,33 @@
+egg:
+  material: '383:101'
+  name: '&f&lBOSS COELHO'
+  lore: [ '&fHP: &4❤&c300K&f.', '&fQuantia: &7{amount}' ]
+entity: 'RABBIT'
+health: 300000
+name: '&f&lBOSS COELHO &7x{stack}'
+sword-hit: true
+custom-entity:
+  enabled: false
+  entity: 'Boxer.mpet'
+message:
+  kill:
+    actionbar: '&c-{stack} &f&lBOSS COELHO.'
+    title: '&c-{stack} &f&lBOSS COELHO.'
+    chat: |
+
+      &f&lBOSS COELHO: &7Parabéns guerreiro, você conseguiu me matar. Recolha suas recompensas no &f&n/boss&7.
+  hit:
+    actionbar: '&f&lBOSS COELHO &7(x{stack}) > &c❤ {health} &4[-{damage}] {progressbar}'
+    title: ''
+    chat: ''
+  interact:
+    actionbar: '&f&lBOSS COELHO &7(x{stack}) > &c❤ {health} {progressbar}'
+    title: ''
+    chat: ''
+effects:
+  e1:
+    chance: 2.5
+    list: [ 'FOGO:10', 'EXPLOSAO:1', 'EMPURRAR:3' ]
+reward-amount: 1
+reward-ground: false
+rewards: [ '100,Reco16', '25,Reco17', '100,Reco18' ]

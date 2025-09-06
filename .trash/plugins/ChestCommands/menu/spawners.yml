@@ -1,0 +1,201 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  name: 'Spawners'
+
+  rows: 5
+  
+  type: CHEST
+
+  command: 'spawners2'
+ 
+  open-action: ''
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+vaca:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Vaca'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações do gerador'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+    - '&5│ &fRank necessario: &b10'
+    - ''
+    - '&5Informações de compra'
+    - '&5│ &fBotão direito: &7Comprar 1&f.'
+    - '&5│ &fBotão esquerdo: &7Escolher quantia&f.'
+  ID: 334
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 11
+ovelha:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Ovelha'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+  ID: 423
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 12
+Coelho:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Coelho'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+  ID: 415
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 13
+Cavalo:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Cavalo'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+  ID: 260
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 14
+Zumbi:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Zumbi'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+  ID: 367
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 15
+Esqueleto:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Esqueleto'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+  ID: 352
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 20
+aranha:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Aranha'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+  ID: 30
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 21
+Blaze:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Blaze'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+  ID: 369
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 22
+slime:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Slime'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+  ID: 341
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 23
+Enderman:
+  LEFT-CLICK-COMMAND: 'teste'
+  RIGHT-CLICK-COMMAND: 'teste'
+  NAME: '&5Enderman'
+  LORE:
+    - '&7Este gerador lhe'
+    - '&7dará muitos coins!'
+    - ''
+    - '&8▸ &fCusto: &2$&f170K'
+    - ''
+    - '&5Informações'
+    - '&5│ &fPreço por drop: &2$&f1,28'
+    - '&5│ &fSeu desconto: &8(-10%)'
+  ID: 368
+  SKULL-URL: ''  
+  DATA-VALUE: 0
+  SLOT: 24

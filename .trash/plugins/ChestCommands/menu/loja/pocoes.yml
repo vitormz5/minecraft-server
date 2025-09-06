@@ -1,0 +1,87 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  name: 'Loja - Pocoes'
+
+  rows: 4
+  
+  type: CHEST
+
+  command: ''
+
+  auto-refresh: 5
+ 
+  open-action: ''
+ 
+  open-with-item:
+    id: wool:1
+    left-click: false
+    right-click: false
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+capiroto:
+  LEFT-CLICK-COMMAND: 'give: 322:1, 8'
+  RIGHT-CLICK-COMMAND: 'give: 322:1, 8'
+  NAME: '&eMaca Dourada'
+  ID: '322'
+  DATA-VALUE: 1
+  PRICE: 5000000
+  LORE:
+    - '&7'
+    - '&7Preco: &a5.000.000'
+    - '&7Quantidade: &fx8'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 12
+  KEEP-OPEN: true
+forcaII:
+  LEFT-CLICK-COMMAND: 'give: 373:8233, 1'
+  RIGHT-CLICK-COMMAND: 'give: 311, 1'
+  NAME: '&eForca II'
+  ID: '373'
+  DATA-VALUE: 8233
+  PRICE: 450000
+  LORE:
+    - '&7'
+    - '&7Preco: &a450.000'
+    - '&7Quantidade: &fx1'
+    - '&7Tempo: &a1:30'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 13
+  KEEP-OPEN: true
+  HIDE-ATTRIBUTES: true
+velocidadeII:
+  LEFT-CLICK-COMMAND: 'give: 373:8226, 1'
+  RIGHT-CLICK-COMMAND: 'give: 373:8226, 1'
+  NAME: '&eVelocidade II'
+  ID: '373'
+  DATA-VALUE: 8226
+  PRICE: 450000
+  LORE:
+    - '&7'
+    - '&7Preco: &a450.000'
+    - '&7Quantidade: &fx1'
+    - '&7Tempo: &a1:30'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 14
+  KEEP-OPEN: true
+  HIDE-ATTRIBUTES: true
+voltar:
+  LEFT-CLICK-COMMAND: 'open: loja.yml'
+  RIGHT-CLICK-COMMAND: 'open: loja.yml'
+  NAME: '&cVoltar'
+  ID: 'ARROW'
+  SLOT: 31

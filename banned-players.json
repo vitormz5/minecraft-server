@@ -1,0 +1,34 @@
+[
+  {
+    "uuid": "4f82ea50-d1d2-3dc4-8a93-810d301992b7",
+    "name": "LucasMine_PvP",
+    "created": "2025-07-04 11:41:25 +0000",
+    "source": "oDavink",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "5cf38495-85f6-31c4-bcc0-deda20609c71",
+    "name": "yT0x1PvP_",
+    "created": "2025-07-04 13:02:24 +0000",
+    "source": "oDavink",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "9ac5ba5e-4b56-49b6-ba95-e158056ef383",
+    "name": "Unknown",
+    "created": "2025-06-18 02:31:34 +0000",
+    "source": "ManoSlower",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "ffb03c6c-a274-3f9d-aeea-c1b899c3049d",
+    "name": "Souzahhh",
+    "created": "2025-07-04 22:47:55 +0000",
+    "source": "ManoSlower",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  }
+]

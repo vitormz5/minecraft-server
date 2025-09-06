@@ -1,0 +1,52 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  name: 'Loja - Farm'
+
+  rows: 4
+  
+  type: CHEST
+
+  command: ''
+
+  auto-refresh: 5
+ 
+  open-action: ''
+ 
+  open-with-item:
+    id: wool:1
+    left-click: false
+    right-click: false
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+cacto:
+  LEFT-CLICK-COMMAND: 'give: 392, 4'
+  RIGHT-CLICK-COMMAND: 'give: 392, 4'
+  NAME: '&eBatata'
+  ID: '392'
+  PRICE: 9000000
+  LORE:
+    - '&7'
+    - '&7Preco: &a9M'
+    - '&7Quantidade: &fx4'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 13
+  KEEP-OPEN: true
+voltar:
+  LEFT-CLICK-COMMAND: 'open: loja.yml'
+  RIGHT-CLICK-COMMAND: 'open: loja.yml'
+  NAME: '&cVoltar'
+  ID: 'ARROW'
+  SLOT: 31

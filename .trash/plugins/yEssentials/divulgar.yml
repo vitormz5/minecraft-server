@@ -1,0 +1,21 @@
+Delay: 600
+Divulgar:
+  video:
+    Permissao: 'divulgar.video'
+    Title: ''
+    Actionbar: ''
+    Som: 'LEVEL_UP'
+    Chat: |
+
+      &eO nosso parceiro &f{player} &eestá divulgando um vídeo:
+      &f{link}
+
+  live:
+    Permissao: 'divulgar.live'
+    Title: ''
+    Actionbar: ''
+    Som: 'LEVEL_UP'
+    Chat: |
+
+      &eO nosso parceiro &f{player} &eestá divulgando uma live:
+      &f{link}

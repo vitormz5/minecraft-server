@@ -1,0 +1,33 @@
+egg:
+  material: '383:68'
+  name: '&3&lBOSS GUARDIAN'
+  lore: [ '&fHP: &4❤&c150K&f.', '&fQuantia: &7{amount}' ]
+entity: 'GUARDIAN'
+health: 150000
+name: '&3&lBOSS GUARDIAN &7x{stack}'
+sword-hit: true
+custom-entity:
+  enabled: false
+  entity: 'Boxer.mpet'
+message:
+  kill:
+    actionbar: '&c-{stack} &3&lBOSS GUARDIAN.'
+    title: '&c-{stack} &3&lBOSS GUARDIAN.'
+    chat: |
+
+      &3&lBOSS GUARDIAN: &7Parabéns guerreiro, você conseguiu me matar. Recolha suas recompensas no &f&n/boss&7.
+  hit:
+    actionbar: '&3&lBOSS GUARDIAN &7(x{stack}) > &c❤ {health} &4[-{damage}] {progressbar}'
+    title: ''
+    chat: ''
+  interact:
+    actionbar: '&3&lBOSS GUARDIAN &7(x{stack}) > &c❤ {health} {progressbar}'
+    title: ''
+    chat: ''
+effects:
+  e1:
+    chance: 25.0
+    list: [ 'FOGO:10', 'EXPLOSAO:1', 'EMPURRAR:3' ]
+reward-amount: 1
+reward-ground: false
+rewards: [ '100,Reco5', '100,Reco10', '100,Reco15' ]

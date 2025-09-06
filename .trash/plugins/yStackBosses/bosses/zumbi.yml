@@ -1,0 +1,33 @@
+egg:
+  material: '383:54'
+  name: '&3&lBOSS ZUMBI'
+  lore: [ '&fVida: &4❤&c5K&f.', '&fQuantia: &7{amount}' ]
+entity: 'ZOMBIE'
+health: 5000
+name: '&3&lBOSS ZUMBI &7x{stack}'
+sword-hit: true
+custom-entity:
+  enabled: false
+  entity: 'Boxer.mpet'
+message:
+  kill:
+    actionbar: '&c-{stack} &3&lBOSS ZUMBI.'
+    title: '&c-{stack} &3&lBOSS ZUMBI.'
+    chat: |
+
+      &3&lBOSS ZUMBI: &7Parabéns guerreiro, você conseguiu me matar. Recolha suas recompensas no &f&n/boss&7.
+  hit:
+    actionbar: '&3&lBOSS ZUMBI &7(x{stack}) > &c❤ {health} &4[-{damage}] {progressbar}'
+    title: ''
+    chat: ''
+  interact:
+    actionbar: '&3&lBOSS ZUMBI &7(x{stack}) > &c❤ {health} {progressbar}'
+    title: ''
+    chat: ''
+effects:
+  e1:
+    chance: 2.5
+    list: [ 'FOGO:10', 'EXPLOSAO:1', 'EMPURRAR:3' ]
+reward-amount: 1
+reward-ground: false
+rewards: [ '100,limite15', '100,gemas750', '100,ouro10', '100,miner1' ]

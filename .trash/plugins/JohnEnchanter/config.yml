@@ -1,0 +1,133 @@
+######################################################################################################################
+#░░░░░██╗░█████╗░██╗░░██╗███╗░░██╗  ███████╗███╗░░██╗░█████╗░██╗░░██╗░█████╗░███╗░░██╗████████╗███████╗██████╗░#
+#░░░░░██║██╔══██╗██║░░██║████╗░██║  ██╔════╝████╗░██║██╔══██╗██║░░██║██╔══██╗████╗░██║╚══██╔══╝██╔════╝██╔══██╗#
+#░░░░░██║██║░░██║███████║██╔██╗██║  █████╗░░██╔██╗██║██║░░╚═╝███████║███████║██╔██╗██║░░░██║░░░█████╗░░██████╔╝#
+#██╗░░██║██║░░██║██╔══██║██║╚████║  ██╔══╝░░██║╚████║██║░░██╗██╔══██║██╔══██║██║╚████║░░░██║░░░██╔══╝░░██╔══██╗#
+#╚█████╔╝╚█████╔╝██║░░██║██║░╚███║  ███████╗██║░╚███║╚█████╔╝██║░░██║██║░░██║██║░╚███║░░░██║░░░███████╗██║░░██║#
+#░╚════╝░░╚════╝░╚═╝░░╚═╝╚═╝░░╚══╝  ╚══════╝╚═╝░░╚══╝░╚════╝░╚═╝░░╚═╝╚═╝░░╚═╝╚═╝░░╚══╝░░░╚═╝░░░╚══════╝╚═╝░░╚═╝#
+#                                                                                                                    #
+#Spigot link: https://www.spigotmc.org/resources/john-enchanter.91324                                                #
+#Discord server: https://discord.gg/ME8Jav5TP5                                                                       #
+######################################################################################################################
+
+#Please don't Change this
+CONFIG-VERSION: 3
+
+#Case true only players with the permission "johnenchanter.enchantcommand" will can open the
+#EnchantingTable menu with /enchant
+PERMISSION-FOR-ENCHANT-COMMAND: true
+
+#Case true only players with the permission "johnenchanter.anvilcommand" will can open the
+#Anvil menu with /anvil
+PERMISSION-FOR-ANVIL-COMMAND: true
+
+#Material List: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+#Inventory Backgrounds.
+ENCHANTING-BACKGROUND-ITEM: BLACK_STAINED_GLASS_PANE
+ANVIL-BACKGROUND-ITEM: BLACK_STAINED_GLASS_PANE
+FALSE-MOLDURE-ITEM: RED_STAINED_GLASS_PANE
+TRUE-MOLDURE-ITEM: LIME_STAINED_GLASS_PANE
+
+#Inventory names
+ENCHANTING-INVENTORY-NAME: 'Encantador'
+ANVIL-INVENTORY-NAME: 'Bigorna'
+
+#Here you change the Enchantments names show by the Enchantment Table
+ENCHANTING-NAMES:
+  ARROW_DAMAGE: '&9- Força'
+  ARROW_KNOCKBACK: '&9- Impacto'
+  ARROW_FIRE: '&9- Chamas'
+  ARROW_INFINITE: '&9- Infinidade'
+  BINDING_CURSE: '&9- Curse of Binding'
+  CHANNELING: '&9- Channeling'
+  DAMAGE_ALL: '&9- Afiação'
+  DAMAGE_ARTHROPODS: '&9- Ruínas dos artrópodes'
+  DAMAGE_UNDEAD: '&9- Smite'
+  DEPTH_STRIDER: '&9- Passos profundos'
+  DIG_SPEED: '&9- Eficiência'
+  DURABILITY: '&9- Inquebrável'
+  FIRE_ASPECT: '&9- Aspecto flamejante'
+  FROST_WALKER: '&9- Frost Walker'
+  IMPALING: '&9- Impaling'
+  KNOCKBACK: '&9- Repulsão'
+  LOOT_BONUS_BLOCKS: '&9- Fortuna'
+  LOOT_BONUS_MOBS: '&9- Looting'
+  LOYALTY: '&9- Loyalty'
+  LUCK: '&9- Sorte do Mar'
+  LURE: '&9- Isca'
+  MENDING: '&9- Mendign'
+  MULTISHOT: '&9- Multi Shot'
+  OXYGEN: '&9- Respiração'
+  PIERCING: '&9- Piercing'
+  PROTECTION_ENVIRONMENTAL: '&9- Proteção'
+  PROTECTION_EXPLOSIONS: '&9- Proteção contra explosões'
+  PROTECTION_FALL: '&9- Peso pena'
+  PROTECTION_FIRE: '&9- Proteção contra fogo'
+  PROTECTION_PROJECTILE: '&9- Proteção contra projéteis'
+  QUICK_CHARGE: '&9- Quick Charge'
+  RIPTIDE: '&9- Riptide'
+  SILK_TOUCH: '&9- Toque Suave'
+  SOUL_SPEED: '&9- Soul Speed'
+  SWEEPING_EDGE: '&9- Sweeping Edge'
+  THORNS: '&9- Espinhos'
+  VANISHING_CURSE: '&9- Vanishing Curse'
+  WATER_WORKER: '&9- Water Worker'
+
+#Here you change the Enchantments max levels
+ENCHANTING-MAX-LEVELS:
+  ARROW_DAMAGE: 10
+  ARROW_KNOCKBACK: 10
+  ARROW_FIRE: 10
+  ARROW_INFINITE: 10
+  BINDING_CURSE: 10
+  CHANNELING: 10
+  DAMAGE_ALL: 10
+  DAMAGE_ARTHROPODS: 10
+  DAMAGE_UNDEAD: 10
+  DEPTH_STRIDER: 10
+  DIG_SPEED: 10
+  DURABILITY: 10
+  FIRE_ASPECT: 10
+  FROST_WALKER: 10
+  IMPALING: 10
+  KNOCKBACK: 10
+  LOOT_BONUS_BLOCKS: 10
+  LOOT_BONUS_MOBS: 10
+  LOYALTY: 10
+  LUCK: 10
+  LURE: 10
+  MENDING: 10
+  MULTISHOT: 10
+  OXYGEN: 10
+  PIERCING: 10
+  PROTECTION_ENVIRONMENTAL: 10
+  PROTECTION_EXPLOSIONS: 10
+  PROTECTION_FALL: 10
+  PROTECTION_FIRE: 10
+  PROTECTION_PROJECTILE: 10
+  QUICK_CHARGE: 10
+  RIPTIDE: 10
+  SILK_TOUCH: 10
+  SOUL_SPEED: 10
+  SWEEPING_EDGE: 10
+  THORNS: 10
+  VANISHING_CURSE: 10
+  WATER_WORKER: 10
+
+#The enchantments (showed in enchantment table) levels will convert to roman numbers?
+#Example: if true = Fortune III, if false = Fortune 3
+USE-ROMAN-NUMBERS: true
+
+#If true players without permission for interact, like in a protected area or a plot,
+#in short, if the Interact Event is canceled, the enchanting Table or Anvil will not
+#open the GUI when interacted on it
+NOT-OPEN-IF-CANCELED: false
+
+#Open default enchantment table or anvil if the Interact Event is cancelled?
+OPEN-DEFAULT-IF-CANCELLED: false
+
+#Only enchantment tables placed by a player with permission johnenchanter.place will open the JohnEnchanter's enchant menu
+ONLY-PERM-PLACED-ENCHANT: false
+
+#Only anvils placed by a player with permission johnenchanter.place will open the JohnEnchanter's anvil menu
+ONLY-PERM-PLACED-ANVIL: false

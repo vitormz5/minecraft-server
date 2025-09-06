@@ -1,0 +1,88 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  name: 'Loja de Ouro - Keys'
+
+  rows: 4
+  
+  type: CHEST
+
+  command: ''
+ 
+  open-action: ''
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+zumbi:
+  LEFT-CLICK-COMMAND: 'console: givecrate {player} vip 1 item'
+  RIGHT-CLICK-COMMAND: 'console: givecrate {player} vip 1 item'
+  KEEP-OPEN: true
+  NAME: '&aKey VIP'
+  LORE:
+    - ''
+    - '&fPreço: &75K'
+  ID: TRIPWIRE_HOOK
+  POINTS: 5000
+  SKULL-URL: 'http://textures.minecraft.net/texture/1ed80bf99dfb075192b02a5dd6bf91eddd4cb1f481892321211fe2142d9df22c'  
+  DATA-VALUE: 0
+  SLOT: 10
+aranha:
+  LEFT-CLICK-COMMAND: 'console: givecrate {player} limite 1 item'
+  RIGHT-CLICK-COMMAND: 'console: givecrate {player} limite 1 item'
+  KEEP-OPEN: true
+  NAME: '&bKey Limite'
+  LORE:
+    - ''
+    - '&fPreço: &73K'
+  ID: TRIPWIRE_HOOK
+  POINTS: 3000
+  SKULL-URL: 'http://textures.minecraft.net/texture/1ed80bf99dfb075192b02a5dd6bf91eddd4cb1f481892321211fe2142d9df22c'  
+  DATA-VALUE: 0
+  SLOT: 12
+pigman:
+  LEFT-CLICK-COMMAND: 'console: givecrate {player} cyber 1 item'
+  RIGHT-CLICK-COMMAND: 'console: givecrate {player} cyber 1 item'
+  KEEP-OPEN: true
+  NAME: '&bKey Cyber'
+  LORE:
+    - ''
+    - '&fPreço: &78K'
+  ID: TRIPWIRE_HOOK
+  POINTS: 8000
+  SKULL-URL: 'http://textures.minecraft.net/texture/1ed80bf99dfb075192b02a5dd6bf91eddd4cb1f481892321211fe2142d9df22c'  
+  DATA-VALUE: 0
+  SLOT: 14
+boss:
+  LEFT-CLICK-COMMAND: 'console: givecrate {player} boss 1 item'
+  RIGHT-CLICK-COMMAND: 'console: givecrate {player} boss 1 item'
+  KEEP-OPEN: true
+  NAME: '&2Key Boss'
+  LORE:
+    - ''
+    - '&fPreço: &76K'
+  ID: TRIPWIRE_HOOK
+  POINTS: 6000
+  SKULL-URL: 'http://textures.minecraft.net/texture/1ed80bf99dfb075192b02a5dd6bf91eddd4cb1f481892321211fe2142d9df22c'  
+  DATA-VALUE: 0
+  SLOT: 16
+shop:
+  LEFT-CLICK-COMMAND: 'open: shop.yml'
+  RIGHT-CLICK-COMMAND: 'open: shop.yml'
+  NAME: '&cVoltar'
+  LORE:
+    - '&7Clique para voltar para o menu anterior!'
+  ID: ARROW
+  SKULL-URL: 'http://textures.minecraft.net/texture/2eb4357edae429fbad95f32812625c6112cf17ad9646a6e8e7e03666eb954ac8'  
+  DATA-VALUE: 0
+  SLOT: 31

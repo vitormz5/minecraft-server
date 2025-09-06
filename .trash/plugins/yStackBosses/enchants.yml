@@ -1,0 +1,78 @@
+enchants:
+  damage:
+    order: 1
+    display: 'Dano'
+    # Aparecer no menu de evolução
+    menu: true
+    can: # quando puder evoluir
+      material: '351:1'
+      name: '&cDano'
+      lore:
+        - ''
+        - '&c&l│ &fDano atual: &c{actual}❤'
+        - '&c&l│ &fDano próximo: &c{next}❤'
+        - ''
+        - '&c&l│ &fCusto: &6{money} &fde &6ouro&f.'
+        - ''
+        - '&c&l│ &4Botão &fesquerdo &4para evoluir&f.'
+    can-not: # quando não puder evoluir
+      material: '351:1'
+      name: '&cDano'
+      Lore:
+        - ''
+        - '&c&l│ &fDano atual: &c{actual}❤'
+        - '&c&l│ &fDano próximo: &c{next}❤'
+        - ''
+        - '&c&l│ &fCusto: &6{money} &fde &6ouro&f.'
+        - ''
+        - '&cVocê não tem coins suficientes.'
+    max: # quando já estiver no máximo
+      material: '351:1'
+      name: '&cDano'
+      Lore:
+        - ''
+        - '&c&l│ &fDano atual: &c{actual}❤'
+        - ''
+        - '&cVocê já está no máximo.'
+    book:
+      material: DIAMOND_SWORD
+      name: '&cDano'
+      Lore:
+        - ''
+        - '&c&l│ &fDano: &c{amount}❤&f.'
+        - ''
+        - '&aClique na espada para adicionar.'
+  stack:
+    order: 2
+    display: 'Stack'
+    menu: true
+    can: # quando puder evoluir
+      material: 421
+      name: '&3Kill-Stack'
+      lore:
+        - ''
+        - '&3&l│ &fStack atual: &bx{actual}'
+        - '&3&l│ &fStack próximo: &bx{next}'
+        - ''
+        - '&3&l│ &fCusto: &6{money} &fde &6ouro&f.'
+        - ''
+        - '&3&l│ &bBotão &fesquerdo &bpara evoluir&f.'
+    can-not: # quando não puder evoluir
+      material: 421
+      name: '&bStack'
+      Lore:
+        - ''
+        - '&3&l│ &fStack atual: &bx{actual}'
+        - '&3&l│ &fStack próximo: &bx{next}'
+        - ''
+        - '&3&l│ &fCusto: &6{money} &fde &6ouro&f.'
+        - ''
+        - '&cVocê não tem coins suficientes.'
+    max: # quando já estiver no máximo
+      material: 421
+      name: '&bStack'
+      Lore:
+        - ''
+        - '&3&l│ &fStack atual: &bx{actual}'
+        - ''
+        - '&cVocê já está no máximo.'

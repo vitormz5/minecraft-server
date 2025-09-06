@@ -1,0 +1,34 @@
+[
+  {
+    "uuid": "a94625fd-801b-3c40-81c7-fe31a436e248",
+    "name": "rxGREMISTA",
+    "created": "2024-08-03 13:45:48 +0000",
+    "source": "Oniipotente",
+    "expires": "forever",
+    "reason": "nuker"
+  },
+  {
+    "uuid": "be0b2429-02a9-3e65-9e88-be43904682b2",
+    "name": "aa",
+    "created": "2024-07-01 12:03:50 +0000",
+    "source": "DinnerBANIDO",
+    "expires": "forever",
+    "reason": "1"
+  },
+  {
+    "uuid": "9f625a47-5388-3602-9368-fe61e819730e",
+    "name": "or",
+    "created": "2024-05-31 15:46:57 +0000",
+    "source": "EoZeusBATATA",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "d5a16033-c0e5-3055-a639-184d2ac8c784",
+    "name": "TremeShift",
+    "created": "2024-06-18 18:49:47 +0000",
+    "source": "EoZeusBATATA",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  }
+]

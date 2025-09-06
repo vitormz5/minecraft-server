@@ -1,0 +1,573 @@
+ranks:
+  rank_0:
+    order: 1
+    tag: '&b✬0'
+    name: 'Rank 0'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 0.0
+      price2:
+        provider: 'yrankup'
+        price: 0.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_1:
+    order: 2
+    tag: '&b✬1'
+    name: 'Rank 1'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 25000000.0
+      price2:
+        provider: 'yrankup'
+        price: 900000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬1&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_2:
+    order: 3
+    tag: '&b✬2'
+    name: 'Rank 2'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 100000000.0
+      price2:
+        provider: 'yrankup'
+        price: 2500000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬2&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_3:
+    order: 4
+    tag: '&b✬3'
+    name: 'Rank 3'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 250000000.0
+      price2:
+        provider: 'yrankup'
+        price: 5000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬3&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_4:
+    order: 5
+    tag: '&b✬4'
+    name: 'Rank 4'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 500000000.0
+      price2:
+        provider: 'yrankup'
+        price: 7000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬4&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_5:
+    order: 6
+    tag: '&b✬5'
+    name: 'Rank 5'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 1000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 9000000.0
+    rankup:
+      command: [ 'lp user {player} permission set bonus.mina.1', 'darvip {player} vip 1' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬5&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_6:
+    order: 7
+    tag: '&b✬6'
+    name: 'Rank 6'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 25000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 12000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬6&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_7:
+    order: 8
+    tag: '&b✬7'
+    name: 'Rank 7'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 100000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 15000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬7&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_8:
+    order: 9
+    tag: '&b✬8'
+    name: 'Rank 8'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 250000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 18000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬8&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_9:
+    order: 10
+    tag: '&b✬9'
+    name: 'Rank 9'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 500000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 23000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬9&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_10:
+    order: 11
+    tag: '&b✬10'
+    name: 'Rank 10'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 1000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 28000000.0
+    rankup:
+      command: [ 'lp user {player} permission set bonus.mina.2', 'darvip {player} vip+ 1' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬10&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_11:
+    order: 12
+    tag: '&b✬11'
+    name: 'Rank 11'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 25000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 35000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬11&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_12:
+    order: 13
+    tag: '&b✬12'
+    name: 'Rank 12'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 100000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 45000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬12&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_13:
+    order: 14
+    tag: '&b✬13'
+    name: 'Rank 13'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 250000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 57000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬13&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_14:
+    order: 15
+    tag: '&b✬14'
+    name: 'Rank 14'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 500000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 65000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬14&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_15:
+    order: 16
+    tag: '&b✬15'
+    name: 'Rank 15'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 1000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 72000000.0
+    rankup:
+      command: [ 'lp user {player} permission set bonus.mina.3', 'darvip {player} mvp 1' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬15&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_16:
+    order: 17
+    tag: '&b✬16'
+    name: 'Rank 16'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 25000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 90000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬16&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_17:
+    order: 18
+    tag: '&b✬17'
+    name: 'Rank 17'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 100000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 100000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬17&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_18:
+    order: 19
+    tag: '&b✬18'
+    name: 'Rank 18'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 250000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 130000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬18&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_19:
+    order: 20
+    tag: '&b✬19'
+    name: 'Rank 19'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 500000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 160000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬19&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_20:
+    order: 21
+    tag: '&b✬20'
+    name: 'Rank 20'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 1000000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 190000000.0
+    rankup:
+      command: [ 'lp user {player} permission set bonus.mina.4', 'darvip {player} elite 2' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬20&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_21:
+    order: 22
+    tag: '&b✬21'
+    name: 'Rank 21'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 25000000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 230000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬21&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_22:
+    order: 23
+    tag: '&b✬22'
+    name: 'Rank 22'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 100000000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 270000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬22&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_23:
+    order: 24
+    tag: '&b✬23'
+    name: 'Rank 23'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 250000000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 320000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬23&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_24:
+    order: 25
+    tag: '&b✬24'
+    name: 'Rank 24'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 500000000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 400000000.0
+    rankup:
+      command: [ '' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬24&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''
+  rank_25:
+    order: 26
+    tag: '&b✬25'
+    name: 'Rank 25'
+    release-date: '01/01/2020-10:00'
+    prices:
+      price1:
+        provider: 'money'
+        price: 1000000000000000000000.0
+      price2:
+        provider: 'yrankup'
+        price: 500000000.0
+    rankup:
+      command: [ 'lp user {player} permission set bonus.mina.5', 'darvip {player} zenith 2' ]
+      messages:
+        chat: ''
+        actionbar: '&b&lRANK! &fO jogador &7{player} &fsubiu para o rank &b✬25&f.'
+        title: ''
+      private-messages:
+        chat: ''
+        actionbar: ''
+        title: ''

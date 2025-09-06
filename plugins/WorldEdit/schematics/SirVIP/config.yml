@@ -1,0 +1,44 @@
+prefix: '&a&lLOJA!'
+anunciar: sim
+comando_para_definir_grupo: lp user @jogador parent set @grupo
+grupo_padrao: default
+usar_comando_para_add_remover_grupo: nao
+comando_para_add_grupo: lp user @jogador parent add @grupo
+comando_para_remover_grupo: lp user @jogador parent remove @grupo
+tamanho_da_chave: 10
+venderchave_anunciar_segundos: 120
+MySQL:
+  ativado: nao
+  Hostname: 0.0.0.0
+  Port: 3306
+  Database: db
+  Username: root
+  Password: ''
+mercadopago:
+  CLIENT_ID: 123
+  CLIENT_SECRET: secrect
+pagseguro:
+  e-mail: email
+  token: token
+paypal:
+  usuario_NVP/SOAP: usuario
+  senha_NVP/SOAP: senha
+  assinatura_NVP/SOAP: assinatura
+grupos:
+  ajudante:
+    estilo: '&eAjudante'
+  Mod:
+    estilo: '&2Mod'
+  sílex:
+    estilo: '&9&lSILEX'
+  premium:
+    estilo: '&2ESMERALDA'
+  mvp:
+    estilo: '&BDIAMANTE'
+  vip:
+    estilo: '&8FERRO'
+  fly:
+    estilo: '&f&lFLY'
+vips:
+chaves:
+

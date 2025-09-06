@@ -1,0 +1,51 @@
+Nome: '&8Transformação'
+Tamanho: 36
+Slots: [11, 12, 14, 15]
+BackSlot: 31
+AnteriorSlot: 18
+ProximoSlot: 26
+Ferramentas:
+  enxada:
+    type: 'DIAMOND_HOE'
+    material: 'DIAMOND_HOE'
+    glow: true
+    name: '&bEnxada'
+    lore:
+      - '&7Altere sua ferramenta por uma'
+      - '&7enxada de diamante.'
+      - ''
+      - '&bClique para alterar.'
+  machado:
+    type: 'DIAMOND_AXE'
+    material: 'DIAMOND_AXE'
+    glow: true
+    name: '&bMachado'
+    lore:
+      - '&7Altere sua ferramenta por um'
+      - '&7machado de diamante.'
+      - ''
+      - '&bClique para alterar.'
+
+  picareta:
+    type: 'DIAMOND_PICKAXE'
+    material: 'DIAMOND_PICKAXE'
+    glow: true    
+    name: '&bPicareta'
+    lore:
+      - '&7Altere sua ferramenta por uma'
+      - '&7picareta de diamante.'
+      - ''
+      - '&bClique para alterar.'
+
+  pa:
+    type: 'DIAMOND_SPADE'
+    material: 'DIAMOND_SPADE'
+    glow: true    
+    name: '&bMachado de Diamante'
+    lore:
+      - '&7Altere sua ferramenta por'
+      - '&7uma pá de diamante.'
+      - ''
+      - '&bClique para alterar.'            
+
+## CASO QUEIRA CRIAR OUTROS ITENS PARA ENFEITAR TEU MENU, ABAIXO DE ITENS: -> Sair:, COPIE E COLE E MUDE O NOME E AS INFORMAÇÕES :)

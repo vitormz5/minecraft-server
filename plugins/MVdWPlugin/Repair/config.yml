@@ -1,0 +1,8 @@
+# Configurações do plugin Repair
+
+repair-cost-full: 1500       # Custo para reparar todos os itens do inventário
+repair-cost-item: 50        # Custo para reparar apenas o item na mão
+
+repair:
+  use: "repair.use"          # Permissão para usar as placas de reparo
+  sign-create: "repair.sign-create"  # Permissão para criar placas de reparo

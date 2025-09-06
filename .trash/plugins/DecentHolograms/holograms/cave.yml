@@ -1,0 +1,24 @@
+location: caverna:-23.520:212.904:-27.613
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&4&lCAVERNAS &8- &4⚠ &c&lPERIGO ABAIXO! &4⚠'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: Olá &c%player_displayname%&f, você está em um mundo em que existe apenas
+    height: 0.3
+  - content: cavernas, e acada andar que você desce, você encontra mais minerios.
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&fMas tome &ccuidado! &fos mobs da caverna são perigosos.'
+    height: 0.3
+  - content: '&7&nloja.hyramx.net'
+    height: 0.3
+  actions: {}

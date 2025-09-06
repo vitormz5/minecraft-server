@@ -1,0 +1,22 @@
+location: world:0.468:108.000:-46.298
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lCAVERNAS PROFUNDAS!'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&fAo pular no portal abaixo você será jogado para as'
+    height: 0.3
+  - content: '&fprofundezas das cavernas, onde será possivel minerar'
+    height: 0.3
+  - content: '&fcristais e matar mobs para receber diversas recompensas'
+    height: 0.3
+  - content: '&fmas tenha cuidado! Os mobs dão muito dano e pode te matar.'
+    height: 0.3
+  actions: {}

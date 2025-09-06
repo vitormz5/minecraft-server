@@ -1,0 +1,72 @@
+debug-mode: false
+database:
+  storage-type: MYSQL
+  data:
+    host: us5.strawberry.urubuhost.com
+    port: 3306
+    database: 's1161_rankup'
+    username: 'u1161_3DbmOXifBH'
+    password: '@6B=nJ.R@Xh3f!TAGgKPz4pG'
+
+login-delay: 20
+limit:
+  enabled: true
+  max: 1000
+
+general:
+  plot: true
+  radius: 5
+  hit-delay: 0
+  world-blacklist: [ 'none' ]
+  shift-all: false
+  no-shift-all: false
+  kill-maximum: 1000
+
+effects:
+  explosion:
+    sound: 'EXPLODE'
+    particle1: 'LAVA'
+    particle2: 'VILLAGER_ANGRY'
+    particle3: 'CLOUD'
+  poison: 'POISON'
+  confusion: 'CONFUSION'
+  blindness: 'BLINDNESS'
+
+lore:
+  chance: ['', '&6Chance: &f{chance}%', '']
+
+progress-bar:
+  amount: 10
+  symbol: ':'
+  color-yes: '&a'
+  color-no: '&7'
+
+# Livro do encantamento damage
+damage:
+  give-book: '&cVocê deu &71x Livro de Dano {damage}&c para o jogador &f{player}.'
+  received-book: '&cVocê recebeu &71x Livro de Dano {damage}&c.'
+  maximum: '&cVocê não pode encantar esta espada, pois ela já está no máximo, com {damage} em Dano.'
+  converted: '&cVocê compactou todos seus &7Livros de Dano &cem 1&7.'
+  usable-item:
+    material: ENCHANTED_BOOK
+    name: '&cLivro de Dano &7[&4+{damage}&7]'
+    lore:
+      - '&7Utilize este livro para adicionar'
+      - '&7mais &c&lDANO &7a sua matadora.'
+      - ''
+      - '&c&l│ &fDano: &4{damage}'
+# Livro do encantamento damage
+stack:
+  give-book: '&3Você deu &71x Livro de Kill-Stack {stack}&3 para o jogador &f{player}.'
+  received-book: '&3Você recebeu &71x Livro de Kill-Stack {stack}&3.'
+  maximum: '&cVocê não pode encantar esta espada, pois ela já está no máximo, com {stack} em Kill-Stack.'
+  converted: '&3Você compactou todos seus &7Livros de Kill-Stack &3em 1&7.'
+  # Item da sharpness ativável
+  usable-item:
+    material: ENCHANTED_BOOK
+    name: '&3Livro de Kill-Stack &7[&b+{stack}&7]'
+    lore:
+      - '&7Utilize este livro para adicionar'
+      - '&7mais &3&lKILL-STACK &7a sua matadora.'
+      - ''
+      - '&3&l│ &fKill-Stack: &b{stack}'

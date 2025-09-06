@@ -1,0 +1,157 @@
+# 
+# Tipo de formatos de quantia disponíveis: LETRA (K,M,B,T...) e NUMERO (100,00)
+Database:
+  Tipo: MYSQL
+  IP: us5.strawberry.urubuhost.com:3306
+  DB: s1161_rankup
+  User: u1161_3DbmOXifBH
+  Pass: '@6B=nJ.R@Xh3f!TAGgKPz4pG'
+  Debug: true
+Formatacao: LETRA
+Comando:
+  Comando: pesca
+  Aliases: []
+NPC:
+  ID: 923284
+  Skin: TheThunderGod063
+  Holograma:
+    Altura: 3.1
+    Holograma:
+    - '&c-/-'
+Opcoes:
+  Tempo pesca: 90
+  Raio agua: 10
+  Verificar agua: false
+  Mundos permitidos:
+  - world
+  - terrenos
+Compra:
+  Preco: 1.0
+  Mensagem: '&c&lERRO! &cVocê não tem &c&l1 &cde coins.'
+Formatar vara: true
+Delay vara: 30
+NBTTag: ySimplePesca-Vara
+Pescar perm: ''
+Antiafk:
+  Ativar: false
+  Maximo rodadas: 5
+Mensagens:
+  Permissao: '&cVocê não tem permissão para fazer isto.'
+  Permissao pescar: '&cVocê não tem permissão para pescar.'
+  Setado: '&aNPC da pesca setado com sucesso.'
+  Removido: '&aNPC da pesca removido com sucesso'
+  Nao setado: '&cO NPC não está setado.'
+  Nao cadastrada: '&cSua vara de pesca não está cadastrada.'
+  Recebeu: '&aVocê acabou de receber uma vara de pesca.'
+  Desativado automaticamente: '&cVocê parou de pescar por conta do Anti-AFK.'
+  Delay: '&cAguarde {time} para adquirir uma vara novamente.'
+  Local nulo: '&cO local ainda não foi setado.'
+  Teleportado: '&aTeleportado com sucesso para o mundo pesca.'
+  Pescando: '&eVocê já achou {recompensas} recompensas!'
+  Comecou title: ''
+  Parou title: ''
+  Nao encontrado: '&cEste jogador não foi encontrado.'
+  Nao e numero: '&cO argumento não é um número.'
+  Booster recebeu: '&aVocê recebeu {quantia} booster(s) de drops.'
+  Booster deu: '&aVocê deu {quantia} booster(s) de drops para o jogador {player}.'
+  Acabou booster: '&cSeu booster de drops acabou.'
+  Ja esta booster: '&cVocê já está usando um booster.'
+  Ativou booster: '&aVocê ativou um booster de drops na pescaria.'
+  Comecou:
+  - ''
+  - '&b&l PESCARIA'
+  - '&f Você acabou de iniciar a sua pescaria!'
+  - ''
+  Parou:
+  - ''
+  - '&b&l PESCARIA'
+  - '&f Você finalizou a sua pescaria!'
+  - ''
+  Ajuda:
+  - ''
+  - '&b&l PESCARIA - COMANDOS'
+  - '&b /pesca &7- &fAbre o menu principal.'
+  - ''
+Booster:
+  CustomSkull: false
+  URL: ''
+  ID: 384
+  Data: 0
+  Glow: true
+  Name: '&aBônus de Pesca'
+  Lore:
+  - ''
+  - '&fTempo: &a{tempo}'
+  - '&fPorcentagem: &a{bonus}%'
+  - ''
+Ganhar recompensa:
+  Passar todas: true
+  Msgs:
+    Actionbar:
+      Ativar: false
+      Msg: ''
+    Title:
+      Ativar: false
+      Title: ''
+      Subtitle: ''
+    Chat:
+      Ativar: false
+      Msg:
+      - ''
+Evoluiu:
+  Msgs:
+    Actionbar:
+      Ativar: false
+      Msg: ''
+    Title:
+      Ativar: false
+      Title: ''
+      Subtitle: ''
+    Chat:
+      Ativar: false
+      Msg:
+      - ''
+Vara:
+  Glow: false
+  Name: '&bVara &7[Nvl. {nivel}]'
+  Lore:
+  - '&7Veja abaixo as informações'
+  - '&7da sua vara de pesca.'
+  - ''
+  - '&b Informações:'
+  - '&f  Nível: &7{nivel}'
+  - '&f  EXP: &7{tem}/{precisa}'
+Setas:
+  Voltar:
+    CustomSkull: false
+    URL: ''
+    ID: 262
+    Data: 0
+    Glow: true
+    Name: '&cVoltar'
+    Lore:
+    - '&7Clique para voltar ao menu ou página anterior.'
+  Proximo:
+    CustomSkull: false
+    URL: ''
+    ID: 262
+    Data: 0
+    Glow: true
+    Name: '&aPróxima'
+    Lore:
+    - '&7Clique para ir à próxima página.'
+Local: world;-506.4419326450254;130.0;502.569537960948;330.61;3.0466821
+Formats:
+- ''
+- ''
+- K
+- M
+- B
+- T
+- Q
+- QQ
+- S
+- SS
+- O
+- N
+- D

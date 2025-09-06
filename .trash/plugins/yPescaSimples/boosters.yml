@@ -1,0 +1,10 @@
+Boosters:
+   Booster1:
+      Tempo: 120
+      Bonus: 5.0
+   Booster2:
+      Tempo: 120
+      Bonus: 10.0
+   Booster3:
+      Tempo: 120
+      Bonus: 15.0

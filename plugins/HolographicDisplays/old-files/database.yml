@@ -1,0 +1,48 @@
+Dominas:
+  location: Spawn, -1754.644, 166.700, -15088.422
+  lines:
+  - 'ICON: 283'
+  - '&6Prêmios por dominar'
+  - ''
+  - '&7● &a1m &7→ &fReceberá &aTESTE'
+  - '&7● &a5m &7→ &fReceberá &aTESTE'
+  - '&7● &a10m &7→ &fReceberá &aTESTE'
+  - '&7● &a15m &7→ &fReceberá &aTESTE'
+  - '&7● &a30m &7→ &fReceberá &aTESTE'
+  - '&7● &a1h &7→ &fReceberá &aTESTE'
+  - '&7● &a1h e 20m &7→ &fReceberá &aTESTE'
+  - '&7● &a1h e 40m &7→ &fReceberá &aTESTE'
+  - '&7● &a2h &7→ &fReceberá &aTESTE'
+  - '&7● &7 Em breve mais items'
+Mina:
+  location: Spawn, -256.038, 100.700, -17313.929
+  lines:
+  - '&bMina Global'
+Minapvp:
+  location: Spawn, -244.933, 100.700, -17314.013
+  lines:
+  - '&cMinaPvP'
+Minairon:
+  location: Spawn, -244.977, 100.700, -17328.014
+  lines:
+  - '&4Mina Iron'
+Madeira:
+  location: Spawn, -256.093, 100.700, -17327.985
+  lines:
+  - '&6Mina Madeira'
+pesca:
+  location: Spawn, -244.997, 100.700, -17342.008
+  lines:
+  - '&aPesca'
+FPS:
+  location: Spawn, -255.665, 100.700, -17341.969
+  lines:
+  - '&8 Arena FPS'
+terreno:
+  location: Spawn, -245.078, 100.700, -17356.024
+  lines:
+  - '&dTerrenos'
+x1:
+  location: Spawn, -255.810, 100.700, -17355.970
+  lines:
+  - '&4Arena X1'

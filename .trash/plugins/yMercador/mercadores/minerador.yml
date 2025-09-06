@@ -1,0 +1,169 @@
+Comando: minerador
+Permissao: ''
+item-amount: 1
+Horarios:
+- todos-02:00:00,960
+- todos-06:00:00,960
+- todos-08:00:00,960
+- todos-12:00:00,960
+- todos-17:00:00,960
+- todos-19:00:00,960
+- todos-22:00:00,960
+Inventario:
+  Nome: '&4&lMINERADOR CLANDESTINO'
+  Tamanho: 54
+  Paginado:
+    Ativar: true
+    Slots:
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+  Enfeites:
+    exemplo:
+      Slot: -1
+      CustomSkull: false
+      URL: ''
+      ID: STONE
+      Data: 0
+      Glow: false
+      Name: '&7Exemplo de enfeite'
+      Lore: []
+NPCS:
+  ID: 2425235
+  Indisponivel:
+    Ativar: true
+    Skin: Mining
+    Holograma:
+      Altura: 3.5
+      Holograma:
+      - '&4&lMERCADOR CLANDESTINO'
+      - '&cNeste momento estou explorando as'
+      - '&ccavernas incriveis cavernas deste servidor!'
+      - ''
+      - '&aVolte mais tarde.'
+  Disponivel:
+    Skin: Mining
+    Holograma:
+      Altura: 3.5
+      Holograma:
+      - '&4&lMERCADOR CLANDESTINO'
+      - '&aCheguei de viagem das cavernas profundas'
+      - '&acom muitos itens valiosos venha ja comprar!'
+      - ''
+      - '&cClique para abrir o menu.'
+Mensagens:
+  NaoChegou: |
+    §l§f §a
+    &cOps! Parece que o minerador ainda não chegou com novos itens.
+    &cQuando ele chegar, um anúncio será enviado a todos, fique esperto.
+    §l§f §a
+  Chegou: |
+    §l§f §a
+    &4&lMINERADOR CLANDESTINO
+    &fO minerador clandestino chegou!
+    &fVeja seus itens valiosos utilizando
+    &fo comando &4/minerador&f agora mesmo.
+    §l§f §a
+  Foi: |
+    §l§f §a
+    &4&lMINERADOR CLANDESTINO
+    &fO minerador se foi!
+    &fcaso você não tenha comprado nada com ele
+    &fnão se preocupe ele irá voltar em breve.
+    §l§f §a
+  ChegouTitle: ''
+  FoiTitle: ''
+  ChegouActionbar: ''
+  FoiActionbar: ''
+  Setou: '&aVocê setou o NPC do minerador.'
+  Deletou: '&aVocê deletou o NPC do minerador.'
+  NaoSetado: '&cO NPC do minerador não está setado.'
+Itens:
+  item1:
+    Display:
+      Slot: 10
+      CustomSkull: false
+      URL: ''
+      ID: 81
+      Data: 0
+      Glow: false
+      Name: '&2&lCACTO'
+      Lore:
+      - '&7Adquira bastante &2&lCACTOS &7e'
+      - '&7consiga muitos &6&lOUROS &7para'
+      - '&7evoluir no servidor!'
+      - ''
+      - '&2&l│ &fCusto: &9{yeconomias-cristal} Cristais&f.'
+      - '&2&l│ &fSeu desconto: &9{desconto}%&f.'
+      - '&2&l│ &fEstoque atual: &2{estoque}&f.'
+    Comprar:
+      Comandos: []
+      Contabilizar comandos: true
+      Repetir comandos: false
+      Confirmacao: false
+      CompraEsquerdo: true
+      CompraDireito: true
+      Msg: |
+        §l§f §a
+        &4&lMINERADOR CLANDESTINO
+        §l§f §a
+        &6&lPARABÉNS! &fVocê comprou &6x{quantia} &2&lCACTOS &fpor &6{yeconomias-cristal} cristais&f.
+        §l§f §a
+      Digite: |
+        §l§f §a
+        &4&lMINERADOR CLANDESTINO
+        &fDigite a quantia que deseja comprar de &2&lCACTOS&f.
+        §l§f §a
+        &fCusto: &a{yeconomias-cristal} cristais&f.
+        &fSeu desconto: &b{desconto}%&f.
+        §l§f §a
+        &fPara cancelar digite &ncancelar&f.
+        §l§f §a
+      Item:
+        CustomSkull: false
+        URL: ''
+        ID: 81
+        Data: 0
+        Amount: 1
+        Name: ''
+        Glow: false
+        Lore: []
+        Enchants:
+        - ''
+      Chance: 100.0
+      Estoque:
+        Min: 50
+        Max: 250
+      Custos:
+        yeconomias-cristal:
+          Display: Cristais
+          Tipo: yeconomias-cristal
+          Custo: 5000.0
+Tempo restante: 0.0
+Local: world;0.5169876357428874;105.0;-73.43220652198255;1.280136;2.1323688
+EstoqueAtual: []

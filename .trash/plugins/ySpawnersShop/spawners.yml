@@ -1,0 +1,305 @@
+Spawners:
+  1:
+    Item:
+      CustomSkull: true
+      URL: '621668ef7cb79dd9c22ce3d1f3f4cb6e2559893b6df4a469514e667c16aa4'
+      ID: 0
+      Data: 0
+      Glow: false
+      Name: '&2Spawner de Porco'
+      Lore:
+        - '&7Com este spawner você pode obter'
+        - '&7muito dinheiro e tokens.'
+        - ''
+        - '&a Custo p/compra:'
+        - '  &fMoney: &2$&f1.4M'
+        - ''
+        - '&a Custo p/drop:'
+        - '  &fMoney: &2$&f33'
+        - '  &fTokens: &5✞&f2'
+        - ''
+        - '&7Clique com o botão direito para comprar 1'
+        - '&7spawner, com o botão esquerdo para'
+        - '&7escolher uma quantia de spawners e'
+        - '&7com o botão Q para comprar o seu limite.'
+        - ''
+    Display: '&7Porco'
+    Libera em: '01/01/2024-12:00'
+    Deduced: 0
+    Gasto: 1395000.0
+    Comandos:
+      - 'spawner givespawner {player} Porco {quantia}'
+    Rank: '&7[Membro]'
+    Comprar:
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money'
+          Custo: 1395000.0
+      Permissao: ''
+  2:
+    Item:
+      CustomSkull: true
+      URL: '1c60ea704a9017e244ace126f41539e4991ff4df29d612aba5cf85d187b523'
+      ID: 0
+      Data: 0
+      Glow: false
+      Name: '&2Spawner de Jaguatirica'
+      Lore:
+        - '&7Com este spawner você pode obter'
+        - '&7muito dinheiro e tokens.'
+        - ''
+        - '&a Custo p/compra:'
+        - '  &fMoney: &2$&f2.79M'
+        - ''
+        - '&a Custo p/drop:'
+        - '  &fMoney: &2$&f68'
+        - '  &fTokens: &5✞&f2'
+        - ''
+        - '&7Clique com o botão direito para comprar 1'
+        - '&7spawner, com o botão esquerdo para'
+        - '&7escolher uma quantia de spawners e'
+        - '&7com o botão Q para comprar o seu limite.'
+        - ''
+    Display: '&7Jaguatirica'
+    Libera em: '01/01/2025-12:00'
+    Deduced: 0
+    Gasto: 2790000.0
+    Comandos:
+      - 'spawner givespawner {player} Jaguaritica {quantia}'
+    Rank: '&7[Membro]'
+    Comprar:
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money'
+          Custo: 2790000.0
+      Permissao: ''
+  3:
+    Item:
+      CustomSkull: true
+      URL: 'b8bdd0df38511079fbda75a1c6dc1b9b03412118246a237bd5c47faf6e794e12'
+      ID: 0
+      Data: 0
+      Glow: false
+      Name: '&2Spawner de Lobo'
+      Lore:
+        - '&7Com este spawner você pode obter'
+        - '&7muito dinheiro e tokens.'
+        - ''
+        - '&a Custo p/compra:'
+        - '  &fMoney: &2$&f5.4M'
+        - ''
+        - '&a Custo p/drop:'
+        - '  &fMoney: &2$&f139'
+        - '  &fTokens: &5✞&f2'
+        - ''
+        - '&7Clique com o botão direito para comprar 1'
+        - '&7spawner, com o botão esquerdo para'
+        - '&7escolher uma quantia de spawners e'
+        - '&7com o botão Q para comprar o seu limite.'
+        - ''
+    Display: '&7Lobo'
+    Libera em: '01/01/2025-12:00'
+    Deduced: 0
+    Gasto: 5400000.0
+    Comandos:
+      - 'spawner givespawner {player} Lobo {quantia}'
+    Rank: '&7[Membro]'
+    Comprar:
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money'
+          Custo: 5400000.0
+      Permissao: ''
+  4:
+    Item:
+      CustomSkull: true
+      URL: 'ca3582ce4889333dad329e4e24372a03a5daa2c34280c56256af5283edb043f8'
+      ID: 0
+      Data: 0
+      Glow: false
+      Name: '&2Spawner de Galinha'
+      Lore:
+        - '&7Com este spawner você pode obter'
+        - '&7muito dinheiro e tokens.'
+        - ''
+        - '&a Custo p/compra:'
+        - '  &fMoney: &2$&f10.8M'
+        - ''
+        - '&a Custo p/drop:'
+        - '  &fMoney: &2$&f282'
+        - '  &fTokens: &5✞&f2'
+        - ''
+        - '&7Clique com o botão direito para comprar 1'
+        - '&7spawner, com o botão esquerdo para'
+        - '&7escolher uma quantia de spawners e'
+        - '&7com o botão Q para comprar o seu limite.'
+        - ''
+    Display: '&7Galinha'
+    Libera em: '01/01/2025-12:00'
+    Deduced: 0
+    Gasto: 10800000.0
+    Comandos:
+      - 'spawner givespawner {player} Galinha {quantia}'
+    Rank: '&7[Membro]'
+    Comprar:
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money'
+          Custo: 10800000.0
+      Permissao: ''
+  5:
+    Item:
+      CustomSkull: true
+      URL: '3e169af9f73ef00dce0dedf750e482197e4ed5e45f1aedee25e91155afe0e1bd'
+      ID: 0
+      Data: 0
+      Glow: false
+      Name: '&2Spawner de Coelho'
+      Lore:
+        - '&7Com este spawner você pode obter'
+        - '&7muito dinheiro e tokens.'
+        - ''
+        - '&a Custo p/compra:'
+        - '  &fMoney: &2$&f21.6M'
+        - ''
+        - '&a Custo p/drop:'
+        - '  &fMoney: &2$&f568'
+        - '  &fTokens: &5✞&f2'
+        - ''
+        - '&7Clique com o botão direito para comprar 1'
+        - '&7spawner, com o botão esquerdo para'
+        - '&7escolher uma quantia de spawners e'
+        - '&7com o botão Q para comprar o seu limite.'
+        - ''
+    Display: '&7Coelho'
+    Libera em: '01/01/2025-12:00'
+    Deduced: 0
+    Gasto: 21600000.0
+    Comandos:
+      - 'spawner givespawner {player} Coelho {quantia}'
+    Rank: '&7[Membro]'
+    Comprar:
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money'
+          Custo: 21600000.0
+      Permissao: ''
+  6:
+    Item:
+      CustomSkull: true
+      URL: '2f14d79b02e7382f35ebc25b93d564d2327c102d955b5e132b8c6da105ab8d3d'
+      ID: 0
+      Data: 0
+      Glow: false
+      Name: '&2Spawner de Cavalo'
+      Lore:
+        - '&7Com este spawner você pode obter'
+        - '&7muito dinheiro e tokens.'
+        - ''
+        - '&a Custo p/compra:'
+        - '  &fMoney: &2$&f43.2M'
+        - ''
+        - '&a Custo p/drop:'
+        - '  &fMoney: &2$&f1146'
+        - '  &fTokens: &5✞&f2'
+        - ''
+        - '&7Clique com o botão direito para comprar 1'
+        - '&7spawner, com o botão esquerdo para'
+        - '&7escolher uma quantia de spawners e'
+        - '&7com o botão Q para comprar o seu limite.'
+        - ''
+    Display: '&7Cavalo'
+    Libera em: '01/01/2025-12:00'
+    Deduced: 0
+    Gasto: 43200000.0
+    Comandos:
+      - 'spawner givespawner {player} Cavalo {quantia}'
+    Rank: '&7[Membro]'
+    Comprar:
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money'
+          Custo: 43200000.0
+      Permissao: ''
+  7:
+    Item:
+      CustomSkull: true
+      URL: 'a723893df4cfb9c7240fc47b560ccf6ddeb19da9183d33083f2c71f46dad290a'
+      ID: 0
+      Data: 0
+      Glow: false
+      Name: '&2Spawner de Ovelha'
+      Lore:
+        - '&7Com este spawner você pode obter'
+        - '&7muito dinheiro e tokens.'
+        - ''
+        - '&a Custo p/compra:'
+        - '  &fMoney: &2$&f86.4M'
+        - ''
+        - '&a Custo p/drop:'
+        - '  &fMoney: &2$&f2300'
+        - '  &fTokens: &5✞&f2'
+        - ''
+        - '&7Clique com o botão direito para comprar 1'
+        - '&7spawner, com o botão esquerdo para'
+        - '&7escolher uma quantia de spawners e'
+        - '&7com o botão Q para comprar o seu limite.'
+        - ''
+    Display: '&7Ovelha'
+    Libera em: '01/01/2025-12:00'
+    Deduced: 0
+    Gasto: 86400000.0
+    Comandos:
+      - 'spawner givespawner {player} Ovelha {quantia}'
+    Rank: '&7[Membro]'
+    Comprar:
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money'
+          Custo: 86400000.0
+      Permissao: ''
+  8:
+    Item:
+      CustomSkull: true
+      URL: '1ff8f6d00d5b07387584f117c66d698c90c69cedb01a6e69dbb02771c7302d16'
+      ID: 0
+      Data: 0
+      Glow: false
+      Name: '&2Spawner de Creeper'
+      Lore:
+        - '&7Com este spawner você pode obter'
+        - '&7muito dinheiro e tokens.'
+        - ''
+        - '&a Custo p/compra:'
+        - '  &fMoney: &2$&f172.8M'
+        - ''
+        - '&a Custo p/drop:'
+        - '  &fMoney: &2$&f4620'
+        - '  &fTokens: &5✞&f2'
+        - ''
+        - '&7Clique com o botão direito para comprar 1'
+        - '&7spawner, com o botão esquerdo para'
+        - '&7escolher uma quantia de spawners e'
+        - '&7com o botão Q para comprar o seu limite.'
+        - ''
+    Display: '&7Creeper'
+    Libera em: '01/01/2025-12:00'
+    Deduced: 0
+    Gasto: 172800000.0
+    Comandos:
+      - 'spawner givespawner {player} Creeper {quantia}'
+    Rank: '&7[Membro]'
+    Comprar:
+      Custos:
+        Custo1:
+          Display: 'Money'
+          Tipo: 'Money'
+          Custo: 172800000.0
+      Permissao: ''

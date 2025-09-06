@@ -1,0 +1,110 @@
+#
+#    /\/\   ___ _ __  _   _ ___
+#   /    \ / _ \ '_ \| | | / __|
+#  / /\/\ \  __/ | | | |_| \__ \
+#  \/    \/\___|_| |_|\__,_|___/
+#
+# Sistema de menus.
+
+# Setas dos menus.
+arrows:
+  back:
+    material: 'ARROW:0'
+    name: '&cVoltar'
+    lore: ['&7Clique para voltar ao menu anterior.']
+  previous:
+    material: 'ARROW:0'
+    name: '&cAnterior'
+    lore: ['&7Clique para ir à página anterior.']
+  next:
+    material: 'ARROW:0'
+    name: '&aPróximo'
+    lore: ['&7Clique para ir à próxima página.']
+
+# Menu top
+main:
+  name: '&8Tops'
+  size: 36
+  slots: [ 10, 11, 12, 13, 14, 15, 16 ]
+  back-slot: 30
+  previous-slot: 9
+  next-slot: 17
+  # Itens dos tops
+  items:
+    banco:
+      top-type: 'YBANCO_RICOS'
+      material: 146
+      name: '&2$ &2&lTOP COFRE'
+      lore:
+        - ''
+        - '&e&l1º &f{player_1} &8&l» &a$ {value_formatted_1}'
+        - '&e&l2º &f{player_2} &8&l» &a$ {value_formatted_2}'
+        - '&e&l3º &f{player_3} &8&l» &a$ {value_formatted_3}'
+        - '&e&l4º &f{player_4} &8&l» &a$ {value_formatted_4}'
+        - '&e&l5º &f{player_5} &8&l» &a$ {value_formatted_5}'
+    prata:
+      top-type: 'VAULT'
+      material: 'IRON_INGOT'
+      name: '&2$ &f&lTOP PRATA'
+      lore:
+        - ''
+        - '&e&l1º &f{player_1} &8&l» &a$ {value_formatted_1}'
+        - '&e&l2º &f{player_2} &8&l» &a$ {value_formatted_2}'
+        - '&e&l3º &f{player_3} &8&l» &a$ {value_formatted_3}'
+        - '&e&l4º &f{player_4} &8&l» &a$ {value_formatted_4}'
+        - '&e&l5º &f{player_5} &8&l» &a$ {value_formatted_5}'
+    ouro:
+      top-type: 'YECONOMIAS-OURO'
+      material: 'GOLD_INGOT'
+      name: '&e✪ &e&lTOP OURO'
+      lore:
+        - ''
+        - '&e&l1º &f{player_1} &8&l» &e✪ {value_formatted_1}'
+        - '&e&l2º &f{player_2} &8&l» &e✪ {value_formatted_2}'
+        - '&e&l3º &f{player_3} &8&l» &e✪ {value_formatted_3}'
+        - '&e&l4º &f{player_4} &8&l» &e✪ {value_formatted_4}'
+        - '&e&l5º &f{player_5} &8&l» &e✪ {value_formatted_5}'
+    tempo:
+      top-type: 'YTEMPOONLINE_TEMPO'
+      material: 347
+      name: '&e✪ &e&lTOP TEMPO ONLINE'
+      lore:
+        - ''
+        - '&e&l1º &f{player_1} &8&l» &e{value_time_1}'
+        - '&e&l2º &f{player_2} &8&l» &e{value_time_2}'
+        - '&e&l3º &f{player_3} &8&l» &e{value_time_3}'
+        - '&e&l4º &f{player_4} &8&l» &e{value_time_4}'
+        - '&e&l5º &f{player_5} &8&l» &e{value_time_5}'
+    clan-kdr:
+      top-type: 'YCLANS_KDR'
+      material: 425
+      name: '&c&lTOP CLAN KDR'
+      lore:
+        - ''
+        - '&e&l1º &f{player_1} &8&l» &c{value_kdr_1} KDR'
+        - '&e&l2º &f{player_2} &8&l» &c{value_kdr_2} KDR'
+        - '&e&l3º &f{player_3} &8&l» &c{value_kdr_3} KDR'
+        - '&e&l4º &f{player_4} &8&l» &c{value_kdr_4} KDR'
+        - '&e&l5º &f{player_5} &8&l» &c{value_kdr_5} KDR'
+    kills:
+      top-type: 'YKILLRANK_KILLS'
+      material: 267
+      name: '&4&lTOP KILLS'
+      lore:
+        - ''
+        - '&e&l1º &f{player_1} &8&l» &4{value_kdr_1} Kills'
+        - '&e&l2º &f{player_2} &8&l» &4{value_kdr_2} Kills'
+        - '&e&l3º &f{player_3} &8&l» &4{value_kdr_3} Kills'
+        - '&e&l4º &f{player_4} &8&l» &4{value_kdr_4} Kills'
+        - '&e&l5º &f{player_5} &8&l» &4{value_kdr_5} Kills'
+    mcmmo:
+      top-type: 'MCMMO_TODOS'
+      material: 384
+      name: '&2&lTOP McMMO'
+      lore:
+        - ''
+        - '&e&l1º &f{player_1} &8&l» &2{value_1} XP'
+        - '&e&l2º &f{player_2} &8&l» &2{value_2} XP'
+        - '&e&l3º &f{player_3} &8&l» &2{value_3} XP'
+        - '&e&l4º &f{player_4} &8&l» &2{value_4} XP'
+        - '&e&l5º &f{player_5} &8&l» &2{value_5} XP'

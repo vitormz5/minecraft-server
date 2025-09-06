@@ -1,0 +1,42 @@
+Descontos:
+  VIP:
+    Ordem: 1
+    Permissao: 'ysshop.VIP'
+    Display: '&6[VIP]'
+    Desconto: 2.0
+  VIP+:
+    Ordem: 2
+    Permissao: 'ysshop.VIP+'
+    Display: '&6[VIP+]'
+    Desconto: 3.0
+  MVP:
+    Ordem: 3
+    Permissao: 'ysshop.MVP'
+    Display: '&b[MVP]'
+    Desconto: 5.0
+  MVP+:
+    Ordem: 4
+    Permissao: 'ysshop.MVP+'
+    Display: '&b[MVP+]'
+    Desconto: 7.0
+  PREMIUM:
+    Ordem: 5
+    Permissao: 'ysshop.PREMIUM'
+    Display: '&e[PREMIUM]'
+    Desconto: 8.0
+  premium+:
+    Ordem: 6
+    Permissao: 'ysshop.premium+'
+    Display: '&e[PREMIUM+]'
+    Desconto: 9.0
+  silex:
+    Ordem: 7
+    Permissao: 'ysshop.silex'
+    Display: '&9[SÍLEX]'
+    Desconto: 10.0
+  Dominas:
+    Ordem: 8
+    Permissao: 'dominacao1.use'
+    Display: '&9[Dominacao]'
+    Bonus: 10.0
+    BonusMoeda: 10.0

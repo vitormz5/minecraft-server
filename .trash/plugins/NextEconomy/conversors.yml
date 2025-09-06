@@ -1,0 +1,86 @@
+AtlasEconomy:
+  use: false
+  connection:
+    table: "economia"
+    mysql:
+      enable: true
+      address: "localhost:3306"
+      username: "root"
+      password: ""
+      database: "test"
+
+StormEconomy:
+  use: false
+  connection:
+    table: "storm_economy"
+    mysql:
+      enable: false
+      address: "localhost:3306"
+      username: "root"
+      password: ""
+      database: "test"
+    sqlite:
+      file: "plugins/StormEconomy/dados.db"
+
+JH_Economy:
+  use: false
+  connection:
+    table: "JH_Economy"
+    mysql:
+      enable: false
+      address: "localhost:3306"
+      username: "root"
+      password: ""
+      database: "test"
+
+yEconomy:
+  use: false
+  connection:
+    table: "yeconomy.players"
+    mysql:
+      enable: false
+      address: "localhost:3306"
+      username: "root"
+      password: ""
+      database: "test"
+    sqlite:
+      file: "plugins/yEconomy/database.db"
+
+TuskEconomy:
+  use: false
+  connection:
+    table: "money"
+    mysql:
+      enable: false
+      address: "localhost:3306"
+      username: "root"
+      password: ""
+      database: "test"
+    sqlite:
+      file: "plugins/TuskEconomy/accounts.db"
+
+SOEconomy:
+  use: false
+  connection:
+    table: "soeconomy_players"
+    mysql:
+      enable: false
+      address: "localhost:3306"
+      username: "root"
+      password: ""
+      database: "test"
+    sqlite:
+      file: "plugins/SOEconomy/database.db"
+
+SolaryEconomy:
+  use: false
+  connection:
+    table: "solaryeconomy"
+    mysql:
+      enable: false
+      address: "localhost:3306"
+      username: "root"
+      password: ""
+      database: "test"
+    sqlite:
+      file: "plugins/SolaryEconomy/storage.db"

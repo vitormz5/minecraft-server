@@ -1,0 +1,207 @@
+
+# database settings
+MySQL:
+  host: 'us5.strawberry.urubuhost.com:3306'
+  database: 's1161_rankup'
+  username: 'u1161_3DbmOXifBH'
+  password: '@6B=nJ.R@Xh3f!TAGgKPz4pG'
+
+# command to open mine
+mine-command:
+  command: ['mineradora']
+  description: 'Comando principal da mineradora'
+  usage: 'mineradora'
+
+# command to give mine to player
+give-mine-command:
+  command: ['mineradora give']
+  description: 'Envia minadora para um jogador'
+  permission: 'mineradora.admin'
+  usage: 'mineradora give <player> <mine> <amount>'
+
+# command to reset tool of player
+reset-tool-command:
+  command: ['mineradora reset']
+  description: 'Reseta a ferramenta da mineradora'
+  permission: 'mineradora.admin'
+  usage: 'mineradora reset <player>'
+
+# command to show available commands
+mine-help-command:
+  command: ['mineradora help']
+  description: 'Visualiza os comandos disponíveis'
+  usage: 'mineradora help'
+
+# command to show gems
+gems-command:
+  command: ['gems', 'gemas']
+  description: 'Visualiza o saldo de gemas'
+  usage: 'gemas [player]'
+
+# command to add gems
+add-gems-command:
+  command: ['gems add', 'gemas add']
+  description: 'Adiciona gemas para um jogador'
+  permission: 'mineradora.admin'
+  usage: 'gemas add <player> <amount>'
+
+# command to remove gems
+remove-gems-command:
+  command: ['gems remove', 'gemas remove']
+  description: 'Remove gemas de um jogador'
+  permission: 'mineradora.admin'
+  usage: 'gemas remove <player> <amount>'
+
+# command to set gems
+set-gems-command:
+  command: ['gems set', 'gemas set']
+  description: 'Define as gemas de um jogador'
+  permission: 'mineradora.admin'
+  usage: 'gemas set <player> <amount>'
+
+# command to show available commands
+gems-help-command:
+  command: ['gems help', 'gemas help']
+  description: 'Visualiza os comandos disponíveis'
+  usage: 'gemas help'
+
+# settings of mining tool
+mining-tool:
+  material: 'GOLD_PICKAXE'
+  data: 0
+  name: '&e&lPICARETA MINERADORA'
+  lore:
+    - '&7Use &fSHIFT &7+ &fBOTÃO DIREITO &7para'
+    - '&7abrir os encantamentos de sua picareta!'
+    - ''
+
+  # enchantments format in lore
+  format: '&7{enchantment_name} &f{enchantment_level}'
+
+# time to reset mine in seconds
+reset-time: 120
+# time to remove mine in seconds
+remove-time: 300
+# time to place mine in seconds
+place-time: 30
+
+# plugin messages
+messages:
+  player-not-found: '&cJogador não encontrado!'
+  no-permission: '&cVocê não tem permissão para isso!'
+
+  must-be-player: '&cSomente jogadores podem fazer isso!'
+  must-be-console: '&cEsse comando não é acessível para jogadores!'
+
+  tool-restored: '&aA picareta do jogador {player} foi restaurada!'
+  time-remaining: '&cVocẽ deve aguardar {time} para fazer isso novamente!'
+
+  without-space: '&cAqui não possui espaço suficiente para isso!!'
+  without-tool: '&cVocê precisa esta segurando a picareta da mina!'
+
+  player-gems: '&aVocê possui um total de {amount_formatted} gemas'
+  target-gems: '&aEsse jogador possui um total de {amount_formatted} gems'
+
+  already-have-mine: '&cVocê já possui uma mineradora nessa plot!'
+  out-of-plot: '&cPor favor use isso apenas nos terrenos!'
+  mine-sent: '&aVocê enviou {amount}x mineradora(s) {mine} para o jogador {player}'
+
+  gems-set: '&aVocê definiu as gemas do jogador {player} para {amount_formatted}'
+  gems-add: '&aVocẽ enviou {amount_formatted} gemas para o jogador {player}'
+  gems-removed: '&aVocê removeu {amount_formatted} gemas do jogador {player}'
+
+  insufficient-gems: '&cVocê não possui gemas suficientes!'
+
+  invalid-player: '&cO jogador {0} não é um jogador válido!'
+  invalid-number: '&cPor favor insira um número válido!'
+  invalid-mine: '&cPor favor insira uma mineradora válida!'
+
+  invalid-command: '&cComando inválido tente: {0}'
+  invalid-subcommand: '&cComando inválido tente: {0}'
+
+  missing-argument: '&cVocê precisa inserir corretamente os argumentos! Uso correto: {1}'
+  too-many-arguments: '&cComando inválido tente: {0}'
+  no-subcommand-specified: '&cInsira o subcomando!'
+
+  merge-not-allowed: '&cVocê não pode mesclar a mineradora! Remova-as primeiro!'
+  unlink-not-allowed: '&cVocẽ não pode separar a mineradora! Remova-as primeiro!'
+
+  deposit: '&eAdicionado {coins} coin(s) e {gems} gema(s) em sua conta'
+
+# settings of mine inventory
+mine-inventory:
+  # inventory title
+  title: '&8Mineradora'
+  # inventory rows
+  rows: 3
+  # inventory icons
+  icons:
+    # icon to reset mine
+    reset:
+      slot: 11
+      skull:
+        enabled: false
+        url: ''
+      material: 'MINECART'
+      data: 0
+      name: '&eResetar mineradora'
+      lore:
+        - '&7Clique para resetar a mineradora'
+
+    # icon to give pickaxe
+    pickaxe:
+      slot: 13
+      skull:
+        enabled: false
+        url: ''
+      material: 'GOLD_PICKAXE'
+      data: 0
+      name: '&ePegar picareta'
+      lore:
+        - '&7Clique para pegar a picareta'
+
+    # icon to remove mine
+    remove:
+      slot: 15
+      skull:
+        enabled: false
+        url: ''
+      material: 'BARRIER'
+      data: 0
+      name: '&cRemover mineradora'
+      lore:
+        - '&7Clique para remover a mineradora'
+
+# settings of upgrade inventory
+upgrade-inventory:
+  title: '&8Mineradora'
+  rows: 3
+  icon:
+    slot: 16
+    skull:
+      enabled: false
+      url: ''
+    material: '351'
+    data: 13
+    name: '&aGemas'
+    lore:
+      - '&7Você possui &f{user_gems} &7gemas!'
+
+# number formats
+number-formats:
+  - ''
+  - 'K'
+  - 'M'
+  - 'B'
+  - 'T'
+  - 'Q'
+  - 'QQ'
+  - 'S'
+  - 'SS'
+  - 'OC'
+  - 'N'
+  - 'D'
+  - 'UN'
+  - 'TR'
+  - 'QT'
+  - 'QN'

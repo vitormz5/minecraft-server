@@ -1,0 +1,35 @@
+database:
+  version: '2.1.0'
+  type: 'mysql'
+  mysql:
+    address: 'us5.strawberry.urubuhost.com:3306'
+    username: 'u1161_3DbmOXifBH'
+    password: '@6B=nJ.R@Xh3f!TAGgKPz4pG'
+    database: 's1161_rankup'
+  sqlite:
+    file: 'database/database.db'
+
+plugin:
+  configuration:
+    autobackup: false
+    save-method: NICK
+    purse:
+      enable: false
+      messageDisabledWorlds:
+        - 'mina'
+      method: 'ACTIONBAR'
+      media: 100
+      minValue: 75
+      maxValue: 125
+      nextUpdate: 300
+    initial-balance: 30
+    min-value: 10000
+    check:
+      enable: false
+      min-value: 999999999999
+      item:
+        display-name: '&c-/-'
+        material: PAPER
+        data: 0
+        lore:
+          - '&c-/-'

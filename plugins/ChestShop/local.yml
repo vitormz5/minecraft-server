@@ -1,0 +1,50 @@
+prefix: "§a[Loja] §r"
+iteminfo: "§aInformações do Item: §r"
+
+ACCESS_DENIED: "Você não tem permissão para fazer isso!"
+
+NOT_ENOUGH_MONEY: "Você não tem dinheiro suficiente!"
+NOT_ENOUGH_MONEY_SHOP: "O dono da loja não tem dinheiro suficiente!"
+
+CLIENT_DEPOSIT_FAILED: "Falha ao depositar o dinheiro na sua conta!"
+SHOP_DEPOSIT_FAILED: "Falha ao depositar o dinheiro para o dono da loja!"
+
+NO_BUYING_HERE: "Você não pode comprar aqui!"
+NO_SELLING_HERE: "Você não pode vender aqui!"
+
+NOT_ENOUGH_SPACE_IN_INVENTORY: "Você não tem espaço suficiente no inventário!"
+NOT_ENOUGH_SPACE_IN_CHEST: "Não há espaço suficiente no baú!"
+NOT_ENOUGH_ITEMS_TO_SELL: "Você não tem itens suficientes para vender!"
+
+NOT_ENOUGH_STOCK: "Esta loja está sem estoque."
+NOT_ENOUGH_STOCK_IN_YOUR_SHOP: "Sua loja de %material está sem estoque!"
+
+YOU_BOUGHT_FROM_SHOP: "Você comprou %item de %owner por %price."
+SOMEBODY_BOUGHT_FROM_YOUR_SHOP: "%buyer comprou %item por %price de você."
+
+YOU_SOLD_TO_SHOP: "Você vendeu %item para %buyer por %price."
+SOMEBODY_SOLD_TO_YOUR_SHOP: "%seller vendeu %item por %price para você."
+
+YOU_CANNOT_CREATE_SHOP: "Você não pode criar esse tipo de loja!"
+NO_CHEST_DETECTED: "Não foi possível encontrar um baú!"
+INVALID_SHOP_DETECTED: "Esta loja não pode ser usada!"
+CANNOT_ACCESS_THE_CHEST: "Você não tem permissão para acessar este baú!"
+
+PROTECTED_SHOP: "Loja protegida com sucesso com LWC!"
+SHOP_CREATED: "Loja criada com sucesso!"
+SHOP_FEE_PAID: "Você foi cobrado em %amount"
+SHOP_REFUNDED: "Você foi reembolsado em %amount."
+ITEM_GIVEN: "Entregue %item para %player."
+
+RESTRICTED_SIGN_CREATED: "Placa criada com sucesso!"
+
+PLAYER_NOT_FOUND: "Jogador não encontrado!"
+NO_PERMISSION: "Você não tem permissão para fazer isso!"
+INCORRECT_ITEM_ID: "ID do item inválido!"
+NOT_ENOUGH_PROTECTIONS: "Não foi possível criar uma proteção!"
+
+CANNOT_CREATE_SHOP_HERE: "Você não pode criar uma loja aqui!"
+
+TOGGLE_MESSAGES_OFF: "Você não receberá mais mensagens das suas lojas."
+TOGGLE_MESSAGES_ON: "Você agora receberá mensagens das suas lojas."
+

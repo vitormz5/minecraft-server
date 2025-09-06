@@ -1,0 +1,185 @@
+Database:
+  Tipo: MYSQL #Tipos: MYSQL, SQLITE, MYSQL_FAST
+  IP: us5.strawberry.urubuhost.com:3306
+  DB: s1161_rankup
+  User: u1161_3DbmOXifBH
+  Pass: '@6B=nJ.R@Xh3f!TAGgKPz4pG'
+  Debug: true
+Comandos:
+  Principal:
+    Comando: 'sshop'
+    Aliases: [spawnersshop, spawners, shopspawners, spawnershop, shopspawner]
+  Limite:
+    Comando: 'limite'
+    Aliases: []
+  Redutor:
+    Comando: ''
+    Aliases: []
+
+Plugin de Pontos: 'PlayerPoints'
+login-delay: 20
+Compra Q: true
+Compra chat: true
+Multiplicador max: 4
+GastarLimite: false
+VerificarInv: false
+Menu updater: false
+DelayQ: 1
+
+Mensagens:
+  Permissao: '&cVocê não tem permissão para fazer isto.'
+  Cancelou: '&cVocê cancelou a compra.'
+  Nao tem money: '&cDesculpe, mas você não possui a quantia necessária de money, &7{money} money&c.'
+  Nao e numero: '&cO argumento não é um número.'
+  Nao encontrado: '&cJogador não encontrado.'
+  Limite insuficiente: '&cVocê não possui limite suficiente. Disponível: &7{limite}&c.'
+  Deu: '&aVocê deu &e{quantia} &ade limite para o jogador &e{player}&a.'
+  Converteu: '&cVocê compactou todos seus limites em 1.'
+  Ativou: '&aVocê ativou &e{quantia} &ade limites.'
+  Max limite: '&cVocê já chegou no máximo.'
+  Max multiplicador: '&cVocê não pode definir mais que o seu máximo: &7{maximo}&c.'
+  Definido: '&aVocê definiu seu multiplicador para &7{multiplicador}&a.'
+  Nao tem cash: '&cDesculpe, mas você não possui a quantia necessária de cash, &7{cash} cash&c.'
+  Nao tem almas: '&cDesculpe, mas você não possui a quantia necessária de almas, &7{almas} almas&c.'
+  Limite alterado: '&aLimite do jogador &7{player}&a alterado para &7{quantia}&a.'
+  InvCheio: '&cSeu inventário não possui espaço suficiente.'
+  Deu redutor: '&aVocê deu &e{quantia} &ade &eMáquina do Tempo&a para o jogador &e{player}&a.'
+  Recebeu redutor: '&aVocê recebeu &e{quantia} &ade &eMáquina do Tempo&a.'
+  Nenhum redutor: '&cNenhum spawner está disponível para reduzir seu tempo de liberação.'
+  Ativou redutor: '&aVocê adiantou &f{tempo}&a no horário de liberação do spawner &f{spawner}&a.'
+  Nao possui: '&cVocê não possui a quantia &7{quantia} em &7{tipo}&c.'
+  Cadastrado: '&cEste plugin &f{plugin}&c não está implementado no plugin de spawners.'
+  Comprou:
+    - '&bObrigado por adquirir itens na loja de spawners.'
+    - ''
+    - '&7» &fTipo: &7{tipo}'
+    - '&7» &fQuantia: &7{quantia}'
+    - ''
+  Digite:
+    - ''
+    - '&aDigite a quantia de spawners que deseja.'
+    - '&7Para cancelar digite &ncancelar&7.'
+    - ''
+  Digite multiplicador:
+    - ''
+    - '&aDigite no chat a quantia de multiplicador que deseja.'
+    - ''
+    - '&f» &7Atual: &b{atual}'
+    - '&f» &7Máximo: &b{maximo}'
+    - ''
+  Seu limite:
+    - '&aQuantidade de limite que você possui: &f{limite}'
+  Limite jogador:
+    - '&aQuantidade de limite que &7{player} &apossui: &f{limite}'
+  Si mesmo: '&cVocê não pode realizar esta ação à si mesmo.'
+  Limite enviado: '&aVocê enviou &f{limite} limite&b para o jogador {player}.'
+  Limite recebido: '&aVocê recebeu &f{limite} &ade limite do jogador {player}.'
+  Nao possui limite: '&aVocê não possui &f{limite} &ade limite.'
+  Target max limite: '&aO jogador já possui o máximo de limite permitido: &f{limite}'
+  Delay: '&cAguarde para adquirir um spawner novamente.'
+  Limite ajuda:
+    - '&a&lLIMITE - COMANDOS'
+    - ''
+    - ' &a/limite'
+    - ' &a/limite set'
+    - ' &a/limite add'
+    - ' &a/limite remove'
+    - ' &a/limite send'
+    - ' &a/limite top'
+    - ' &a/limite help'
+    - ' &a/limite [player]'
+    - ''
+
+Limite:
+  Default: 10
+  Max: 0
+  Ativar: true
+  Item:
+    CustomSkull: false
+    URL: ''
+    ID: 370
+    Data: 0
+    Glow: true
+    Name: '&b&lLIMITE DE COMPRA'
+    Lore:
+      - '&7Utilize este limite para adicionar'
+      - '&7mais limit de compra de spawners'
+      - '&7em sua conta.'
+      - ''
+      - '&fQuantia: &b{quantia}'
+Items:
+  Nao pode:
+    CustomSkull: false
+    URL: ''
+    ID: 166
+    Data: 0
+    Glow: false
+    Name: '{spawner}'
+    Lore:
+      - ''
+      - '&cVocê não pode comprar este spawner.'
+      - '&7Ele será liberado em: &f{data} - &f{hora}'
+      - '&7Tempo para liberar: &f{time_formatted}'
+      - ''
+  Permissao:
+    CustomSkull: false
+    URL: ''
+    ID: 166
+    Data: 0
+    Glow: false
+    Name: '{spawner}'
+    Lore:
+      - ''
+      - '&cVocê não pode comprar este spawner.'
+      - ''
+  Redutor:
+    Lore:
+      - ''
+      - '&fTipo: &7{tipo}'
+      - ''
+      - '&7Ele será liberado em: &f{data} - &f{hora}'
+      - '&7Tempo para liberar: &f{time_formatted}'
+      - ''
+      - '&aClique para reduzir o tempo em &f{tempo}&a.'
+Setas:
+  Voltar:
+    CustomSkull: false
+    URL: ''
+    ID: 262
+    Data: 0
+    Glow: true
+    Name: '&cVoltar'
+    Lore:
+      - '&7Clique para voltar ao menu anterior.'
+  Anterior:
+    CustomSkull: false
+    URL: ''
+    ID: 262
+    Data: 0
+    Glow: true
+    Name: '&cAnterior'
+    Lore:
+      - '&7Clique para ir à página anterior.'
+  Proximo:
+    CustomSkull: false
+    URL: ''
+    ID: 262
+    Data: 0
+    Glow: true
+    Name: '&aPróximo'
+    Lore:
+      - '&7Clique para ir à próxima página.'
+Formats:
+  - ''
+  - ''
+  - 'K'
+  - 'M'
+  - 'B'
+  - 'T'
+  - 'Q'
+  - 'QQ'
+  - 'S'
+  - 'SS'
+  - 'O'
+  - 'N'
+  - 'D'

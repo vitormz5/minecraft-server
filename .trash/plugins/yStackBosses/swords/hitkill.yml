@@ -1,0 +1,26 @@
+# Item da espada
+sword:
+  material: 268
+  name: '&c&lHIT-KILL'
+  lore: [ '&7Utilize essa espada para', '&7eliminar seus bosses!', '', '&fDano: &c∞❤' ]
+display: '&c&lMATADORA DE BOSSES'
+bosses-blacklist: []
+evolute: false
+hit-kill: true
+enchants:
+  damage:
+    default: 2
+    add-per-level: 50
+    max: 5
+    prices:
+      price1:
+        provider: 'money'
+        price: 1000.0
+  stack:
+    default: 1
+    add-per-level: 1
+    max: 5
+    prices:
+      price1:
+        provider: 'money'
+        price: 10000.0

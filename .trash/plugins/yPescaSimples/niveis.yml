@@ -1,0 +1,28 @@
+Niveis:
+   nivel1:
+      Ordem: 0
+      XP: 0.0
+      Preview: false
+      Recompensas:
+      - '100.0,Recompensa1-10.0'
+      - '100.0,Recompensa2-10.0'
+      - '100.0,Recompensa3-10.0'
+      - '100.0,Recompensa4-10.0'
+   nivel2:
+      Ordem: 1
+      XP: 0.0
+      Preview: false
+      Recompensas:
+      - '100.0,Recompensa1-10.0'
+      - '100.0,Recompensa2-10.0'
+      - '100.0,Recompensa3-10.0'
+      - '100.0,Recompensa4-10.0'
+   nivel3:
+      Ordem: 3
+      XP: 1000000.0
+      Preview: false
+      Recompensas:
+      - '100.0,Recompensa5-10.0'
+      - '100.0,Recompensa6-10.0'
+      - '100.0,Recompensa7-10.0'
+      - '100.0,Recompensa8-10.0'

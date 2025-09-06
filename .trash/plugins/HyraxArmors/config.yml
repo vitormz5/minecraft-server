@@ -1,0 +1,6 @@
+Messages:
+  activatedSuccessfully: "&aVocê ativou sua armadura com sucesso!"
+  deactivatedSuccessfully: "&cVocê desativou sua armadura com sucesso!"
+  noPermission: "&cVocê não tem permissão para executar este comando!"
+  usage: "&cUtilize o comando /armor give <player> <armor> para dar a um player sua armadura."
+  removeYourArmor: "&cRemova sua armadura clicando nela no seu inventário."

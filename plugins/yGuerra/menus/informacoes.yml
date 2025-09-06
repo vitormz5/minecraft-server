@@ -1,0 +1,39 @@
+Nome: '&8Guerra - Informações'
+Tamanho: 45
+Backslot: 40
+Itens:
+   Gladiador:
+      Slot: 11
+      CustomSkull: true
+      URL: 'http://textures.minecraft.net/texture/713dc71e02dfe719376cd5cf60ff388d8f5e37973564e52b350182d11f7a72c8'
+      ID: 276
+      Data: 0
+      Glow: false
+      Name: '&4&l&nGladiador'
+      Lore:
+      - ''
+      - '&fFogo amigo: &cDesativado'
+      - '&fItens setados: &cDesativado'
+      - ''
+      - '&7Horários:'
+      - ''
+      - '&9&l➠ &c&lSábado: &a&l19:30'
+      - '&9&l➠ &c&lDomingo: &a&l19:30'
+   MiniGlad:
+      Slot: 13
+      CustomSkull: true
+      URL: 'http://textures.minecraft.net/texture/2b20600c0935f7611e3a61624f2aff61e60dd111aa0b3b05b007e3f9ced62529'
+      ID: 276
+      Data: 0
+      Glow: false
+      Name: '&c&l&nMiniGladiador'
+      Lore:
+      - ''
+      - '&fFogo amigo: &cDesativado'
+      - '&fItens setados: &aAtivado'
+      - ''
+      - '&7Horários:'
+      - ''
+      - '&9&l➠ &c&lSegunda: &a&l21:30'
+      - '&9&l➠ &c&lQuarta: &a&l21:30'
+      - '&9&l➠ &c&lSexta: &a&l21:30'

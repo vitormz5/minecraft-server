@@ -1,0 +1,42 @@
+bonus:
+  Vip:
+    order: 2
+    permission: 'yspawnersv2.bonus.Vip'
+    display: '&5[Vip]'
+    bonus: 1.0
+  Vip+:
+    order: 3
+    permission: 'yspawnersv2.bonus.Vip+'
+    display: '&8[Vip+]'
+    bonus: 4.0
+  Mvp:
+    order: 4
+    permission: 'yspawnersv2.bonus.Mvp'
+    display: '&6[Mvp]'
+    bonus: 4.0
+  Mvp+:
+    order: 5
+    permission: 'yspawnersv2.bonus.Mvp+'
+    display: '&b[Mvp+]'
+    bonus: 6.0 
+  Premium: 
+    order: 6
+    permission: 'yspawnersv2.bonus.Premium'
+    display: '&2[Premium]'
+    bonus: 7.0
+  Premium+: 
+    order: 7
+    permission: 'yspawnersv2.bonus.Premium+'
+    display: '&4[Premium+]'
+    bonus: 8.0
+  Silex: 
+    order: 8
+    permission: 'yspawnersv2.bonus.Silex'
+    display: '&6[Silex]'
+    bonus: 10.0
+  Dominas:
+    order: 9
+    permission: 'dominacao1.use'
+    display: '&9[Dominacao]'
+    bonus: 10.0
+    

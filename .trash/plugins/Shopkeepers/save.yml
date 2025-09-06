@@ -1,0 +1,1687 @@
+'1':
+  uniqueId: 198f2768-5238-45d8-8379-a4812acc4abd
+  name: ''
+  world: world_the_end
+  x: 28
+  y: 67
+  z: 2
+  type: admin
+  object:
+    type: villager
+    uuid: 9b24d434-dbbf-4a2f-9081-e3edceab94c7
+    prof: PRIEST
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_SWORD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §EArena End
+          enchants:
+            DAMAGE_ALL: 5
+            FIRE_ASPECT: 2
+            DURABILITY: 5
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 64
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_AXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §EArena End
+          enchants:
+            DIG_SPEED: 5
+            DAMAGE_ALL: 5
+            DURABILITY: 5
+            LOOT_BONUS_BLOCKS: 5
+            FIRE_ASPECT: 2
+            LOOT_BONUS_MOBS: 3
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 64
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §EArena End
+          enchants:
+            DIG_SPEED: 6
+            DURABILITY: 5
+            LOOT_BONUS_BLOCKS: 7
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 16
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §EArena End
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 5
+            DURABILITY: 5
+    '4':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 16
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_CHESTPLATE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §EArena End
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 5
+            DURABILITY: 5
+    '5':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 16
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_LEGGINGS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §EArena End
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 5
+            DURABILITY: 5
+    '6':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 16
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_BOOTS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §EArena End
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 5
+            DURABILITY: 5
+    '7':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 32
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: GOLDEN_APPLE
+        damage: 1
+        amount: 6
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §EArena End
+'3':
+  uniqueId: f46aee62-5233-4cd2-aa9d-66f1ee52dad6
+  name: ''
+  world: world_the_end
+  x: 28
+  y: 67
+  z: -8
+  type: admin
+  object:
+    type: villager
+    uuid: 77db6b1e-6f3e-42bd-a033-ec520ef360ae
+    prof: LIBRARIAN
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 6
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: TRIPWIRE_HOOK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §7§cPvp Crate §b§lKey
+          lore:
+          - §7Uma key especial
+          - §7Para abrir uma caixa especial.
+          enchants:
+            LUCK: 1
+          ItemFlags: !!set
+            HIDE_ENCHANTS: null
+          internal: H4sIAAAAAAAA/+NiYOBgEHQuSqyqBBIlqcW6YIqBuaCsgAEAUzQCmh0AAAA=
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 32
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: TRIPWIRE_HOOK
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §7§cPvp Crate §b§lKey
+          lore:
+          - §7Uma key especial
+          - §7Para abrir uma caixa especial.
+          enchants:
+            LUCK: 1
+          ItemFlags: !!set
+            HIDE_ENCHANTS: null
+          internal: H4sIAAAAAAAA/+NiYOBgEHQuSqyqBBIlqcW6YIqBuaCsgAEAUzQCmh0AAAA=
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 6
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8265
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          display-name: §EArena End
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPONGE
+        amount: 6
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8258
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          display-name: §EArena End
+'9':
+  uniqueId: 5358a8df-87ca-4795-bf8b-1a734a052bf1
+  name: ''
+  world: Spawn
+  x: 553
+  y: 24
+  z: 523
+  type: admin
+  object:
+    type: villager
+    uuid: dae61cef-b1a0-47b5-bf34-aff0998b2d2b
+    prof: LIBRARIAN
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: PAPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §e§lFLY §7(24h)
+          lore:
+          - ''
+          - '§fAo ativar esse pergaminho você receberá:'
+          - §a24 horas de FLY
+          - ''
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BEACON
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '4':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '5':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '6':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '7':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+'10':
+  uniqueId: 4e2530ab-1802-4ec9-bcc9-1edba816b38c
+  name: ''
+  world: Spawn
+  x: 560
+  y: 24
+  z: 523
+  type: admin
+  object:
+    type: villager
+    uuid: 30f2ecef-558b-477f-926a-d1af9f892a3b
+    prof: LIBRARIAN
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 42
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: ENCHANTMENT_TABLE
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 22
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BOOKSHELF
+        amount: 8
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: EXP_BOTTLE
+        amount: 64
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BOOK
+        amount: 8
+    '4':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: INK_SACK
+        damage: 4
+        amount: 64
+    '5':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '6':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '7':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+'11':
+  uniqueId: 978e8f97-8741-4650-9423-64edd6135382
+  name: ''
+  world: Spawn
+  x: 567
+  y: 24
+  z: 523
+  type: admin
+  object:
+    type: villager
+    uuid: 543cdcd9-eba7-40d3-b5e7-ddedce02875f
+    prof: LIBRARIAN
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 11
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_SPADE
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_SPADE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §4§lPá do Morto-Vivo
+          enchants:
+            DIG_SPEED: 5
+            DURABILITY: 5
+            LOOT_BONUS_BLOCKS: 5
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HOE
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HOE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §4§lEnxada do Morto-Vivo
+          enchants:
+            DIG_SPEED: 5
+            DURABILITY: 5
+            LOOT_BONUS_BLOCKS: 5
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_AXE
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_AXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §4§lMachado do Morto-Vivo
+          enchants:
+            DIG_SPEED: 5
+            DURABILITY: 5
+            LOOT_BONUS_BLOCKS: 5
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_PICKAXE
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §4§lPicareta do Morto-Vivo
+          enchants:
+            DIG_SPEED: 5
+            DURABILITY: 5
+            LOOT_BONUS_BLOCKS: 5
+    '4':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '5':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '6':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+    '7':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BARRIER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lSem Estoque
+          lore:
+          - §fVolte mais tarde...
+'12':
+  uniqueId: 90b483ea-45cc-4c4a-94ad-cb4fb28aa94d
+  name: ''
+  world: Spawn
+  x: 574
+  y: 24
+  z: 523
+  type: admin
+  object:
+    type: villager
+    uuid: d75e13a7-8d6d-4340-ba44-89690df9b022
+    prof: LIBRARIAN
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_SWORD
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_SWORD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          enchants:
+            DAMAGE_ALL: 5
+            LOOT_BONUS_MOBS: 5
+            DURABILITY: 10
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HELMET
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §4§lCapacete do Morto-Vivo
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 5
+            DURABILITY: 5
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_CHESTPLATE
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_LEGGINGS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §4§lCalça do Morto-Vivo
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 5
+            DURABILITY: 5
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_LEGGINGS
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_CHESTPLATE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §4§lPeitoral do Morto-Vivo
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 5
+            DURABILITY: 5
+    '4':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_BOOTS
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_BOOTS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §4§lBotas do Morto-Vivo
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 5
+            DURABILITY: 5
+    '5':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: GOLDEN_APPLE
+        damage: 1
+        amount: 3
+    '6':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8233
+'15':
+  uniqueId: 96799219-fae8-45ce-81d9-dc69380b0105
+  name: ''
+  world: Spawn
+  x: 567
+  y: 24
+  z: 535
+  type: admin
+  object:
+    type: enderman
+    uuid: 6a6f8e23-e11d-4694-a40a-f39472474896
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: INK_SACK
+        damage: 7
+        amount: 20
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §b§lCristal
+          lore:
+          - ''
+          - §7► Utilize esse §bCristal para
+          - §7► trocar em alguns items/limite
+          - ''
+          - §aClique botão ►direito◄ para abrir
+          enchants:
+            DURABILITY: 1
+          ItemFlags: !!set
+            HIDE_ENCHANTS: null
+          internal: H4sIAAAAAAAA/+NiYOBiEK10K0pMz03NK8kv1oUzOXCIM7D7ZualFmXmMzAAACdbrPI+AAAA
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: INK_SACK
+        damage: 7
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §b§lCristal
+          lore:
+          - ''
+          - §7► Utilize esse §bCristal para
+          - §7► trocar em alguns items/limite
+          - ''
+          - §aClique botão ►direito◄ para abrir
+          enchants:
+            DURABILITY: 1
+          ItemFlags: !!set
+            HIDE_ENCHANTS: null
+          internal: H4sIAAAAAAAA/+NiYOBiEK10K0pMz03NK8kv1oUzOXCIM7D7ZualFmXmMzAAACdbrPI+AAAA
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: NETHER_STAR
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §c§lNÚCLEO DO MORTO
+          lore:
+          - ''
+          - §fItem especial obtido em batalhas contra jogadores.
+          - §fFunciona como uma moeda exclusiva de troca.
+          - §fUtilize-o em NPCs de trocas especiais para
+          - §fadquirir itens raros, cosméticos ou equipamentos.
+          - ''
+          - §aUse /morto para fazer trocas
+'16':
+  uniqueId: 371e9ec1-1cad-4205-99f2-55e0086a9303
+  name: ''
+  world: Mina
+  x: 11
+  y: 53
+  z: 404
+  type: admin
+  object:
+    type: blaze
+    uuid: 6983f715-224f-4461-b3bd-364033651b03
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SKULL_ITEM
+        damage: 3
+        amount: 40
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: §6§lTerra
+          lore:
+          - ''
+          - §7► Utilize esse fragmento de §6§lTerra
+          - §7► para trocar no §cblazer.
+          - ''
+          - §7Use /warp escavacao para ir no blazer
+          internal: H4sIAAAAAAAA/3WMzW6CQBhFP5uaUNJt36BbkpEpKIsuTBCFOEOL/DjsQMaKzmiDUIFn6kOWlbuu7rk3OVcFUOGlc6rsS/Jzfblqd1T+2WEc8qrKBu95c2qE+Kgu+1JwBR7cAl6NN4wn1tTUcotbGuY7pOW5YWrY1PNpho1iVsxUUAfpm1d1ya9PoNS8rZuKX1UAGCkwjjPRcPjlOBB8FUx2Mu79cx1ukPCHHPrNdOUBFau5ue4slG4H3npi1xl1lhiCYe+Qnj+bXMZoff+IfmjiCCoXBgkdyUKv9BOGmO52LCQ6TeIjCw8nsnR1sqTH1HZKsox6JhfIt+dGap96akc97aPWt8nNT0jLjoFknWftt+gdQIFHmkkOoxbgD2ivr8FWAQAA
+          skull-owner: x
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HELMET
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §7Armadura ► §e[Premium]
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 5
+            PROTECTION_FIRE: 5
+            DURABILITY: 5
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SKULL_ITEM
+        damage: 3
+        amount: 40
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: §6§lTerra
+          lore:
+          - ''
+          - §7► Utilize esse fragmento de §6§lTerra
+          - §7► para trocar no §cblazer.
+          - ''
+          - §7Use /warp escavacao para ir no blazer
+          internal: H4sIAAAAAAAA/3WMzW6CQBhFP5uaUNJt36BbkpEpKIsuTBCFOEOL/DjsQMaKzmiDUIFn6kOWlbuu7rk3OVcFUOGlc6rsS/Jzfblqd1T+2WEc8qrKBu95c2qE+Kgu+1JwBR7cAl6NN4wn1tTUcotbGuY7pOW5YWrY1PNpho1iVsxUUAfpm1d1ya9PoNS8rZuKX1UAGCkwjjPRcPjlOBB8FUx2Mu79cx1ukPCHHPrNdOUBFau5ue4slG4H3npi1xl1lhiCYe+Qnj+bXMZoff+IfmjiCCoXBgkdyUKv9BOGmO52LCQ6TeIjCw8nsnR1sqTH1HZKsox6JhfIt+dGap96akc97aPWt8nNT0jLjoFknWftt+gdQIFHmkkOoxbgD2ivr8FWAQAA
+          skull-owner: x
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_CHESTPLATE
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_CHESTPLATE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §7Armadura ► §e[Premium]
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+            PROTECTION_FIRE: 4
+            DURABILITY: 4
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SKULL_ITEM
+        damage: 3
+        amount: 40
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: §6§lTerra
+          lore:
+          - ''
+          - §7► Utilize esse fragmento de §6§lTerra
+          - §7► para trocar no §cblazer.
+          - ''
+          - §7Use /warp escavacao para ir no blazer
+          internal: H4sIAAAAAAAA/3WMzW6CQBhFP5uaUNJt36BbkpEpKIsuTBCFOEOL/DjsQMaKzmiDUIFn6kOWlbuu7rk3OVcFUOGlc6rsS/Jzfblqd1T+2WEc8qrKBu95c2qE+Kgu+1JwBR7cAl6NN4wn1tTUcotbGuY7pOW5YWrY1PNpho1iVsxUUAfpm1d1ya9PoNS8rZuKX1UAGCkwjjPRcPjlOBB8FUx2Mu79cx1ukPCHHPrNdOUBFau5ue4slG4H3npi1xl1lhiCYe+Qnj+bXMZoff+IfmjiCCoXBgkdyUKv9BOGmO52LCQ6TeIjCw8nsnR1sqTH1HZKsox6JhfIt+dGap96akc97aPWt8nNT0jLjoFknWftt+gdQIFHmkkOoxbgD2ivr8FWAQAA
+          skull-owner: x
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_LEGGINGS
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_LEGGINGS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §7Armadura ► §e[Premium]
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+            PROTECTION_FIRE: 4
+            DURABILITY: 4
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SKULL_ITEM
+        damage: 3
+        amount: 40
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: §6§lTerra
+          lore:
+          - ''
+          - §7► Utilize esse fragmento de §6§lTerra
+          - §7► para trocar no §cblazer.
+          - ''
+          - §7Use /warp escavacao para ir no blazer
+          internal: H4sIAAAAAAAA/3WMzW6CQBhFP5uaUNJt36BbkpEpKIsuTBCFOEOL/DjsQMaKzmiDUIFn6kOWlbuu7rk3OVcFUOGlc6rsS/Jzfblqd1T+2WEc8qrKBu95c2qE+Kgu+1JwBR7cAl6NN4wn1tTUcotbGuY7pOW5YWrY1PNpho1iVsxUUAfpm1d1ya9PoNS8rZuKX1UAGCkwjjPRcPjlOBB8FUx2Mu79cx1ukPCHHPrNdOUBFau5ue4slG4H3npi1xl1lhiCYe+Qnj+bXMZoff+IfmjiCCoXBgkdyUKv9BOGmO52LCQ6TeIjCw8nsnR1sqTH1HZKsox6JhfIt+dGap96akc97aPWt8nNT0jLjoFknWftt+gdQIFHmkkOoxbgD2ivr8FWAQAA
+          skull-owner: x
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_BOOTS
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_BOOTS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: §7Armadura ► §e[Premium]
+          enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+            PROTECTION_FIRE: 4
+            DURABILITY: 4
+            PROTECTION_FALL: 4
+    '4':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SKULL_ITEM
+        damage: 3
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: §6§lTerra
+          lore:
+          - ''
+          - §7► Utilize esse fragmento de §6§lTerra
+          - §7► para trocar no §cblazer.
+          - ''
+          - §7Use /warp escavacao para ir no blazer
+          internal: H4sIAAAAAAAA/3WMzW6CQBhFP5uaUNJt36BbkpEpKIsuTBCFOEOL/DjsQMaKzmiDUIFn6kOWlbuu7rk3OVcFUOGlc6rsS/Jzfblqd1T+2WEc8qrKBu95c2qE+Kgu+1JwBR7cAl6NN4wn1tTUcotbGuY7pOW5YWrY1PNpho1iVsxUUAfpm1d1ya9PoNS8rZuKX1UAGCkwjjPRcPjlOBB8FUx2Mu79cx1ukPCHHPrNdOUBFau5ue4slG4H3npi1xl1lhiCYe+Qnj+bXMZoff+IfmjiCCoXBgkdyUKv9BOGmO52LCQ6TeIjCw8nsnR1sqTH1HZKsox6JhfIt+dGap96akc97aPWt8nNT0jLjoFknWftt+gdQIFHmkkOoxbgD2ivr8FWAQAA
+          skull-owner: x
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        type: SKULL_ITEM
+        damage: 3
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: §6§lTerra
+          lore:
+          - ''
+          - §7► Utilize esse fragmento de §6§lTerra
+          - §7► para trocar no §cblazer.
+          - ''
+          - §7Use /warp escavacao para ir no blazer
+          internal: H4sIAAAAAAAA/3WMzW6CQBhFP5uaUNJt36BbkpEpKIsuTBCFOEOL/DjsQMaKzmiDUIFn6kOWlbuu7rk3OVcFUOGlc6rsS/Jzfblqd1T+2WEc8qrKBu95c2qE+Kgu+1JwBR7cAl6NN4wn1tTUcotbGuY7pOW5YWrY1PNpho1iVsxUUAfpm1d1ya9PoNS8rZuKX1UAGCkwjjPRcPjlOBB8FUx2Mu79cx1ukPCHHPrNdOUBFau5ue4slG4H3npi1xl1lhiCYe+Qnj+bXMZoff+IfmjiCCoXBgkdyUKv9BOGmO52LCQ6TeIjCw8nsnR1sqTH1HZKsox6JhfIt+dGap96akc97aPWt8nNT0jLjoFknWftt+gdQIFHmkkOoxbgD2ivr8FWAQAA
+          skull-owner: x
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          enchants:
+            DIG_SPEED: 8
+            DURABILITY: 7
+            LOOT_BONUS_BLOCKS: 4
+    '5':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SKULL_ITEM
+        damage: 3
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: §6§lTerra
+          lore:
+          - ''
+          - §7► Utilize esse fragmento de §6§lTerra
+          - §7► para trocar no §cblazer.
+          - ''
+          - §7Use /warp escavacao para ir no blazer
+          internal: H4sIAAAAAAAA/3WMzW6CQBhFP5uaUNJt36BbkpEpKIsuTBCFOEOL/DjsQMaKzmiDUIFn6kOWlbuu7rk3OVcFUOGlc6rsS/Jzfblqd1T+2WEc8qrKBu95c2qE+Kgu+1JwBR7cAl6NN4wn1tTUcotbGuY7pOW5YWrY1PNpho1iVsxUUAfpm1d1ya9PoNS8rZuKX1UAGCkwjjPRcPjlOBB8FUx2Mu79cx1ukPCHHPrNdOUBFau5ue4slG4H3npi1xl1lhiCYe+Qnj+bXMZoff+IfmjiCCoXBgkdyUKv9BOGmO52LCQ6TeIjCw8nsnR1sqTH1HZKsox6JhfIt+dGap96akc97aPWt8nNT0jLjoFknWftt+gdQIFHmkkOoxbgD2ivr8FWAQAA
+          skull-owner: x
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: GOLDEN_APPLE
+        damage: 1
+        amount: 32
+    '6':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SKULL_ITEM
+        damage: 3
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: §6§lTerra
+          lore:
+          - ''
+          - §7► Utilize esse fragmento de §6§lTerra
+          - §7► para trocar no §cblazer.
+          - ''
+          - §7Use /warp escavacao para ir no blazer
+          internal: H4sIAAAAAAAA/3WMzW6CQBhFP5uaUNJt36BbkpEpKIsuTBCFOEOL/DjsQMaKzmiDUIFn6kOWlbuu7rk3OVcFUOGlc6rsS/Jzfblqd1T+2WEc8qrKBu95c2qE+Kgu+1JwBR7cAl6NN4wn1tTUcotbGuY7pOW5YWrY1PNpho1iVsxUUAfpm1d1ya9PoNS8rZuKX1UAGCkwjjPRcPjlOBB8FUx2Mu79cx1ukPCHHPrNdOUBFau5ue4slG4H3npi1xl1lhiCYe+Qnj+bXMZoff+IfmjiCCoXBgkdyUKv9BOGmO52LCQ6TeIjCw8nsnR1sqTH1HZKsox6JhfIt+dGap96akc97aPWt8nNT0jLjoFknWftt+gdQIFHmkkOoxbgD2ivr8FWAQAA
+          skull-owner: x
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: BREWING_STAND_ITEM
+    '7':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: SKULL_ITEM
+        damage: 3
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: §6§lTerra
+          lore:
+          - ''
+          - §7► Utilize esse fragmento de §6§lTerra
+          - §7► para trocar no §cblazer.
+          - ''
+          - §7Use /warp escavacao para ir no blazer
+          internal: H4sIAAAAAAAA/3WMzW6CQBhFP5uaUNJt36BbkpEpKIsuTBCFOEOL/DjsQMaKzmiDUIFn6kOWlbuu7rk3OVcFUOGlc6rsS/Jzfblqd1T+2WEc8qrKBu95c2qE+Kgu+1JwBR7cAl6NN4wn1tTUcotbGuY7pOW5YWrY1PNpho1iVsxUUAfpm1d1ya9PoNS8rZuKX1UAGCkwjjPRcPjlOBB8FUx2Mu79cx1ukPCHHPrNdOUBFau5ue4slG4H3npi1xl1lhiCYe+Qnj+bXMZoff+IfmjiCCoXBgkdyUKv9BOGmO52LCQ6TeIjCw8nsnR1sqTH1HZKsox6JhfIt+dGap96akc97aPWt8nNT0jLjoFknWftt+gdQIFHmkkOoxbgD2ivr8FWAQAA
+          skull-owner: x
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: SPECKLED_MELON
+'17':
+  uniqueId: 9e4730b4-fa4a-4aff-b3e0-8765e4f2f44c
+  name: POTS
+  world: Spawn
+  x: 612
+  y: 23
+  z: 450
+  type: admin
+  object:
+    type: villager
+    uuid: 2eba28c0-6ce6-4264-827a-d67ea157b8d7
+    prof: FARMER
+  recipes:
+    '0':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: RAW_FISH
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8233
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          custom-effects:
+          - ==: PotionEffect
+            effect: 1
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+          - ==: PotionEffect
+            effect: 5
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+    '1':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: RAW_FISH
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8233
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          custom-effects:
+          - ==: PotionEffect
+            effect: 1
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+          - ==: PotionEffect
+            effect: 5
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+    '2':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: RAW_FISH
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8233
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          custom-effects:
+          - ==: PotionEffect
+            effect: 1
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+          - ==: PotionEffect
+            effect: 5
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+    '3':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: RAW_FISH
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8233
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          custom-effects:
+          - ==: PotionEffect
+            effect: 1
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+          - ==: PotionEffect
+            effect: 5
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+    '4':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: RAW_FISH
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8233
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          custom-effects:
+          - ==: PotionEffect
+            effect: 1
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+          - ==: PotionEffect
+            effect: 5
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+    '5':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: RAW_FISH
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8233
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          custom-effects:
+          - ==: PotionEffect
+            effect: 1
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+          - ==: PotionEffect
+            effect: 5
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+    '6':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: RAW_FISH
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8233
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          custom-effects:
+          - ==: PotionEffect
+            effect: 1
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+          - ==: PotionEffect
+            effect: 5
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+    '7':
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        type: RAW_FISH
+        amount: 64
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        type: POTION
+        damage: 8233
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          custom-effects:
+          - ==: PotionEffect
+            effect: 1
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true
+          - ==: PotionEffect
+            effect: 5
+            duration: 1800
+            amplifier: 1
+            ambient: false
+            has-particles: true

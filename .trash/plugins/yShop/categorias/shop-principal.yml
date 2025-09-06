@@ -1,0 +1,85 @@
+Comando: 'shop'
+Permissao: ''
+ComandoIgual: true
+Tamanho: 27
+Nome: '&7Shop'
+Quantia chat: false
+Confirmacao: false
+
+Itens:
+   Item1:
+      InvStackVerify: 64
+      Slot: 12
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 406
+         Data: 0
+         Glow: false
+         Name: '&aLimite de Compra'
+         Lore:
+         - '&7Aqui você poderá adquirir vários'
+         - '&7tipos de limite de compra.'
+      Acao:
+      - '[abrir]shop-limites.yml'
+      Acao direito:
+      - '[abrir]shop-limites.yml'
+      Comprar:
+         Permitir desconto: false
+         Usar itens: false
+         Usar comandos: false
+         Contabilizar comandos: false
+         Repetir comandos: false
+         Comandos:
+         - ''
+         Itens:
+            Pedra preciosa:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''
+   Item2:
+      InvStackVerify: 64
+      Slot: 14
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 399
+         Data: 0
+         Glow: false
+         Name: '&aEspeciais'
+         Lore:
+         - '&7Aqui você poderá adquirir vários'
+         - '&7tipos de coisas especiais.'
+      Acao:
+      - '[abrir]shop-especiais.yml'
+      Acao direito:
+      - '[abrir]shop-especiais.yml'
+      Comprar:
+         Permitir desconto: false
+         Usar itens: false
+         Usar comandos: false
+         Contabilizar comandos: false
+         Repetir comandos: false
+         Comandos:
+         - ''
+         Itens:
+            Pedra preciosa:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: true
+               Lore:
+               - ''
+               Enchants:
+               - ''

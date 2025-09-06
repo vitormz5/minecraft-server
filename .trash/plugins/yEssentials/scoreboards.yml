@@ -1,0 +1,10 @@
+enabled: false
+
+scoreboards:
+  score1:
+    priority: 1
+    world: 'ALL'
+    permission: ''
+    title: ''
+    lines:
+      - '&r'

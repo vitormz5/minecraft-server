@@ -1,0 +1,203 @@
+# Velocidade ao quebrar
+Eficiencia:
+  # Ordem do enchant no menu
+  Ordem: 2
+  Display: 'Eficiência'
+  Padrao: 1
+  Maximo: 50
+  BonusPorLevel: 100
+  Preco:
+    Padrao: 350.0
+    PerLevel: 10000.0
+  Prices-Default:
+    price1:
+      provider: 'money'
+      price: 1.0
+  Prices-PerLevel:
+    price1:
+      provider: 'money'
+      price: 1.0
+  MostrarMenu: true
+  Displays: # Item que aparecerá no menu de evolução
+    Pode: # quando puder evoluir
+      CustomSkull: false
+      URL: ''
+      ID: 270
+      Glow: false
+      Data: 0
+      Name: '&aEficiência &l{atual}'
+      Lore:
+        - '&7Quebre os blocos com'
+        - '&7mais velocidade.'
+        - ''
+        - ' &fNível: &7{atual}/{maximo}'
+        - ' &fCusto: &a&l✧&a{moedas} '
+        - ''
+        - '&aOpções de evolução:'
+        - '&8 ▶ &fEsquerdo: &7Evoluir 1x'
+        - '&8 ▶ &fDireto: &7Escolher quantia'
+        - '&8 ▶ &fBotão Q: &7Máximo possível'
+    NaoPode: # quando não puder evoluir
+      CustomSkull: false
+      URL: ''
+      ID: 270
+      Data: 0
+      Name: '&cEficiência &l{atual}'
+      Lore:
+        - '&7Quebre os blocos com'
+        - '&7mais velocidade.'
+        - ''
+        - ' &fNível: &7{atual}/{maximo}'
+        - ' &fCusto: &a&l✧&a{moedas} '
+        - ''
+        - '&cPlantas insuficientes.'
+    Maximo: # quando já estiver no máximo
+      CustomSkull: false
+      URL: '5d8604b9e195367f85a23d03d9dd503638fcfb05b0032535bc43734422483bde'
+      ID: 270
+      Data: 0
+      Name: '&8Eficiência &l{atual}'
+      Lore:
+        - '&7Quebre os blocos com'
+        - '&7mais velocidade.'
+        - ''
+        - ' &fNível: &7{atual}/{maximo}'
+        - ''
+        - '&8Nível máximo atingido.'
+
+# Bônus de drop
+Fortuna:
+  # Ordem do enchant no menu
+  Ordem: 3
+  Display: 'Bônus'
+  Padrao: 1
+  Maximo: 500
+  BonusPorLevel: 100.0
+  Preco:
+    Padrao: 350.0
+    PerLevel: 1270.0
+  Prices-Default:
+    price1:
+      provider: 'money'
+      price: 1.0
+  Prices-PerLevel:
+    price1:
+      provider: 'money'
+      price: 1.0
+  # Aparecer no menu de evolução
+  MostrarMenu: true
+  Displays: # Item que aparecerá no menu de evolução
+    Pode: # quando puder evoluir
+      CustomSkull: false
+      URL: ''
+      ID: GOLD_INGOT
+      Glow: false
+      Data: 0
+      Name: '&aFortuna &l{atual}'
+      Lore:
+        - '&7Receba mais cash ao'
+        - '&7quebrar plantações.'
+        - ''
+        - ' &fNível: &7{atual}/{maximo}'
+        - ' &fCusto: &a&l✧&a{moedas} '
+        - ''
+        - '&aOpções de evolução:'
+        - '&8 ▶ &fEsquerdo: &7Evoluir 1x'
+        - '&8 ▶ &fDireto: &7Escolher quantia'
+        - '&8 ▶ &fBotão Q: &7Máximo possível'
+    NaoPode: # quando não puder evoluir
+      CustomSkull: false
+      URL: ''
+      ID: GOLD_INGOT
+      Glow: false
+      Data: 0
+      Name: '&cFortuna &l{atual}'
+      Lore:
+        - '&7Receba mais cash ao'
+        - '&7quebrar plantações.'
+        - ''
+        - ' &fNível: &7{atual}/{maximo}'
+        - ' &fCusto: &a&l✧&a{moedas} '
+        - ''
+        - '&cPlantas insuficientes.'
+    Maximo: # quando já estiver no máximo
+      CustomSkull: false
+      URL: ''
+      ID: GOLD_INGOT
+      Glow: false
+      Data: 0
+      Name: '&8Fortuna &l{atual}'
+      Lore:
+        - '&7Receba mais cash ao'
+        - '&7quebrar plantações.'
+        - ''
+        - ' &fNível: &7{atual}/{maximo}'
+        - ''
+        - '&8Nível máximo atingido.'  
+
+# Ganhar mais moedas de farm
+Multiplicador:
+  Ordem: 4
+  Display: 'Multiplicador'
+  Padrao: 1
+  Maximo: 500
+  BonusPorLevel: 100.0 # em porcentagem
+  Preco:
+    Padrao: 350.0
+    PerLevel: 1270.0
+  Prices-Default:
+    price1:
+      provider: 'money'
+      price: 1.0
+  Prices-PerLevel:
+    price1:
+      provider: 'money'
+      price: 1.0
+  # Aparecer no menu de evolução
+  MostrarMenu: true
+  Displays: # Item que aparecerá no menu de evolução
+    Pode: # quando puder evoluir
+      CustomSkull: false
+      URL: ''
+      ID: 381
+      Glow: false
+      Data: 0
+      Name: '&aFertilização &l{atual}'
+      Lore:
+        - '&7Receba mais plantas ao'
+        - '&7quebrar plantações.'
+        - ''
+        - ' &fNível: &7{atual}/{maximo}'
+        - ' &fCusto: &a&l✧&a{moedas} '
+        - ''
+        - '&aOpções de evolução:'
+        - '&8 ▶ &fEsquerdo: &7Evoluir 1x'
+        - '&8 ▶ &fDireto: &7Escolher quantia'
+        - '&8 ▶ &fBotão Q: &7Máximo possível'
+    NaoPode: # quando não puder evoluir
+      CustomSkull: false
+      URL: ''
+      ID: 381
+      Data: 0
+      Name: '&cFertilização &l{atual}'
+      Lore:
+        - '&7Receba mais plantas ao'
+        - '&7quebrar plantações.'
+        - ''
+        - ' &fNível: &7{atual}/{maximo}'
+        - ' &fCusto: &a&l✧&a{moedas} '
+        - ''
+        - '&cPlantas insuficientes.'
+    Maximo: # quando já estiver no máximo
+      CustomSkull: false
+      URL: '5d8604b9e195367f85a23d03d9dd503638fcfb05b0032535bc43734422483bde'
+      ID: 381
+      Data: 0
+      Name: '&8Fertilização &l{atual}'
+      Lore:
+        - '&7Receba mais plantas ao'
+        - '&7quebrar plantações.'
+        - ''
+        - ' &fNível: &7{atual}/{maximo}'
+        - ''
+        - '&8Nível máximo atingido.'

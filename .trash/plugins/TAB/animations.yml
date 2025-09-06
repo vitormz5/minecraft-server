@@ -1,0 +1,53 @@
+tab:
+  change-interval: 150
+  texts:
+  - '&6&lM&f&lINER &8▸ &7%online%'
+  - '&e&lM&6&lI&f&lNER &8▸ &7%online%'
+  - '&f&lM&e&lI&6&lN&f&lER &8▸ &7%online%'
+  - '&f&lMI&e&lN&6&lE&f&lR &8▸ &7%online%'
+  - '&6&lM&f&lIN&e&lE&6&lR &8▸ &7%online%'
+cave:
+  change-interval: 200
+  texts:
+  - '&4&lC&c&lAVERNA'
+  - '&c&lC&4&lA&c&lVERNA'
+  - '&c&lCA&4&lV&c&lERNA'
+  - '&c&lCAV&4&lE&c&lRNA'
+  - '&c&lCAVE&4&lR&c&lNA'
+  - '&c&lCAVER&4&lN&c&lA'
+hyrax:
+  change-interval: 300
+  texts:
+  - '&4&lH&f&lYRAX'
+  - '&c&lH&4&lY&f&LRAX'
+  - '&f&lH&c&lY&4&lR&f&lAX'
+  - '&f&lHY&c&lR&4&lA&f&lX'  
+  - '&f&lHYR&c&lA&4&lX'
+  - '&f&lHYRA&c&lX'
+  - '&f&lHYRAX'
+  - '&4&lHYRAX'
+  - '&c&lHYRAX'
+  - '&4&lHYRAX'
+  - '&c&lHYRAX'
+vip:
+  change-interval: 300
+  texts:
+  - '&5&lS&f&lHADOW'
+  - '&d&lS&5&lH&f&lADOW'
+  - '&f&lS&d&lH&5&lA&f&lDOW'
+  - '&f&lSH&d&lA&5&lD&f&lOW'
+  - '&f&lSHA&d&lD&5&lO&f&lW'
+  - '&f&lSHAD&d&lO&5&lW'
+  - '&f&lSHADO&d&lW'
+  - '&f&lSHADOW'
+  - '&5&lSHADOW'
+  - '&d&lSHADOW'
+  - '&5&lSHADOW'
+  - '&d&lSHADOW'
+  - '&5&lSHADOW'
+  - '&d&lSHADOW'
+eco:
+  change-interval: 1200
+  texts:
+  - '&fGemas: &5❖%yrankup_coin%'
+  - '&fPlantas &2✧%yplantacoes_moedas%'

@@ -1,0 +1,581 @@
+Comando: 'shop'
+Permissao: '' 
+#
+Tamanho: 45
+Nome: '&8Loja de Cash'
+Quantia chat: true
+Confirmacao: true
+Itens:
+   item5:
+      Slot: 10
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 370
+         Data: 0
+         Glow: false
+         Name: '&bLimite de Compra &7[500]'
+         Lore:
+          - '&7Com esse limite você poderá'
+          - '&7adquirir mais spawners por vez.'
+          - ''
+          - ' &b│ &fQuantia: &b∞500'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'          
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 4000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'cheque criar {player} 500 yspawnersshop'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item6:
+      Slot: 19
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 370
+         Data: 0
+         Glow: false
+         Name: '&bLimite de Compra &7[1K]'
+         Lore:
+          - '&7Com esse limite você poderá'
+          - '&7adquirir mais spawners por vez.'
+          - ''
+          - ' &b│ &fQuantia: &b∞1K'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'          
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 8000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'cheque criar {player} 1k yspawnersshop'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item7:
+      Slot: 28
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 370
+         Data: 0
+         Glow: false
+         Name: '&bLimite de Compra &7[2K]'
+         Lore:
+          - '&7Com esse limite você poderá'
+          - '&7adquirir mais spawners por vez.'
+          - ''
+          - ' &b│ &fQuantia: &b∞2K'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'          
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 16000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'cheque criar {player} 2k yspawnersshop'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item8:
+      Slot: 25
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 384
+         Data: 0
+         Glow: false
+         Name: '&3Booster de Pesca'
+         Lore:
+          - '&7Multiplique os drops'
+          - '&7do seu lixeiro.'
+          - ''
+          - ' &3Informações:'
+          - ' &3│ &fDuração: &71 hora'
+          - ' &3│ &fBônus: &750%'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'          
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 500000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'gic {player} pesca50p30min 1 1'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item9:
+      Slot: 21
+      Display:
+         CustomSkull: true
+         URL: '91361e576b493cbfdfae328661cedd1add55fab4e5eb418b92cebf6275f8bb4'
+         ID: 384
+         Data: 0
+         Glow: false
+         Name: '&aBateria &7[Nvl 2]'
+         Lore:
+          - '&7Utilize este item para'
+          - '&7ligar seus robôs.'
+          - ''
+          - '&7 Essa bateria possui'
+          - '  &8▸ &f100 POWER'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'          
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 5000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'fuel give {player} bateria2 1'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item10:
+      Slot: 12
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 284
+         Data: 0
+         Glow: true
+         Name: '&eLimpador de Terrenos'
+         Lore:
+          - '&7Utilize esse item para'
+          - '&7limpar seu plot.'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'          
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 100000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'clearplot give {player} 1'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item11:
+      Slot: 14
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: PAPER
+         Data: 0
+         Glow: false
+         Name: '&bPermissão para Voar'
+         Lore:
+          - '&7Com essa permissão você poderá'
+          - '&7utilizar o comando /voar.'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'          
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 80000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'lp user {player} p set yessentials.fly'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item13:
+      Slot: 23
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: PAPER
+         Data: 0
+         Glow: false
+         Name: '&bPermissão Chat'
+         Lore:
+          - '&7Com essa permissão você poderá'
+          - '&7utilizar cores no chat'
+          - '&7local e global.'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'          
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 180000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'lp user {player} p set nchat.allcolors'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item1951:
+      Slot: 32
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: PAPER
+         Data: 0
+         Glow: false
+         Name: '&bPermissão Chat'
+         Lore:
+          - '&7Com essa permissão você poderá'
+          - '&7utilizar [item] no chat'
+          - '&7local e global.'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'          
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 520000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'lp user {player} p set nchat.channel.global.item'
+         - 'lp user {player} p set nchat.channel.local.item'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item14:
+      Slot: 16
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 384
+         Data: 0
+         Glow: false
+         Name: '&dBooster de Mina'
+         Lore:
+          - '&7Aumente a quantia de coins'
+          - '&7na área de mineração.'
+          - ''
+          - ' &dInformações:'
+          - ' &d│ &fDuração: &730 minutos'
+          - ' &d│ &fBônus: &725%'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'           
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 100000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'gic {player} mina25x30min 1 1'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   item15:
+      Slot: 30
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 351
+         Data: 10
+         Glow: false
+         Name: '&aPapel VIP'
+         Lore:
+          - '&7Ao comprar esse item você'
+          - '&7irá receber VIP de 1 dia.'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'           
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 1000000000000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'gic {player} vipfree1d 1 1'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''
+
+   removedor:
+      Slot: 34
+      Display:
+         CustomSkull: false
+         URL: ''
+         ID: 359
+         Data: 0
+         Glow: true
+         Name: '&bRemovedor de Plantações'
+         Lore:
+          - '&7Remova as plantações'
+          - '&7de seu terreno.'
+          - ''
+          - '&8&l ► &fCusto: &6✪{yPoints}'
+          - ''
+          - '&aClique para adquirir.'           
+      Custos:
+         Custo1:
+            Display: 'Cash'
+            Tipo: 'yPoints'
+            Custo: 500000.0
+      Acao:
+      - '[comprar]'
+      Acao direito:
+      - '[comprar]'
+      Comprar:
+         Permitir desconto: true
+         Usar itens: false
+         Usar comandos: true
+         Contabilizar comandos: false
+         Repetir comandos: true
+         Comandos:
+         - 'darkit removedor {player}'
+         Itens:
+            item:
+               CustomSkull: false
+               URL: ''
+               ID: 1
+               Data: 0
+               Amount: 1
+               Name: ''
+               Glow: false
+               Lore: []
+               Enchants:
+               - ''                     
+                                                                                                                                                                                                                                       
+                             

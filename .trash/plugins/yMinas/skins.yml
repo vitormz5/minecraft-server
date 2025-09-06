@@ -1,0 +1,156 @@
+Skins:
+  stone:
+    order: 1
+    type: 'STONE'
+    item:
+      material: 'STONE_PICKAXE'
+      name: '&aSkin de Pedra'
+      lore: ['&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', ' &8• &fBônus: &a5%', ' &8• &fRaridade: &6✬✬&7✬✬✬✬', '', '&aClique para ativar essa skin.']
+    menu:
+      equip:
+        material: 'STONE_PICKAXE'
+        name: '&aSkin de Pedra'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a5%', '&8• &fRaridade: &6✬✬&7✬✬✬✬', '', '&aClique para equipar essa skin.' ]
+      equipped:
+        material: 'STONE_PICKAXE'
+        name: '&aSkin de Pedra'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a5%', '&8• &fRaridade: &6✬✬&7✬✬✬✬', '', '&aSkin já está equipada.' ]
+      has:
+        material: 'STONE_PICKAXE'
+        name: '&aSkin de Pedra'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a5%', '&8• &fRaridade: &6✬✬&7✬✬✬✬', '', '&cVocê não possui esta skin.' ]
+    name: '&2&lPICARETA &8▸ &7[{blocos_quebrados}]'
+    lore:
+      - '&7Inquebrável ∞'
+      - '{enchants}'
+      - ''
+      - ' &2▎ &fNível: &2{nivel}'
+      - ' &2▎ &fEXP: &2{energia}/{energia_proximo}'
+      - ''
+      - '&a+5% Skin de Pedra'
+      - ''
+    bonus: 5.0
+  iron:
+    order: 2
+    type: 'IRON'
+    item:
+      material: 'IRON_PICKAXE'
+      name: '&aSkin de Ferro'
+      lore: ['&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', ' &8• &fBônus: &a9%', ' &8• &fRaridade: &6✬✬✬&7✬✬✬', '', '&aClique para ativar essa skin.']
+    menu:
+      equip:
+        material: 'IRON_PICKAXE'
+        name: '&aSkin de Ferro'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a9%', '&8• &fRaridade: &6✬✬✬&7✬✬✬', '', '&aClique para equipar essa skin.' ]
+      equipped:
+        material: 'IRON_PICKAXE'
+        name: '&aSkin de Ferro'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a9%', '&8• &fRaridade: &6✬✬✬&7✬✬✬', '', '&aSkin já está equipada.' ]
+      has:
+        material: 'IRON_PICKAXE'
+        name: '&aSkin de Ferro'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a9%', '&8• &fRaridade: &6✬✬✬&7✬✬✬', '', '&cVocê não possui esta skin.' ]
+    name: '&2&lPICARETA &8▸ &7[{blocos_quebrados}]'
+    lore:
+      - '&7Inquebrável ∞'
+      - '{enchants}'
+      - ''
+      - ' &2▎ &fNível: &2{nivel}'
+      - ' &2▎ &fEXP: &2{energia}/{energia_proximo}'
+      - ''
+      - '&a+9% Skin de Ferro'
+      - ''
+    bonus: 9.0
+  gold:
+    order: 3
+    type: 'GOLD'
+    item:
+      material: 'GOLD_PICKAXE'
+      name: '&aSkin de Ouro'
+      lore: ['&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', ' &8• &fBônus: &a15%', ' &8• &fRaridade: &6✬✬✬✬&7✬✬', '', '&aClique para ativar essa skin.']
+    menu:
+      equip:
+        material: 'GOLD_PICKAXE'
+        name: '&aSkin de Ouro'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a15%', '&8• &fRaridade: &6✬✬✬✬&7✬✬', '', '&aClique para equipar essa skin.' ]
+      equipped:
+        material: 'GOLD_PICKAXE'
+        name: '&aSkin de Ouro'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a15%', '&8• &fRaridade: &6✬✬✬✬&7✬✬', '', '&aSkin já está equipada.' ]
+      has:
+        material: 'GOLD_PICKAXE'
+        name: '&aSkin de Ouro'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a15%', '&8• &fRaridade: &6✬✬✬✬&7✬✬', '', '&cVocê não possui esta skin.' ]
+    name: '&2&lPICARETA &8▸ &7[{blocos_quebrados}]'
+    lore:
+      - '&7Inquebrável ∞'
+      - '{enchants}'
+      - ''
+      - ' &2▎ &fNível: &2{nivel}'
+      - ' &2▎ &fEXP: &2{energia}/{energia_proximo}'
+      - ''
+      - '&a+15% Skin de Ouro'
+      - ''
+    bonus: 15.0
+  diamond:
+    order: 4
+    type: 'DIAMOND'
+    item:
+      material: 'DIAMOND_PICKAXE'
+      name: '&aSkin de Diamante'
+      lore: ['&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', ' &8• &fBônus: &a20%', ' &8• &fRaridade: &6✬✬✬✬✬&7✬', '', '&aClique para ativar essa skin.']
+    menu:
+      equip:
+        material: 'DIAMOND_PICKAXE'
+        name: '&aSkin de Diamante'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a20%', '&8• &fRaridade: &6✬✬✬✬✬&7✬', '', '&aClique para equipar essa skin.' ]
+      equipped:
+        material: 'DIAMOND_PICKAXE'
+        name: '&aSkin de Diamante'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a20%', '&8• &fRaridade: &6✬✬✬✬✬&7✬', '', '&aSkin já está equipada.' ]
+      has:
+        material: 'DIAMOND_PICKAXE'
+        name: '&aSkin de Diamante'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a20%', '&8• &fRaridade: &6✬✬✬✬✬&7✬', '', '&cVocê não possui esta skin.' ]
+    name: '&2&lPICARETA &8▸ &7[{blocos_quebrados}]'
+    lore:
+      - '&7Inquebrável ∞'
+      - '{enchants}'
+      - ''
+      - ' &2▎ &fNível: &2{nivel}'
+      - ' &2▎ &fEXP: &2{energia}/{energia_proximo}'
+      - ''
+      - '&a+20% Skin de Diamante'
+      - ''
+    bonus: 20.0
+  emerald:
+    order: 4
+    type: 'DIAMOND'
+    item:
+      material: 'DIAMOND_PICKAXE'
+      name: '&aSkin de Esmeralda'
+      lore: ['&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', ' &8• &fBônus: &a75%', ' &8• &fRaridade: &6✬✬✬✬✬✬', '', '&aClique para ativar essa skin.']
+    menu:
+      equip:
+        material: 'DIAMOND_PICKAXE'
+        name: '&aSkin de Esmeralda'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a75%', '&8• &fRaridade: &6✬✬✬✬✬&7✬', '', '&aClique para equipar essa skin.' ]
+      equipped:
+        material: 'DIAMOND_PICKAXE'
+        name: '&aSkin de Esmeralda'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a75%', '&8• &fRaridade: &6✬✬✬✬✬&7✬', '', '&aSkin já está equipada.' ]
+      has:
+        material: 'DIAMOND_PICKAXE'
+        name: '&aSkin de Esmeralda'
+        lore: [ '&7Ao utilizar essa skin de picareta, você', '&7receberá um bônus exclusivo em sua', '&7área de mineração.', '', '&8• &fBônus: &a75%', '&8• &fRaridade: &6✬✬✬✬✬&7✬', '', '&cVocê não possui esta skin.' ]
+    name: '&2&lPICARETA &8▸ &7[{blocos_quebrados}]'
+    lore:
+      - '&7Inquebrável ∞'
+      - '{enchants}'
+      - ''
+      - ' &2▎ &fNível: &2{nivel}'
+      - ' &2▎ &fEXP: &2{energia}/{energia_proximo}'
+      - ''
+      - '&a+75% Skin de Diamante'
+      - ''
+    bonus: 100.0

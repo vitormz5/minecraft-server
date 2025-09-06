@@ -1,0 +1,58 @@
+# item do ovo
+egg:
+  material: '393:54'
+  name: '&3&lBOSS ZOMBIE'
+  lore: [ '&fHP: &4❤&c1000&f.', '', '&fQuantia: &b{amount}' ]
+
+# Entidade que será spawnada
+# Lista de entidades: https://helpch.at/docs/1.8.8/org/bukkit/entity/EntityType.html
+entity: 'ZOMBIE'
+
+# Vida do boss
+health: 7500
+
+# Nome do boss
+name: '&3&lBOSS ZOMBIE &7x{stack}'
+
+# Bater no boss apenas com uma matadora
+sword-hit: true
+
+custom-entity:
+  # Ativar a entidade custom. Precisa do yStackBossesMPetAddon e do MiniaturePets
+  enabled: false
+  # Arquivo da entidade da pasta de pets do MiniaturePets
+  entity: ''
+
+message:
+  kill:
+    actionbar: '&c-{stack} &3&lBOSS ZOMBIE.'
+    title: '&c-{stack} &3&lBOSS ZOMBIE.'
+    chat: |
+
+      &&3&lBOSS ZOMBIE: &7Parabéns guerreiro, você conseguiu me matar. Recolha suas recompensas no &f&n/boss&7.
+
+  hit:
+    actionbar: '&3&lBOSS ZOMBIE &7(x{stack}) > &c❤ {health} &4[-{damage}] {progressbar}'
+    title: ''
+    chat: ''
+  interact:
+    actionbar: '&3&lBOSS ZOMBIE &7(x{stack}) > &c❤ {health} {progressbar}'
+    title: ''
+    chat: ''
+
+# Efeitos que serão aplicados quando um jogador bater no boss
+# Tipos: FOGO, EXPLOSAO, DANO, VENENO, EMPURRAR, NAUSEA, CEGUEIRA
+effects:
+  e1:
+    chance: 10.0
+    # Use: EFEITO:AMPLIFIER
+    list: [ 'FOGO:10', 'EXPLOSAO:1', 'EMPURRAR:3' ]
+
+# Recompensas do boss
+# As recompensas são cadastradas na recompensas.yml
+# Use: chance,recompense
+# Quantia de recompensas que serão dadas
+reward-amount: 1
+# Dropar as recompensas no chão
+reward-ground: false
+rewards: [ '15,limite125', '25,ouro200', '30,tokens1000', '30,azar', '0.05,keyperdida', '0.5,keylimite', '0.5,keyminer', '0.005,creditos1' ]

@@ -1,0 +1,142 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  name: 'Loja - Ferramentas'
+
+  rows: 5
+  
+  type: CHEST
+
+  command: ''
+
+  auto-refresh: 5
+ 
+  open-action: ''
+ 
+  open-with-item:
+    id: wool:1
+    left-click: false
+    right-click: false
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+capacete:
+  LEFT-CLICK-COMMAND: 'give: 310, 1; open: ferramentas.yml'
+  RIGHT-CLICK-COMMAND: 'give: 310, 1; open: ferramentas.yml'
+  NAME: '&eCapacete de Diamante'
+  ID: '310'
+  PRICE: 400
+  LORE:
+    - '&7'
+    - '&7Preco: &a500.000'
+    - '&7Quantidade: &fx1'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 11
+peitoral:
+  LEFT-CLICK-COMMAND: 'give: 311, 1; open: ferramentas.yml'
+  RIGHT-CLICK-COMMAND: 'give: 311, 1; open: ferramentas.yml'
+  NAME: '&ePeitoral de Diamante'
+  ID: '311'
+  PRICE: 500000
+  LORE:
+    - '&7'
+    - '&7Preco: &a500.000'
+    - '&7Quantidade: &fx1'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 12
+calca:
+  LEFT-CLICK-COMMAND: 'give: 312, 1; open: ferramentas.yml'
+  RIGHT-CLICK-COMMAND: 'give: 312, 1; open: ferramentas.yml'
+  NAME: '&eCalca de Diamante'
+  ID: '312'
+  PRICE: 500000
+  LORE:
+    - '&7'
+    - '&7Preco: &a500.000'
+    - '&7Quantidade: &fx1'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 14
+bota:
+  LEFT-CLICK-COMMAND: 'give: 313, 1; open: ferramentas.yml'
+  RIGHT-CLICK-COMMAND: 'give: 313, 1; open: ferramentas.yml'
+  NAME: '&eBota de Diamante'
+  ID: '313'
+  PRICE: 500000
+  LORE:
+    - '&7'
+    - '&7Preco: &a500.000'
+    - '&7Quantidade: &fx1'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 15
+espada:
+  LEFT-CLICK-COMMAND: 'give: 276, 1; open: ferramentas.yml'
+  RIGHT-CLICK-COMMAND: 'give: 276, 1; open: ferramentas.yml'
+  NAME: '&eEspada de Diamante'
+  ID: '276'
+  PRICE: 500000
+  LORE:
+    - '&7'
+    - '&7Preco: &a500.000'
+    - '&7Quantidade: &fx1'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 20
+machado:
+  LEFT-CLICK-COMMAND: 'give: 279, 1; open: ferramentas.yml'
+  RIGHT-CLICK-COMMAND: 'give: 279, 1; open: ferramentas.yml'
+  NAME: '&eMachado de Diamante'
+  ID: '279'
+  PRICE: 500000
+  LORE:
+    - '&7'
+    - '&7Preco: &a500.000'
+    - '&7Quantidade: &fx1'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 23
+picareta:
+  LEFT-CLICK-COMMAND: 'give: 278, 1; open: ferramentas.yml'
+  RIGHT-CLICK-COMMAND: 'give: 278, 1; open: ferramentas.yml'
+  NAME: '&ePicareta de Diamante'
+  ID: '278'
+  PRICE: 500000
+  LORE:
+    - '&7'
+    - '&7Preco: &a500.000'
+    - '&7Quantidade: &fx1'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 21
+pa:
+  LEFT-CLICK-COMMAND: 'give: 277, 1; open: ferramentas.yml'
+  RIGHT-CLICK-COMMAND: 'give: 277, 1; open: ferramentas.yml'
+  NAME: '&ePa de Diamante'
+  ID: '277'
+  PRICE: 500000
+  LORE:
+    - '&7'
+    - '&7Preco: &a500.000'
+    - '&7Quantidade: &fx1'
+    - '&7'
+    - '&eClique para comprar este item!'
+  SLOT: 24
+voltar:
+  LEFT-CLICK-COMMAND: 'open: loja.yml'
+  RIGHT-CLICK-COMMAND: 'open: loja.yml'
+  NAME: '&cVoltar'
+  ID: 'ARROW'
+  SLOT: 40

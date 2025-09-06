@@ -1,0 +1,4973 @@
+--------------[ Deep_Sadness was punished for Auto Clicker (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 14:29:57
+
+Location:
+ - World: Spawn
+ - X: -1771.3887765053812
+ - Y: 158.0
+ - Z: -15104.185607851336
+
+Information:
+ - UUID: 562a1fd9-e678-4665-b79c-8c36318ce847
+ - Keep Alive Ping: 131
+ - Transaction Ping: 120
+ - Server TPS: 19.99
+ - Sensitivity: 54
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:v2.20.8-2533
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.7 seconds ago
+
+Total Violations: 5
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 2445
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 34
+ - Since Firework Ticks: 4754
+ - Ticks Existed: 6000
+ - Since Vehicle Ticks: 4654
+ - Since Liquid Ticks: 4654
+ - Queued Transactions: 0
+ - Joined: 301 seconds ago
+ - Holding Item: ItemStack{GOLDEN_APPLE x 25}
+
+All Violations:
+ - Auto Clicker (Type A) [VL: 5] (Left clicking too quickly.)
+ - Auto Clicker (Type R) [VL: 3] (Impossible consistency.)
+ - Auto Clicker (Type T) [VL: 3] (Too low kurtosis)
+
+Blocks Nearby: [GLOWING_REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, REDSTONE_ORE, GLOWING_REDSTONE_ORE, GLOWING_REDSTONE_ORE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, REDSTONE_ORE, GLOWING_REDSTONE_ORE, REDSTONE_ORE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=ManoSlower}]
+Potion Effects: [NIGHT_VISION:(988102t-x1), ABSORPTION:604t-x0, DAMAGE_RESISTANCE:4204t-x0, FIRE_RESISTANCE:4204t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ vargaslcs was punished for Reach (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 16:36:42
+
+Location:
+ - World: Spawn
+ - X: -1705.8092579700651
+ - Y: 163.0
+ - Z: -16420.360624654793
+
+Information:
+ - UUID: f6c6fabb-f9d3-4755-981d-0cccbb4dc188
+ - Keep Alive Ping: 23
+ - Transaction Ping: 20
+ - Server TPS: 20
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 9.4 seconds ago
+
+Total Violations: 11
+ - Combat Violations: 10
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 6324
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 188
+ - Since Firework Ticks: 8425
+ - Ticks Existed: 14458
+ - Since Vehicle Ticks: 8325
+ - Since Liquid Ticks: 7191
+ - Queued Transactions: 0
+ - Joined: 722 seconds ago
+ - Holding Item: ItemStack{IRON_SWORD x 1}
+
+All Violations:
+ - Auto Clicker (Type A) [VL: 1] (Left clicking too quickly.)
+ - Auto Clicker (Type G) [VL: 1] (Too low outliers.)
+ - Auto Clicker (Type J) [VL: 1] (Impossible consistency.)
+ - Auto Clicker (Type N) [VL: 1] (Low deviation difference.)
+ - Auto Clicker (Type O) [VL: 2] (Impossible spike in CPS.)
+ - Auto Clicker (Type Q) [VL: 1] (Too low average deviation.)
+ - Auto Clicker (Type R) [VL: 3] (Impossible consistency.)
+ - Auto Clicker (Type T) [VL: 2] (Too low kurtosis)
+ - Reach (Type A) [VL: 8] (Hit from too far away.)
+ - Reach (Type B) [VL: 2] (Hit from too far away.)
+
+Blocks Nearby: [GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [ABSORPTION:2079t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ vargaslcs was punished for Reach (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 16:51:28
+
+Location:
+ - World: Spawn
+ - X: -1717.4801208278468
+ - Y: 167.0
+ - Z: -16405.2632031297
+
+Information:
+ - UUID: f6c6fabb-f9d3-4755-981d-0cccbb4dc188
+ - Keep Alive Ping: 18
+ - Transaction Ping: 23
+ - Server TPS: 19.99
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.8 seconds ago
+
+Total Violations: 8
+ - Combat Violations: 8
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 3882
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 16
+ - Since Firework Ticks: 10828
+ - Ticks Existed: 17609
+ - Since Vehicle Ticks: 10728
+ - Since Liquid Ticks: 4184
+ - Queued Transactions: 0
+ - Joined: 880 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Auto Clicker (Type G) [VL: 1] (Too low outliers.)
+ - Reach (Type A) [VL: 8] (Hit from too far away.)
+
+Blocks Nearby: [STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: []
+---------------------------------------------------------------------------
+
+
+--------------[ vargaslcs was punished for Reach (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 16:52:02
+
+Location:
+ - World: Spawn
+ - X: -1731.1138533337082
+ - Y: 163.0
+ - Z: -16421.60811821487
+
+Information:
+ - UUID: f6c6fabb-f9d3-4755-981d-0cccbb4dc188
+ - Keep Alive Ping: 17
+ - Transaction Ping: 20
+ - Server TPS: 19.98
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 10.7 seconds ago
+
+Total Violations: 8
+ - Combat Violations: 8
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 455
+ - Since Riptide Ticks: 200
+ - Flying Delay: 53
+ - Since Velocity Ticks: 214
+ - Since Firework Ticks: 642
+ - Ticks Existed: 538
+ - Since Vehicle Ticks: 542
+ - Since Liquid Ticks: 542
+ - Queued Transactions: 0
+ - Joined: 27 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Auto Clicker (Type N) [VL: 1] (Low deviation difference.)
+ - Auto Clicker (Type R) [VL: 1] (Impossible consistency.)
+ - Reach (Type A) [VL: 8] (Hit from too far away.)
+
+Blocks Nearby: [GRASS, GRASS, GRASS, AIR, AIR, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, LONG_GRASS, LONG_GRASS, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: []
+---------------------------------------------------------------------------
+
+
+--------------[ vargaslcs was punished for Reach (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 16:53:27
+
+Location:
+ - World: Spawn
+ - X: -1722.5642661168442
+ - Y: 163.0
+ - Z: -16426.362426403026
+
+Information:
+ - UUID: f6c6fabb-f9d3-4755-981d-0cccbb4dc188
+ - Keep Alive Ping: 18
+ - Transaction Ping: 18
+ - Server TPS: 20
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 3.5 seconds ago
+
+Total Violations: 19
+ - Combat Violations: 19
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 491
+ - Since Riptide Ticks: 200
+ - Flying Delay: 46
+ - Since Velocity Ticks: 70
+ - Since Firework Ticks: 1505
+ - Ticks Existed: 1583
+ - Since Vehicle Ticks: 1405
+ - Since Liquid Ticks: 409
+ - Queued Transactions: 0
+ - Joined: 79 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Auto Clicker (Type B) [VL: 1] (Too low standard deviation.)
+ - Auto Clicker (Type C) [VL: 3] (Rounded CPS values.)
+ - Auto Clicker (Type G) [VL: 2] (Too low outliers.)
+ - Auto Clicker (Type N) [VL: 4] (Low deviation difference.)
+ - Auto Clicker (Type O) [VL: 4] (Impossible spike in CPS.)
+ - Auto Clicker (Type R) [VL: 7] (Impossible consistency.)
+ - Auto Clicker (Type T) [VL: 1] (Too low kurtosis)
+ - Reach (Type A) [VL: 8] (Hit from too far away.)
+ - Reach (Type B) [VL: 11] (Hit from too far away.)
+
+Blocks Nearby: [GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: []
+---------------------------------------------------------------------------
+
+
+--------------[ vargaslcs was punished for Reach (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 16:54:40
+
+Location:
+ - World: Spawn
+ - X: -1709.6896367907727
+ - Y: 163.0
+ - Z: -16399.93353674191
+
+Information:
+ - UUID: f6c6fabb-f9d3-4755-981d-0cccbb4dc188
+ - Keep Alive Ping: 18
+ - Transaction Ping: 18
+ - Server TPS: 20
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 25.05 seconds ago
+
+Total Violations: 10
+ - Combat Violations: 9
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 736
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 501
+ - Since Firework Ticks: 1075
+ - Ticks Existed: 1297
+ - Since Vehicle Ticks: 975
+ - Since Liquid Ticks: 975
+ - Queued Transactions: 0
+ - Joined: 64 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Auto Clicker (Type A) [VL: 1] (Left clicking too quickly.)
+ - Auto Clicker (Type E) [VL: 1] (Too low variance.)
+ - Auto Clicker (Type G) [VL: 1] (Too low outliers.)
+ - Auto Clicker (Type N) [VL: 2] (Low deviation difference.)
+ - Auto Clicker (Type O) [VL: 2] (Impossible spike in CPS.)
+ - Auto Clicker (Type Q) [VL: 1] (Too low average deviation.)
+ - Auto Clicker (Type R) [VL: 6] (Impossible consistency.)
+ - Auto Clicker (Type T) [VL: 2] (Too low kurtosis)
+ - Reach (Type A) [VL: 8] (Hit from too far away.)
+ - Reach (Type B) [VL: 1] (Hit from too far away.)
+
+Blocks Nearby: [GRASS, GRASS, SMOOTH_BRICK, AIR, AIR, COBBLESTONE, AIR, AIR, SMOOTH_BRICK, AIR, AIR, COBBLESTONE, GRASS, GRASS, COBBLESTONE, AIR, AIR, COBBLESTONE, AIR, AIR, SMOOTH_BRICK, AIR, AIR, SMOOTH_BRICK, GRASS, GRASS, COBBLESTONE, AIR, AIR, COBBLESTONE, AIR, AIR, SMOOTH_BRICK, AIR, AIR, COBBLESTONE]
+Entities Nearby: []
+Potion Effects: []
+---------------------------------------------------------------------------
+
+
+--------------[ vargaslcs was punished for Reach (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 16:56:18
+
+Location:
+ - World: Spawn
+ - X: -1704.429344782377
+ - Y: 163.0
+ - Z: -16412.56050935059
+
+Information:
+ - UUID: f6c6fabb-f9d3-4755-981d-0cccbb4dc188
+ - Keep Alive Ping: 17
+ - Transaction Ping: 35
+ - Server TPS: 19.99
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.4 seconds ago
+
+Total Violations: 8
+ - Combat Violations: 8
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 1250
+ - Since Riptide Ticks: 200
+ - Flying Delay: 1
+ - Since Velocity Ticks: 8
+ - Since Firework Ticks: 1335
+ - Ticks Existed: 1323
+ - Since Vehicle Ticks: 1235
+ - Since Liquid Ticks: 1235
+ - Queued Transactions: 0
+ - Joined: 66 seconds ago
+ - Holding Item: ItemStack{IRON_SWORD x 1}
+
+All Violations:
+ - Auto Clicker (Type J) [VL: 2] (Impossible consistency.)
+ - Auto Clicker (Type O) [VL: 1] (Impossible spike in CPS.)
+ - Reach (Type A) [VL: 8] (Hit from too far away.)
+
+Blocks Nearby: [GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, COBBLESTONE, SMOOTH_BRICK, SMOOTH_BRICK, SMOOTH_BRICK, COBBLESTONE, COBBLESTONE, COBBLESTONE, COBBLESTONE, SMOOTH_BRICK, SMOOTH_BRICK, SMOOTH_BRICK, COBBLESTONE]
+Entities Nearby: []
+Potion Effects: [ABSORPTION:1856t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ vargaslcs was punished for Reach (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 17:06:37
+
+Location:
+ - World: Spawn
+ - X: -1717.8560948351549
+ - Y: 163.0
+ - Z: -16414.846118294252
+
+Information:
+ - UUID: f6c6fabb-f9d3-4755-981d-0cccbb4dc188
+ - Keep Alive Ping: 17
+ - Transaction Ping: 17
+ - Server TPS: 19.96
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 10.85 seconds ago
+
+Total Violations: 10
+ - Combat Violations: 10
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 1350
+ - Since Riptide Ticks: 200
+ - Flying Delay: 49
+ - Since Velocity Ticks: 217
+ - Since Firework Ticks: 5050
+ - Ticks Existed: 11956
+ - Since Vehicle Ticks: 4950
+ - Since Liquid Ticks: 537
+ - Queued Transactions: 0
+ - Joined: 606 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Reach (Type A) [VL: 8] (Hit from too far away.)
+ - Reach (Type B) [VL: 2] (Hit from too far away.)
+
+Blocks Nearby: [GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, LONG_GRASS, LONG_GRASS, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, LONG_GRASS, AIR, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [ABSORPTION:1736t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ vargaslcs was punished for Reach (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 17:09:20
+
+Location:
+ - World: Spawn
+ - X: -1708.3139252347848
+ - Y: 164.16513891380973
+ - Z: -16418.092364538195
+
+Information:
+ - UUID: f6c6fabb-f9d3-4755-981d-0cccbb4dc188
+ - Keep Alive Ping: 17
+ - Transaction Ping: 21
+ - Server TPS: 20
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.15 seconds ago
+
+Total Violations: 8
+ - Combat Violations: 8
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 2458
+ - Since Riptide Ticks: 200
+ - Flying Delay: 52
+ - Since Velocity Ticks: 3
+ - Since Firework Ticks: 2573
+ - Ticks Existed: 3019
+ - Since Vehicle Ticks: 2473
+ - Since Liquid Ticks: 2473
+ - Queued Transactions: 0
+ - Joined: 152 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Reach (Type A) [VL: 8] (Hit from too far away.)
+
+Blocks Nearby: [LONG_GRASS, LONG_GRASS, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, LONG_GRASS, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, LONG_GRASS, AIR, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [ABSORPTION:431t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ NelsinT was punished for Kill Aura (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 17:31:45
+
+Location:
+ - World: Spawn
+ - X: -4306.401108220785
+ - Y: 82.0
+ - Z: -15940.948135725448
+
+Information:
+ - UUID: 0d303272-4dca-47a9-b14c-7a11cab3b1c9
+ - Keep Alive Ping: 120
+ - Transaction Ping: 119
+ - Server TPS: 20
+ - Sensitivity: 43
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:cc82ad3/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 2.3 seconds ago
+
+Total Violations: 3
+ - Combat Violations: 3
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 835
+ - Since Riptide Ticks: 200
+ - Flying Delay: 51
+ - Since Velocity Ticks: 46
+ - Since Firework Ticks: 3188
+ - Ticks Existed: 5171
+ - Since Vehicle Ticks: 3088
+ - Since Liquid Ticks: 3088
+ - Queued Transactions: 0
+ - Joined: 258 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={FIRE_ASPECT=5, DAMAGE_ALL=13, DURABILITY=5}, internal=H4sIAAAAAAAA/+NiYOBi4K10LUvNK8kv1vUsSc3lQOMzMBdn5jIwAACPUaTqKgAAAA==}}
+
+All Violations:
+ - Auto Clicker (Type N) [VL: 1] (Low deviation difference.)
+ - Auto Clicker (Type O) [VL: 1] (Impossible spike in CPS.)
+ - Auto Clicker (Type R) [VL: 1] (Impossible consistency.)
+ - Kill Aura (Type B) [VL: 3] (Invalid acceleration.)
+
+Blocks Nearby: [STAINED_CLAY, STAINED_CLAY, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STAINED_CLAY, STAINED_CLAY, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STAINED_CLAY, STAINED_CLAY, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [SPEED:1013t-x1, INCREASE_DAMAGE:1051t-x1, ABSORPTION:2318t-x0, REGENERATION:518t-x4, DAMAGE_RESISTANCE:5918t-x0, FIRE_RESISTANCE:5918t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ Cooldorado was punished for Kill Aura (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 18:10:59
+
+Location:
+ - World: Spawn
+ - X: -4315.631426498423
+ - Y: 82.0
+ - Z: -15949.287398452283
+
+Information:
+ - UUID: fb416e6e-0cdb-3434-b4fa-2a5a1242ed63
+ - Keep Alive Ping: 23
+ - Transaction Ping: 26
+ - Server TPS: 20
+ - Sensitivity: 59
+ - Gamemode: SURVIVAL
+ - Client Brand: Cmclient:2033843:acdisabled
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.75 seconds ago
+
+Total Violations: 3
+ - Combat Violations: 3
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 722
+ - Since Riptide Ticks: 200
+ - Flying Delay: 47
+ - Since Velocity Ticks: 35
+ - Since Firework Ticks: 9721
+ - Ticks Existed: 33193
+ - Since Vehicle Ticks: 9621
+ - Since Liquid Ticks: 9621
+ - Queued Transactions: 0
+ - Joined: 1660 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={FIRE_ASPECT=5, DAMAGE_ALL=13, DURABILITY=5}, internal=H4sIAAAAAAAA/+NiYOBi4K10LUvNK8kv1vUsSc3lQOMzMBdn5jIwAACPUaTqKgAAAA==}}
+
+All Violations:
+ - Auto Clicker (Type C) [VL: 1] (Rounded CPS values.)
+ - Auto Clicker (Type J) [VL: 3] (Impossible consistency.)
+ - Auto Clicker (Type N) [VL: 1] (Low deviation difference.)
+ - Kill Aura (Type B) [VL: 3] (Invalid acceleration.)
+
+Blocks Nearby: [STAINED_CLAY, STAINED_CLAY, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STAINED_CLAY, STAINED_CLAY, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STAINED_CLAY, STAINED_CLAY, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=Pulsarrx}]
+Potion Effects: [SPEED:1171t-x1, INCREASE_DAMAGE:1134t-x1, ABSORPTION:1807t-x0, REGENERATION:7t-x4, DAMAGE_RESISTANCE:5407t-x0, FIRE_RESISTANCE:5407t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ Cooldorado was punished for Auto Clicker (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 18:12:28
+
+Location:
+ - World: Spawn
+ - X: -295.94999998807907
+ - Y: 84.0
+ - Z: -15553.63407892498
+
+Information:
+ - UUID: fb416e6e-0cdb-3434-b4fa-2a5a1242ed63
+ - Keep Alive Ping: 23
+ - Transaction Ping: 27
+ - Server TPS: 19.99
+ - Sensitivity: 59
+ - Gamemode: SURVIVAL
+ - Client Brand: Cmclient:2033843:acdisabled
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 33.9 seconds ago
+
+Total Violations: 5
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 1029
+ - Since Riptide Ticks: 200
+ - Flying Delay: 48
+ - Since Velocity Ticks: 678
+ - Since Firework Ticks: 344
+ - Ticks Existed: 1034
+ - Since Vehicle Ticks: 244
+ - Since Liquid Ticks: 244
+ - Queued Transactions: 0
+ - Joined: 53 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Auto Clicker (Type A) [VL: 5] (Left clicking too quickly.)
+
+Blocks Nearby: [AIR, STONE, AIR, AIR, COBBLE_WALL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(998970t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ LnTxx was punished for Kill Aura (Type K) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 20:17:57
+
+Location:
+ - World: Spawn
+ - X: -3558.3400026428076
+ - Y: 81.6595681015425
+ - Z: -14480.263190448173
+
+Information:
+ - UUID: 6c97fe1d-1f41-4e3a-870f-e87b4b50c716
+ - Keep Alive Ping: 6
+ - Transaction Ping: 8
+ - Server TPS: 20
+ - Sensitivity: 35
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.2 seconds ago
+
+Total Violations: 5
+ - Combat Violations: 5
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 267
+ - Since Riptide Ticks: 200
+ - Flying Delay: 51
+ - Since Velocity Ticks: 4
+ - Since Firework Ticks: 44405
+ - Ticks Existed: 92625
+ - Since Vehicle Ticks: 44305
+ - Since Liquid Ticks: 28614
+ - Queued Transactions: 0
+ - Joined: 4637 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Auto Clicker (Type B) [VL: 2] (Too low standard deviation.)
+ - Auto Clicker (Type C) [VL: 8] (Rounded CPS values.)
+ - Auto Clicker (Type E) [VL: 3] (Too low variance.)
+ - Auto Clicker (Type G) [VL: 1] (Too low outliers.)
+ - Auto Clicker (Type J) [VL: 9] (Impossible consistency.)
+ - Auto Clicker (Type N) [VL: 11] (Low deviation difference.)
+ - Auto Clicker (Type Q) [VL: 11] (Too low average deviation.)
+ - Auto Clicker (Type R) [VL: 8] (Impossible consistency.)
+ - Auto Clicker (Type S) [VL: 1] (Checks for amount of distinct delays.)
+ - Auto Clicker (Type T) [VL: 1] (Too low kurtosis)
+ - Kill Aura (Type K) [VL: 5] (Attack pattern.)
+
+Blocks Nearby: [STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STAINED_GLASS, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, QUARTZ_BLOCK, STAINED_GLASS, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: []
+---------------------------------------------------------------------------
+
+
+--------------[ vrw was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 20:53:28
+
+Location:
+ - World: Spawn
+ - X: -291.2425194643082
+ - Y: 80.5
+ - Z: -15559.0306081527
+
+Information:
+ - UUID: 2213e3ad-c1bb-4858-b974-4031879d829b
+ - Keep Alive Ping: 122
+ - Transaction Ping: 179
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Fabric
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 9.0 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 147
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 180
+ - Since Firework Ticks: 271
+ - Ticks Existed: 180
+ - Since Vehicle Ticks: 171
+ - Since Liquid Ticks: 171
+ - Queued Transactions: 0
+ - Joined: 8 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [STONE, STONE, STONE, STEP, STEP, STONE, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, STEP, STEP, STEP, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, STEP, STEP, STEP, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(999835t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ vrw was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 20:53:47
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 2213e3ad-c1bb-4858-b974-4031879d829b
+ - Keep Alive Ping: 47
+ - Transaction Ping: 181
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Fabric
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 2.9 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 32
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 58
+ - Since Firework Ticks: 207
+ - Ticks Existed: 58
+ - Since Vehicle Ticks: 107
+ - Since Liquid Ticks: 107
+ - Queued Transactions: 0
+ - Joined: 3 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999785t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ LeoDoGrau was punished for Kill Aura (Type J) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 21:33:00
+
+Location:
+ - World: Spawn
+ - X: -1787.4683162007518
+ - Y: 158.31975
+ - Z: -15094.807305175427
+
+Information:
+ - UUID: d914ac12-0f9a-400a-925a-49aea25a9369
+ - Keep Alive Ping: 21
+ - Transaction Ping: 19
+ - Server TPS: 19.99
+ - Sensitivity: 59
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:v2.20.8-2533
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.0 seconds ago
+
+Total Violations: 7
+ - Combat Violations: 7
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 3011
+ - Since Riptide Ticks: 200
+ - Flying Delay: 52
+ - Since Velocity Ticks: 0
+ - Since Firework Ticks: 54982
+ - Ticks Existed: 103887
+ - Since Vehicle Ticks: 54882
+ - Since Liquid Ticks: 4834
+ - Queued Transactions: 0
+ - Joined: 5205 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={DAMAGE_ALL=5, FIRE_ASPECT=2, DURABILITY=4}}}
+
+All Violations:
+ - Auto Clicker (Type C) [VL: 4] (Rounded CPS values.)
+ - Auto Clicker (Type E) [VL: 1] (Too low variance.)
+ - Auto Clicker (Type J) [VL: 11] (Impossible consistency.)
+ - Auto Clicker (Type Q) [VL: 4] (Too low average deviation.)
+ - Auto Clicker (Type R) [VL: 3] (Impossible consistency.)
+ - Kill Aura (Type J) [VL: 5] (Attack frequency.)
+ - Kill Aura (Type K) [VL: 2] (Attack pattern.)
+ - Kill Aura (Type L) [VL: 2] (Impossible strafe.)
+
+Blocks Nearby: [WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=higor7}]
+Potion Effects: [NIGHT_VISION:(992697t-x1), SPEED:3098t-x1, INCREASE_DAMAGE:3098t-x1, ABSORPTION:2225t-x0, REGENERATION:425t-x4, DAMAGE_RESISTANCE:5825t-x0, FIRE_RESISTANCE:5825t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ LeoDoGrau was punished for Kill Aura (Type J) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 21:52:04
+
+Location:
+ - World: Spawn
+ - X: -4312.642197748375
+ - Y: 82.31975
+ - Z: -15948.691606982096
+
+Information:
+ - UUID: d914ac12-0f9a-400a-925a-49aea25a9369
+ - Keep Alive Ping: 17
+ - Transaction Ping: 17
+ - Server TPS: 19.97
+ - Sensitivity: 59
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:v2.20.8-2533
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.0 seconds ago
+
+Total Violations: 6
+ - Combat Violations: 6
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 326
+ - Since Riptide Ticks: 200
+ - Flying Delay: 51
+ - Since Velocity Ticks: 0
+ - Since Firework Ticks: 14471
+ - Ticks Existed: 22697
+ - Since Vehicle Ticks: 14371
+ - Since Liquid Ticks: 10114
+ - Queued Transactions: 0
+ - Joined: 1132 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={FIRE_ASPECT=5, DAMAGE_ALL=13, DURABILITY=5}, internal=H4sIAAAAAAAA/+NiYOBi4K10LUvNK8kv1vUsSc3lQOMzMBdn5jIwAACPUaTqKgAAAA==}}
+
+All Violations:
+ - Auto Clicker (Type C) [VL: 4] (Rounded CPS values.)
+ - Auto Clicker (Type E) [VL: 1] (Too low variance.)
+ - Auto Clicker (Type J) [VL: 8] (Impossible consistency.)
+ - Auto Clicker (Type N) [VL: 4] (Low deviation difference.)
+ - Auto Clicker (Type Q) [VL: 4] (Too low average deviation.)
+ - Auto Clicker (Type R) [VL: 2] (Impossible consistency.)
+ - Auto Clicker (Type S) [VL: 1] (Checks for amount of distinct delays.)
+ - Kill Aura (Type J) [VL: 5] (Attack frequency.)
+ - Kill Aura (Type K) [VL: 1] (Attack pattern.)
+
+Blocks Nearby: [STAINED_CLAY, STAINED_CLAY, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STAINED_CLAY, STAINED_CLAY, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STAINED_CLAY, STAINED_CLAY, STAINED_CLAY, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [SPEED:1554t-x1, INCREASE_DAMAGE:1513t-x1, ABSORPTION:2286t-x0, REGENERATION:486t-x4, DAMAGE_RESISTANCE:5886t-x0, FIRE_RESISTANCE:5886t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ o1TzLenda was punished for Kill Aura (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-26-2025
+ - Time: 22:39:29
+
+Location:
+ - World: Spawn
+ - X: 3383.370317851525
+ - Y: 56.0
+ - Z: 672.5295408323259
+
+Information:
+ - UUID: 52079905-0c8c-4347-9c46-7c8bd58e145f
+ - Keep Alive Ping: 7
+ - Transaction Ping: 3
+ - Server TPS: 19.99
+ - Sensitivity: 84
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:cc82ad3/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.95 seconds ago
+
+Total Violations: 3
+ - Combat Violations: 3
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 573
+ - Since Riptide Ticks: 200
+ - Flying Delay: 49
+ - Since Velocity Ticks: 39
+ - Since Firework Ticks: 91732
+ - Ticks Existed: 159575
+ - Since Vehicle Ticks: 91632
+ - Since Liquid Ticks: 16946
+ - Queued Transactions: 0
+ - Joined: 7977 seconds ago
+ - Holding Item: ItemStack{STONE_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={DAMAGE_ALL=4, DURABILITY=10}, internal=H4sIAAAAAAAA/+NiYOBi4Kl0L00tKkrU9SxJzeVA5TIwF2fmMjAAAJJU6AIoAAAA}}
+
+All Violations:
+ - Auto Clicker (Type N) [VL: 1] (Low deviation difference.)
+ - Auto Clicker (Type R) [VL: 1] (Impossible consistency.)
+ - Kill Aura (Type B) [VL: 3] (Invalid acceleration.)
+
+Blocks Nearby: [WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [SPEED:1280t-x1, ABSORPTION:1974t-x0, REGENERATION:174t-x4, DAMAGE_RESISTANCE:5574t-x0, FIRE_RESISTANCE:5574t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ 2CPS_Na_Sua_Cara was punished for Fast Break (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 06:30:32
+
+Location:
+ - World: Spawn
+ - X: -1759.699999988079
+ - Y: 162.0
+ - Z: -14973.319003188988
+
+Information:
+ - UUID: 781c486e-206c-4f7e-aacb-05a47cda2d08
+ - Keep Alive Ping: 120
+ - Transaction Ping: 119
+ - Server TPS: 20
+ - Sensitivity: 85
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 296.0 seconds ago
+
+Total Violations: 15
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 15
+
+Misc Information:
+ - Since Teleport Ticks: 28
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 5920
+ - Since Firework Ticks: 7378
+ - Ticks Existed: 17681
+ - Since Vehicle Ticks: 7278
+ - Since Liquid Ticks: 1632
+ - Queued Transactions: 0
+ - Joined: 904 seconds ago
+ - Holding Item: ItemStack{IRON_PICKAXE x 1}
+
+All Violations:
+ - Fast Break (Type A) [VL: 15] (Breaking blocks too quickly.)
+
+Blocks Nearby: [BEDROCK, BEDROCK, BEDROCK, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, BEDROCK, BEDROCK, BEDROCK, AIR, AIR, LAPIS_ORE, AIR, AIR, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, BEDROCK, BEDROCK, BEDROCK, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE, LAPIS_ORE]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(978241t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ 2CPS_Na_Sua_Cara was punished for Bad Packets (Type J) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 10:15:11
+
+Location:
+ - World: Spawn
+ - X: -1281.3028006851673
+ - Y: 171.12160004615782
+ - Z: -16740.644229395228
+
+Information:
+ - UUID: 781c486e-206c-4f7e-aacb-05a47cda2d08
+ - Keep Alive Ping: 117
+ - Transaction Ping: 137
+ - Server TPS: 20
+ - Sensitivity: 99
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.05 seconds ago
+
+Total Violations: 4
+ - Combat Violations: 1
+ - Movement Violations: 0
+ - Player Violations: 3
+
+Misc Information:
+ - Since Teleport Ticks: 3415
+ - Since Riptide Ticks: 200
+ - Flying Delay: 2
+ - Since Velocity Ticks: 1
+ - Since Firework Ticks: 9907
+ - Ticks Existed: 17807
+ - Since Vehicle Ticks: 9807
+ - Since Liquid Ticks: 0
+ - Queued Transactions: 0
+ - Joined: 903 seconds ago
+ - Holding Item: ItemStack{GOLDEN_APPLE x 61, UNSPECIFIC_META:{meta-type=UNSPECIFIC, internal=H4sIAAAAAAAA/+NiYOBi4Kl0L00tKkrU9SxJzeVA5TIwF2fmMjAAAJJU6AIoAAAA}}
+
+All Violations:
+ - Aim (Type Q) [VL: 1] (GCD bypass flaw detected.)
+ - Auto Clicker (Type G) [VL: 3] (Too low outliers.)
+ - Auto Clicker (Type O) [VL: 2] (Impossible spike in CPS.)
+ - Auto Clicker (Type R) [VL: 2] (Impossible consistency.)
+ - Auto Clicker (Type T) [VL: 1] (Too low kurtosis)
+ - Bad Packets (Type J) [VL: 3] (Sent HeldItemSlot while placing.)
+
+Blocks Nearby: [SOIL, SOIL, STATIONARY_WATER, CROPS, CROPS, AIR, AIR, AIR, AIR, STONE, AIR, AIR, SOIL, SOIL, SOIL, CROPS, CROPS, CROPS, SMOOTH_BRICK, AIR, AIR, STONE, STONE, AIR, SMOOTH_BRICK, STONE, DIRT, COBBLESTONE, COBBLESTONE, COBBLESTONE, STONE, COBBLESTONE, COBBLESTONE, COBBLESTONE, STONE, AIR]
+Entities Nearby: [CraftPlayer{name=GANGMEMBERPOOF}]
+Potion Effects: [SPEED:1984t-x1, INCREASE_DAMAGE:(1984t-x1), ABSORPTION:1988t-x0, REGENERATION:188t-x4, DAMAGE_RESISTANCE:5588t-x0, FIRE_RESISTANCE:5588t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ 2CPS_Na_Sua_Cara was punished for Bad Packets (Type J) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 10:22:00
+
+Location:
+ - World: Spawn
+ - X: 3399.564925187546
+ - Y: 58.16282724217375
+ - Z: 672.8777428828809
+
+Information:
+ - UUID: 781c486e-206c-4f7e-aacb-05a47cda2d08
+ - Keep Alive Ping: 121
+ - Transaction Ping: 140
+ - Server TPS: 20
+ - Sensitivity: 99
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.0 seconds ago
+
+Total Violations: 6
+ - Combat Violations: 3
+ - Movement Violations: 0
+ - Player Violations: 3
+
+Misc Information:
+ - Since Teleport Ticks: 803
+ - Since Riptide Ticks: 200
+ - Flying Delay: 71
+ - Since Velocity Ticks: 0
+ - Since Firework Ticks: 5079
+ - Ticks Existed: 7761
+ - Since Vehicle Ticks: 4979
+ - Since Liquid Ticks: 4348
+ - Queued Transactions: 0
+ - Joined: 392 seconds ago
+ - Holding Item: ItemStack{STONE_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={DAMAGE_ALL=4, DURABILITY=10}, internal=H4sIAAAAAAAA/+NiYOBi4Kl0L00tKkrU9SxJzeVA5TIwF2fmMjAAAJJU6AIoAAAA}}
+
+All Violations:
+ - Aim (Type Q) [VL: 1] (GCD bypass flaw detected.)
+ - Auto Block (Type D) [VL: 2] (Invalid attack order.)
+ - Auto Clicker (Type G) [VL: 1] (Too low outliers.)
+ - Auto Clicker (Type O) [VL: 1] (Impossible spike in CPS.)
+ - Auto Clicker (Type R) [VL: 2] (Impossible consistency.)
+ - Auto Clicker (Type T) [VL: 2] (Too low kurtosis)
+ - Bad Packets (Type J) [VL: 3] (Sent HeldItemSlot while placing.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [SPEED:1139t-x1, ABSORPTION:2064t-x0, REGENERATION:264t-x4, DAMAGE_RESISTANCE:5664t-x0, FIRE_RESISTANCE:5664t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ 2CPS_Na_Sua_Cara was punished for Bad Packets (Type J) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 10:57:03
+
+Location:
+ - World: Glads
+ - X: -49.30000001192093
+ - Y: 9.022943750341888
+ - Z: -17.448989124069783
+
+Information:
+ - UUID: 781c486e-206c-4f7e-aacb-05a47cda2d08
+ - Keep Alive Ping: 124
+ - Transaction Ping: 130
+ - Server TPS: 20
+ - Sensitivity: 99
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.05 seconds ago
+
+Total Violations: 3
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 3
+
+Misc Information:
+ - Since Teleport Ticks: 48
+ - Since Riptide Ticks: 200
+ - Flying Delay: 36
+ - Since Velocity Ticks: 1
+ - Since Firework Ticks: 20352
+ - Ticks Existed: 38636
+ - Since Vehicle Ticks: 20252
+ - Since Liquid Ticks: 1000
+ - Queued Transactions: 0
+ - Joined: 1958 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={DAMAGE_ALL=5, DURABILITY=4, KNOCKBACK=2, FIRE_ASPECT=2}, internal=H4sIAAAAAAAA/+NiYOBi4Kl0L00tKkrU9SxJzeVA5TIwF2fmMjAAAJJU6AIoAAAA}}
+
+All Violations:
+ - Bad Packets (Type J) [VL: 3] (Sent HeldItemSlot while placing.)
+
+Blocks Nearby: [STONE, STONE, STONE, STONE, AIR, AIR, STONE, AIR, AIR, STONE, AIR, AIR, STONE, STONE, STONE, STONE, WEB, AIR, STONE, AIR, AIR, STONE, AIR, AIR, STONE, STONE, STONE, STONE, STONE, STONE, STONE, STONE, COAL_ORE, STONE, STONE, STONE]
+Entities Nearby: [CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem]
+Potion Effects: [SPEED:1047t-x1, INCREASE_DAMAGE:1047t-x1, ABSORPTION:2160t-x0, REGENERATION:360t-x4, DAMAGE_RESISTANCE:5760t-x0, FIRE_RESISTANCE:5760t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ cebolinhex was punished for Timer (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 11:53:38
+
+Location:
+ - World: Plotmes
+ - X: 122.5
+ - Y: 66.0
+ - Z: 199.5
+
+Information:
+ - UUID: 62568693-7a24-3e7f-8d40-f0ec02a5e352
+ - Keep Alive Ping: 159
+ - Transaction Ping: 13464
+ - Server TPS: 19.98
+ - Sensitivity: 99
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 714.5 seconds ago
+
+Total Violations: 0
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 0
+ - Since Riptide Ticks: 200
+ - Flying Delay: 0
+ - Since Velocity Ticks: 14290
+ - Since Firework Ticks: 9419
+ - Ticks Existed: 34896
+ - Since Vehicle Ticks: 9319
+ - Since Liquid Ticks: 7051
+ - Queued Transactions: 0
+ - Joined: 1730 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Timer (Type A) [VL: 15] (Increased game speed.)
+
+Blocks Nearby: [AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(939622t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ Lucas_1100 was punished for Bad Packets (Type H) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 12:32:58
+
+Location:
+ - World: Spawn
+ - X: -1774.4819539991365
+ - Y: 156.85489329934836
+ - Z: -15128.347223396175
+
+Information:
+ - UUID: ce06a807-4503-36f9-ae53-d714021d36bb
+ - Keep Alive Ping: 22
+ - Transaction Ping: 36
+ - Server TPS: 19.99
+ - Sensitivity: 55
+ - Gamemode: SURVIVAL
+ - Client Brand: Optifine
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 5.65 seconds ago
+
+Total Violations: 3
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 3
+
+Misc Information:
+ - Since Teleport Ticks: 1336
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 113
+ - Since Firework Ticks: 657
+ - Ticks Existed: 1644
+ - Since Vehicle Ticks: 557
+ - Since Liquid Ticks: 557
+ - Queued Transactions: 0
+ - Joined: 82 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1}
+
+All Violations:
+ - Flight (Type F) [VL: 2] (Invalid Y-Axis movement.)
+ - Bad Packets (Type H) [VL: 3] (Invalid attack packet order.)
+
+Blocks Nearby: [REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, GLOWING_REDSTONE_ORE, REDSTONE_ORE, AIR, AIR, REDSTONE_ORE, AIR, AIR, AIR, REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, AIR, AIR, REDSTONE_ORE, AIR, AIR, AIR, AIR, AIR, AIR, REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, GLOWING_REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, AIR, AIR, GLOWING_REDSTONE_ORE, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(989354t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ Lucas_1100 was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 12:33:06
+
+Location:
+ - World: Spawn
+ - X: -1774.4998554507797
+ - Y: 156.0
+ - Z: -15128.361038926854
+
+Information:
+ - UUID: ce06a807-4503-36f9-ae53-d714021d36bb
+ - Keep Alive Ping: 6
+ - Transaction Ping: 27
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Optifine
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 2.3 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 27
+ - Since Riptide Ticks: 200
+ - Flying Delay: 67
+ - Since Velocity Ticks: 46
+ - Since Firework Ticks: 214
+ - Ticks Existed: 46
+ - Since Vehicle Ticks: 114
+ - Since Liquid Ticks: 114
+ - Queued Transactions: 0
+ - Joined: 2 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, AIR, AIR, REDSTONE_ORE, AIR, AIR, AIR, REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, AIR, AIR, REDSTONE_ORE, AIR, AIR, AIR, AIR, AIR, AIR, REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, GLOWING_REDSTONE_ORE, REDSTONE_ORE, REDSTONE_ORE, AIR, AIR, GLOWING_REDSTONE_ORE, AIR, AIR, AIR]
+Entities Nearby: [CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftExperienceOrb]
+Potion Effects: [NIGHT_VISION:(999999t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ 2CPS_Na_Sua_Cara was punished for Bad Packets (Type J) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 14:28:56
+
+Location:
+ - World: Spawn
+ - X: -1289.4022913738925
+ - Y: 164.0
+ - Z: -17099.657295082914
+
+Information:
+ - UUID: 781c486e-206c-4f7e-aacb-05a47cda2d08
+ - Keep Alive Ping: 118
+ - Transaction Ping: 125
+ - Server TPS: 20
+ - Sensitivity: 85
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.4 seconds ago
+
+Total Violations: 5
+ - Combat Violations: 2
+ - Movement Violations: 0
+ - Player Violations: 3
+
+Misc Information:
+ - Since Teleport Ticks: 2161
+ - Since Riptide Ticks: 200
+ - Flying Delay: 56
+ - Since Velocity Ticks: 8
+ - Since Firework Ticks: 88274
+ - Ticks Existed: 177205
+ - Since Vehicle Ticks: 88174
+ - Since Liquid Ticks: 33383
+ - Queued Transactions: 0
+ - Joined: 8888 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, display-name=§c§lCORREDOR MORTAL, enchants={DAMAGE_ALL=5, DURABILITY=6, FIRE_ASPECT=5, LOOT_BONUS_MOBS=1}, internal=H4sIAAAAAAAA/+NiYOBi4Kl0L00tKkrU9SxJzeVA5TIwF2fmMjAAAJJU6AIoAAAA}}
+
+All Violations:
+ - Auto Block (Type D) [VL: 2] (Invalid attack order.)
+ - Bad Packets (Type J) [VL: 3] (Sent HeldItemSlot while placing.)
+
+Blocks Nearby: [WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, HOPPER, AIR, AIR, LEAVES, AIR, AIR, LEAVES, SMOOTH_BRICK, SMOOTH_BRICK, SMOOTH_BRICK, SMOOTH_BRICK, COBBLESTONE, COBBLESTONE, COBBLESTONE, COBBLESTONE, COBBLESTONE, SMOOTH_BRICK, COBBLESTONE, SMOOTH_BRICK]
+Entities Nearby: [CraftPlayer{name=LHRETORNO}, CraftPlayer{name=eeiPeeh}]
+Potion Effects: [SPEED:1732t-x1, INCREASE_DAMAGE:1732t-x1, ABSORPTION:2383t-x0, REGENERATION:583t-x4, DAMAGE_RESISTANCE:5983t-x0, FIRE_RESISTANCE:5983t-x0, INVISIBILITY:(9997839t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KingSkillo was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 16:15:54
+
+Location:
+ - World: Spawn
+ - X: 224.5
+ - Y: 66.0
+ - Z: 160.5
+
+Information:
+ - UUID: 28852c62-663c-3c10-937a-d8025d19a885
+ - Keep Alive Ping: 0
+ - Transaction Ping: 716
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 2.05 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 41
+ - Since Firework Ticks: 203
+ - Ticks Existed: 41
+ - Since Vehicle Ticks: 103
+ - Since Liquid Ticks: 103
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE]
+Entities Nearby: [CraftPlayer{name=DivertidamenteZ}]
+Potion Effects: [NIGHT_VISION:(999994t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KingSkillo was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 16:16:05
+
+Location:
+ - World: Spawn
+ - X: -292.40992452497903
+ - Y: 81.0
+ - Z: -15557.302052821778
+
+Information:
+ - UUID: 28852c62-663c-3c10-937a-d8025d19a885
+ - Keep Alive Ping: 35
+ - Transaction Ping: 163
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 6.0 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 102
+ - Since Riptide Ticks: 200
+ - Flying Delay: 49
+ - Since Velocity Ticks: 120
+ - Since Firework Ticks: 234
+ - Ticks Existed: 120
+ - Since Vehicle Ticks: 134
+ - Since Liquid Ticks: 134
+ - Queued Transactions: 0
+ - Joined: 4 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, AIR, SIGN_POST, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STEP, STONE, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(999885t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KingSkillo was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 16:16:24
+
+Location:
+ - World: Spawn
+ - X: -299.50605835815134
+ - Y: 81.0
+ - Z: -15557.242570163487
+
+Information:
+ - UUID: 28852c62-663c-3c10-937a-d8025d19a885
+ - Keep Alive Ping: 29
+ - Transaction Ping: 40
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 8.9 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 165
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 178
+ - Since Firework Ticks: 213
+ - Ticks Existed: 178
+ - Since Vehicle Ticks: 113
+ - Since Liquid Ticks: 113
+ - Queued Transactions: 0
+ - Joined: 7 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=ninosk81}]
+Potion Effects: [NIGHT_VISION:(999714t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KingSkillo was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 16:16:33
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 28852c62-663c-3c10-937a-d8025d19a885
+ - Keep Alive Ping: 0
+ - Transaction Ping: 51
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.8 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 36
+ - Since Firework Ticks: 204
+ - Ticks Existed: 36
+ - Since Vehicle Ticks: 104
+ - Since Liquid Ticks: 104
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999687t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KingSkillo was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 16:17:06
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 28852c62-663c-3c10-937a-d8025d19a885
+ - Keep Alive Ping: 27
+ - Transaction Ping: 65
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 2.9 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 41
+ - Since Riptide Ticks: 200
+ - Flying Delay: 56
+ - Since Velocity Ticks: 58
+ - Since Firework Ticks: 205
+ - Ticks Existed: 58
+ - Since Vehicle Ticks: 105
+ - Since Liquid Ticks: 105
+ - Queued Transactions: 0
+ - Joined: 2 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999635t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KtdgGamer was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 16:41:14
+
+Location:
+ - World: Spawn
+ - X: 224.5
+ - Y: 66.0
+ - Z: 160.5
+
+Information:
+ - UUID: 325f053d-bf26-460d-8ac0-274e73e709c9
+ - Keep Alive Ping: 10
+ - Transaction Ping: 1581
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Labymod
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.85 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 37
+ - Since Firework Ticks: 202
+ - Ticks Existed: 37
+ - Since Vehicle Ticks: 102
+ - Since Liquid Ticks: 102
+ - Queued Transactions: 0
+ - Joined: 2 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE]
+Potion Effects: [NIGHT_VISION:(999999t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KtdgGamer was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 16:59:06
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 325f053d-bf26-460d-8ac0-274e73e709c9
+ - Keep Alive Ping: 10
+ - Transaction Ping: 22
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Labymod
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 2.6 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 52
+ - Since Firework Ticks: 215
+ - Ticks Existed: 52
+ - Since Vehicle Ticks: 115
+ - Since Liquid Ticks: 115
+ - Queued Transactions: 0
+ - Joined: 2 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999964t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ TrevorMcGregor was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 17:02:41
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: e30cb9a1-a269-3fbd-b85a-25588cc8da5e
+ - Keep Alive Ping: 0
+ - Transaction Ping: 100
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.25 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 11
+ - Since Velocity Ticks: 25
+ - Since Firework Ticks: 203
+ - Ticks Existed: 25
+ - Since Vehicle Ticks: 103
+ - Since Liquid Ticks: 103
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999695t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ TrevorMcGregor was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 17:02:49
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: e30cb9a1-a269-3fbd-b85a-25588cc8da5e
+ - Keep Alive Ping: 0
+ - Transaction Ping: 22
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.4 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 23
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 28
+ - Since Firework Ticks: 204
+ - Ticks Existed: 28
+ - Since Vehicle Ticks: 104
+ - Since Liquid Ticks: 104
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999668t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ TrevorMcGregor was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 17:03:05
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: e30cb9a1-a269-3fbd-b85a-25588cc8da5e
+ - Keep Alive Ping: 0
+ - Transaction Ping: 16
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.35 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 27
+ - Since Firework Ticks: 203
+ - Ticks Existed: 27
+ - Since Vehicle Ticks: 103
+ - Since Liquid Ticks: 103
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999643t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KingSkillo was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 18:13:26
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 28852c62-663c-3c10-937a-d8025d19a885
+ - Keep Alive Ping: 14
+ - Transaction Ping: 25
+ - Server TPS: 19.98
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 6.6 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 123
+ - Since Riptide Ticks: 200
+ - Flying Delay: 43
+ - Since Velocity Ticks: 132
+ - Since Firework Ticks: 209
+ - Ticks Existed: 132
+ - Since Vehicle Ticks: 109
+ - Since Liquid Ticks: 109
+ - Queued Transactions: 0
+ - Joined: 5 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999510t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KingSkillo was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 18:14:23
+
+Location:
+ - World: Plotmes
+ - X: 122.5
+ - Y: 65.5
+ - Z: 199.5
+
+Information:
+ - UUID: 28852c62-663c-3c10-937a-d8025d19a885
+ - Keep Alive Ping: 31
+ - Transaction Ping: 149
+ - Server TPS: 20
+ - Sensitivity: 59
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 48.1 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 26
+ - Since Riptide Ticks: 200
+ - Flying Delay: 26
+ - Since Velocity Ticks: 962
+ - Since Firework Ticks: 598
+ - Ticks Existed: 962
+ - Since Vehicle Ticks: 498
+ - Since Liquid Ticks: 498
+ - Queued Transactions: 0
+ - Joined: 47 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Flight (Type F) [VL: 1] (Invalid Y-Axis movement.)
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+ - Timer (Type A) [VL: 1] (Increased game speed.)
+
+Blocks Nearby: [QUARTZ_BLOCK, BEDROCK, GRASS, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, QUARTZ_BLOCK, BEDROCK, GRASS, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, QUARTZ_BLOCK, BEDROCK, GRASS, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(998566t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KingSkillo was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 18:14:36
+
+Location:
+ - World: Plotmes
+ - X: 122.5
+ - Y: 65.5
+ - Z: 199.5
+
+Information:
+ - UUID: 28852c62-663c-3c10-937a-d8025d19a885
+ - Keep Alive Ping: 9
+ - Transaction Ping: 83
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 4.75 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 34
+ - Since Riptide Ticks: 200
+ - Flying Delay: 45
+ - Since Velocity Ticks: 95
+ - Since Firework Ticks: 212
+ - Ticks Existed: 95
+ - Since Vehicle Ticks: 112
+ - Since Liquid Ticks: 112
+ - Queued Transactions: 0
+ - Joined: 4 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [QUARTZ_BLOCK, BEDROCK, GRASS, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, QUARTZ_BLOCK, BEDROCK, GRASS, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, QUARTZ_BLOCK, BEDROCK, GRASS, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(998488t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ KingSkillo was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 18:23:23
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 28852c62-663c-3c10-937a-d8025d19a885
+ - Keep Alive Ping: 24
+ - Transaction Ping: 26
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 11.85 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 228
+ - Since Riptide Ticks: 200
+ - Flying Delay: 45
+ - Since Velocity Ticks: 237
+ - Since Firework Ticks: 214
+ - Ticks Existed: 237
+ - Since Vehicle Ticks: 114
+ - Since Liquid Ticks: 114
+ - Queued Transactions: 0
+ - Joined: 10 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(998175t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ zFrostxyzz was punished for Kill Aura (Type D) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 19:54:11
+
+Location:
+ - World: Spawn
+ - X: -298.19757415720863
+ - Y: 81.0
+ - Z: -15557.355506450998
+
+Information:
+ - UUID: 584752c4-e14f-3ef6-b455-471f03d76e11
+ - Keep Alive Ping: 33
+ - Transaction Ping: 32
+ - Server TPS: 19.98
+ - Sensitivity: 30
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:cc82ad3/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 98.55 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 1
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 1966
+ - Since Riptide Ticks: 200
+ - Flying Delay: 56
+ - Since Velocity Ticks: 1971
+ - Since Firework Ticks: 733
+ - Ticks Existed: 1971
+ - Since Vehicle Ticks: 633
+ - Since Liquid Ticks: 633
+ - Queued Transactions: 0
+ - Joined: 98 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Kill Aura (Type D) [VL: 1] (Attacked two entities at once.)
+
+Blocks Nearby: [TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, JUNGLE_WOOD_STAIRS, STONE, JUNGLE_WOOD_STAIRS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=FarofinhaNCR}, CraftPlayer{name=vargaslcs}]
+Potion Effects: [NIGHT_VISION:(998043t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ zFrostxyzz was punished for Kill Aura (Type D) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 19:57:32
+
+Location:
+ - World: Spawn
+ - X: -297.60461601287335
+ - Y: 80.65658248110962
+ - Z: -15555.915057679706
+
+Information:
+ - UUID: 584752c4-e14f-3ef6-b455-471f03d76e11
+ - Keep Alive Ping: 37
+ - Transaction Ping: 35
+ - Server TPS: 19.99
+ - Sensitivity: 30
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:cc82ad3/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 26.9 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 1
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 533
+ - Since Riptide Ticks: 200
+ - Flying Delay: 44
+ - Since Velocity Ticks: 538
+ - Since Firework Ticks: 460
+ - Ticks Existed: 538
+ - Since Vehicle Ticks: 360
+ - Since Liquid Ticks: 360
+ - Queued Transactions: 0
+ - Joined: 26 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Kill Aura (Type D) [VL: 1] (Attacked two entities at once.)
+
+Blocks Nearby: [STONE, STONE, STONE, WOOD, JUNGLE_WOOD_STAIRS, SMOOTH_STAIRS, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, JUNGLE_WOOD_STAIRS, JUNGLE_WOOD_STAIRS, STONE, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, SMOOTH_STAIRS, STONE, STONE, AIR, AIR, STONE, AIR, AIR, STEP]
+Entities Nearby: [CraftPlayer{name=sallBoleiroV1}]
+Potion Effects: [NIGHT_VISION:(997507t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ byKaa1ox was punished for Bad Packets (Type J) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 19:59:44
+
+Location:
+ - World: Plotmes
+ - X: 621.6999999880791
+ - Y: 78.21588956633336
+ - Z: 401.5435770065283
+
+Information:
+ - UUID: 8337d706-45a8-31ad-aabc-652d1089ac07
+ - Keep Alive Ping: 24
+ - Transaction Ping: 13
+ - Server TPS: 19.98
+ - Sensitivity: 76
+ - Gamemode: SURVIVAL
+ - Client Brand: Fml,forge
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 198.8 seconds ago
+
+Total Violations: 6
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 6
+
+Misc Information:
+ - Since Teleport Ticks: 3776
+ - Since Riptide Ticks: 200
+ - Flying Delay: 39
+ - Since Velocity Ticks: 3976
+ - Since Firework Ticks: 2008
+ - Ticks Existed: 3976
+ - Since Vehicle Ticks: 1908
+ - Since Liquid Ticks: 1908
+ - Queued Transactions: 0
+ - Joined: 199 seconds ago
+ - Holding Item: ItemStack{DIRT x 61}
+
+All Violations:
+ - Bad Packets (Type J) [VL: 3] (Sent HeldItemSlot while placing.)
+ - Bad Packets (Type P) [VL: 3] (Post EntityAction packets.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, SAND, AIR, SAND, CACTUS, AIR, CACTUS, AIR, AIR, AIR, AIR, AIR, DIRT]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(996032t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ M4rotoCh was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 20:04:18
+
+Location:
+ - World: Spawn
+ - X: 0.0
+ - Y: 0.0
+ - Z: 0.0
+
+Information:
+ - UUID: e0b77dba-8658-4ff2-9321-d48f66689708
+ - Keep Alive Ping: 0
+ - Transaction Ping: 0
+ - Server TPS: 19.98
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Feather Fabric
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.05 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 121
+ - Since Riptide Ticks: 200
+ - Flying Delay: 44
+ - Since Velocity Ticks: 21
+ - Since Firework Ticks: 200
+ - Ticks Existed: 21
+ - Since Vehicle Ticks: 100
+ - Since Liquid Ticks: 100
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Potion Effects: [NIGHT_VISION:(999999t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ zFrostxyzz was punished for Kill Aura (Type D) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 20:05:09
+
+Location:
+ - World: Spawn
+ - X: -301.0379736055783
+ - Y: 81.0
+ - Z: -15557.034102305059
+
+Information:
+ - UUID: 584752c4-e14f-3ef6-b455-471f03d76e11
+ - Keep Alive Ping: 48
+ - Transaction Ping: 32
+ - Server TPS: 19.96
+ - Sensitivity: 30
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:cc82ad3/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 324.0 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 1
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 6474
+ - Since Riptide Ticks: 200
+ - Flying Delay: 57
+ - Since Velocity Ticks: 6480
+ - Since Firework Ticks: 1399
+ - Ticks Existed: 6480
+ - Since Vehicle Ticks: 1299
+ - Since Liquid Ticks: 1299
+ - Queued Transactions: 0
+ - Joined: 323 seconds ago
+ - Holding Item: ItemStack{IRON_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, lore=[, §bForjado por: §fxxGw_§b.], enchants={DAMAGE_ALL=3, FIRE_ASPECT=1, DURABILITY=3}, repair-cost=7, internal=H4sIAAAAAAAA/+NiYOBiEK50LS5OzSvJTMwp1nXLL8pKTMnnwCrKwFycmcvAAADgZft3NgAAAA==}}
+
+All Violations:
+ - Kill Aura (Type D) [VL: 1] (Attacked two entities at once.)
+ - Timer (Type D) [VL: 2] (Increased game speed.)
+
+Blocks Nearby: [SMOOTH_STAIRS, STONE, SMOOTH_STAIRS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, JUNGLE_WOOD_STAIRS, STONE, JUNGLE_WOOD_STAIRS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=Gustt4x2}, CraftPlayer{name=UltimoPadre_}]
+Potion Effects: [NIGHT_VISION:(991030t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ zGabrielTK_ was punished for Fast Break (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 20:05:52
+
+Location:
+ - World: Plotmes
+ - X: -132.46364682134703
+ - Y: 64.0
+ - Z: 23.431528924842382
+
+Information:
+ - UUID: d574c7d8-28f2-49fb-8311-8cbdb4b8e63c
+ - Keep Alive Ping: 22
+ - Transaction Ping: 16
+ - Server TPS: 19.96
+ - Sensitivity: 102
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 544.6 seconds ago
+
+Total Violations: 15
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 15
+
+Misc Information:
+ - Since Teleport Ticks: 608
+ - Since Riptide Ticks: 200
+ - Flying Delay: 48
+ - Since Velocity Ticks: 10892
+ - Since Firework Ticks: 9291
+ - Ticks Existed: 10892
+ - Since Vehicle Ticks: 9191
+ - Since Liquid Ticks: 9191
+ - Queued Transactions: 0
+ - Joined: 542 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Flight (Type F) [VL: 1] (Invalid Y-Axis movement.)
+ - Fast Break (Type A) [VL: 15] (Breaking blocks too quickly.)
+
+Blocks Nearby: [DIRT, DIRT, DIRT, GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, DIRT, DIRT, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, DIRT, DIRT, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftItem, CraftItem]
+Potion Effects: [NIGHT_VISION:(989145t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ M4rotoCh was punished for Bad Packets (Type H) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 20:10:30
+
+Location:
+ - World: Spawn
+ - X: -281.93495327721905
+ - Y: 80.0
+ - Z: -15552.754515598073
+
+Information:
+ - UUID: e0b77dba-8658-4ff2-9321-d48f66689708
+ - Keep Alive Ping: 49
+ - Transaction Ping: 30
+ - Server TPS: 19.99
+ - Sensitivity: 146
+ - Gamemode: SURVIVAL
+ - Client Brand: Feather Fabric
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 165.9 seconds ago
+
+Total Violations: 4
+ - Combat Violations: 0
+ - Movement Violations: 1
+ - Player Violations: 3
+
+Misc Information:
+ - Since Teleport Ticks: 657
+ - Since Riptide Ticks: 200
+ - Flying Delay: 49
+ - Since Velocity Ticks: 3318
+ - Since Firework Ticks: 1446
+ - Ticks Existed: 3318
+ - Since Vehicle Ticks: 1346
+ - Since Liquid Ticks: 198
+ - Queued Transactions: 0
+ - Joined: 164 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Flight (Type F) [VL: 4] (Invalid Y-Axis movement.)
+ - Jump (Type A) [VL: 1] (Invalid jump motion.)
+ - Bad Packets (Type H) [VL: 3] (Invalid attack packet order.)
+
+Blocks Nearby: [STONE, STONE, STONE, AIR, AIR, WALL_BANNER, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=Chain}]
+Potion Effects: [NIGHT_VISION:(996715t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ M4rotoCh was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 20:12:08
+
+Location:
+ - World: Spawn
+ - X: -1765.9284724044148
+ - Y: 162.0
+ - Z: -15018.355964944752
+
+Information:
+ - UUID: e0b77dba-8658-4ff2-9321-d48f66689708
+ - Keep Alive Ping: 28
+ - Transaction Ping: 24
+ - Server TPS: 19.97
+ - Sensitivity: 146
+ - Gamemode: SURVIVAL
+ - Client Brand: Feather Fabric
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 79.75 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 1259
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 1595
+ - Since Firework Ticks: 1209
+ - Ticks Existed: 1595
+ - Since Vehicle Ticks: 1109
+ - Since Liquid Ticks: 795
+ - Queued Transactions: 0
+ - Joined: 78 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Flight (Type F) [VL: 1] (Invalid Y-Axis movement.)
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+ - Timer (Type A) [VL: 1] (Increased game speed.)
+
+Blocks Nearby: [DIRT, DIRT, DIRT, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, DIRT, DIRT, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, DIRT, DIRT, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(995144t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ PinkDolphinn was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 21:25:28
+
+Location:
+ - World: Plotmes
+ - X: 153.53021583127125
+ - Y: 65.5
+ - Z: -94.78930721194988
+
+Information:
+ - UUID: 9186baf0-0dd6-44ca-b004-8a998bdf02d3
+ - Keep Alive Ping: 23
+ - Transaction Ping: 23
+ - Server TPS: 19.97
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 87.3 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 707
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 1746
+ - Since Firework Ticks: 774
+ - Ticks Existed: 1746
+ - Since Vehicle Ticks: 674
+ - Since Liquid Ticks: 0
+ - Queued Transactions: 0
+ - Joined: 86 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Flight (Type F) [VL: 1] (Invalid Y-Axis movement.)
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [QUARTZ_BLOCK, BEDROCK, GRASS, AIR, STEP, SUGAR_CANE_BLOCK, AIR, AIR, SUGAR_CANE_BLOCK, AIR, AIR, SUGAR_CANE_BLOCK, QUARTZ_BLOCK, BEDROCK, GRASS, AIR, STEP, SUGAR_CANE_BLOCK, AIR, AIR, AIR, AIR, AIR, AIR, QUARTZ_BLOCK, BEDROCK, STATIONARY_WATER, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftItem]
+Potion Effects: [NIGHT_VISION:(943023t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ PinkDolphinn was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 21:29:57
+
+Location:
+ - World: Plotmes
+ - X: 171.47723636180373
+ - Y: 65.0
+ - Z: -86.86837049280163
+
+Information:
+ - UUID: 9186baf0-0dd6-44ca-b004-8a998bdf02d3
+ - Keep Alive Ping: 22
+ - Transaction Ping: 20
+ - Server TPS: 19.99
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 229.15 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 2600
+ - Since Riptide Ticks: 200
+ - Flying Delay: 48
+ - Since Velocity Ticks: 4583
+ - Since Firework Ticks: 2416
+ - Ticks Existed: 4583
+ - Since Vehicle Ticks: 2316
+ - Since Liquid Ticks: 780
+ - Queued Transactions: 0
+ - Joined: 228 seconds ago
+ - Holding Item: ItemStack{DIAMOND_PICKAXE x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, lore=[, §bForjado por: §fhigor7§b.], enchants={DIG_SPEED=5, DURABILITY=3, LOOT_BONUS_BLOCKS=3}, repair-cost=7, internal=H4sIAAAAAAAA/+NiYOBiEK50LS5OzSvJTMwp1nXLL8pKTMnnwCrKwFycmcvAAADgZft3NgAAAA==}}
+
+All Violations:
+ - Flight (Type F) [VL: 3] (Invalid Y-Axis movement.)
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, AIR, CHEST, AIR, AIR, CHEST, AIR, AIR, CHEST, GRASS, GRASS, GRASS, AIR, AIR, CHEST, AIR, AIR, CHEST, AIR, AIR, CHEST]
+Entities Nearby: [CraftPlayer{name=byKaa1ox}]
+Potion Effects: [NIGHT_VISION:(938455t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ PinkDolphinn was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 21:30:11
+
+Location:
+ - World: Spawn
+ - X: -299.0758092706801
+ - Y: 81.0
+ - Z: -15557.451333141504
+
+Information:
+ - UUID: 9186baf0-0dd6-44ca-b004-8a998bdf02d3
+ - Keep Alive Ping: 8
+ - Transaction Ping: 23
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 3.0 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 51
+ - Since Riptide Ticks: 200
+ - Flying Delay: 54
+ - Since Velocity Ticks: 60
+ - Since Firework Ticks: 214
+ - Ticks Existed: 60
+ - Since Vehicle Ticks: 114
+ - Since Liquid Ticks: 114
+ - Queued Transactions: 0
+ - Joined: 2 seconds ago
+ - Holding Item: ItemStack{DIAMOND_PICKAXE x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, lore=[, §bForjado por: §fhigor7§b.], enchants={DIG_SPEED=5, DURABILITY=3, LOOT_BONUS_BLOCKS=3}, repair-cost=7, internal=H4sIAAAAAAAA/+NiYOBiEK50LS5OzSvJTMwp1nXLL8pKTMnnwCrKwFycmcvAAADgZft3NgAAAA==}}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(938401t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ PinkDolphinn was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 21:30:19
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 9186baf0-0dd6-44ca-b004-8a998bdf02d3
+ - Keep Alive Ping: 0
+ - Transaction Ping: 28
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.45 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 23
+ - Since Riptide Ticks: 200
+ - Flying Delay: 58
+ - Since Velocity Ticks: 29
+ - Since Firework Ticks: 204
+ - Ticks Existed: 29
+ - Since Vehicle Ticks: 104
+ - Since Liquid Ticks: 104
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{DIAMOND_PICKAXE x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, lore=[, §bForjado por: §fhigor7§b.], enchants={DIG_SPEED=5, DURABILITY=3, LOOT_BONUS_BLOCKS=3}, repair-cost=7, internal=H4sIAAAAAAAA/+NiYOBiEK50LS5OzSvJTMwp1nXLL8pKTMnnwCrKwFycmcvAAADgZft3NgAAAA==}}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(938375t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ PinkDolphinn was punished for Bad Packets (Type H) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 21:50:35
+
+Location:
+ - World: Spawn
+ - X: -1295.66243804605
+ - Y: 164.0
+ - Z: -17101.818000058985
+
+Information:
+ - UUID: 9186baf0-0dd6-44ca-b004-8a998bdf02d3
+ - Keep Alive Ping: 35
+ - Transaction Ping: 19
+ - Server TPS: 19.98
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 859.1 seconds ago
+
+Total Violations: 4
+ - Combat Violations: 0
+ - Movement Violations: 1
+ - Player Violations: 3
+
+Misc Information:
+ - Since Teleport Ticks: 344
+ - Since Riptide Ticks: 200
+ - Flying Delay: 51
+ - Since Velocity Ticks: 17182
+ - Since Firework Ticks: 6549
+ - Ticks Existed: 17182
+ - Since Vehicle Ticks: 6449
+ - Since Liquid Ticks: 1045
+ - Queued Transactions: 0
+ - Joined: 857 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, display-name=§c§lCORREDOR MORTAL, enchants={DAMAGE_ALL=5, DURABILITY=6, FIRE_ASPECT=5, LOOT_BONUS_MOBS=1}, internal=H4sIAAAAAAAA/+NiYOBi4Kl0L00tKkrU9SxJzeVA5TIwF2fmMjAAAJJU6AIoAAAA}}
+
+All Violations:
+ - Flight (Type F) [VL: 33] (Invalid Y-Axis movement.)
+ - Jump (Type A) [VL: 1] (Invalid jump motion.)
+ - Bad Packets (Type H) [VL: 3] (Invalid attack packet order.)
+
+Blocks Nearby: [WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=JakheANAO}, CraftPlayer{name=pertubadoo}]
+Potion Effects: [SPEED:1698t-x1, INCREASE_DAMAGE:1698t-x1, ABSORPTION:2238t-x0, REGENERATION:438t-x4, DAMAGE_RESISTANCE:5838t-x0, FIRE_RESISTANCE:5838t-x0, INVISIBILITY:(9999657t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ PinkDolphinn was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 21:51:06
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 9186baf0-0dd6-44ca-b004-8a998bdf02d3
+ - Keep Alive Ping: 0
+ - Transaction Ping: 31
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.5 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 49
+ - Since Velocity Ticks: 30
+ - Since Firework Ticks: 206
+ - Ticks Existed: 30
+ - Since Vehicle Ticks: 106
+ - Since Liquid Ticks: 106
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999604t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ LeoDoGrau was punished for Kill Aura (Type J) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 21:59:05
+
+Location:
+ - World: Spawn
+ - X: -1295.4387543702974
+ - Y: 164.7531999805212
+ - Z: -17099.773979813086
+
+Information:
+ - UUID: d914ac12-0f9a-400a-925a-49aea25a9369
+ - Keep Alive Ping: 23
+ - Transaction Ping: 24
+ - Server TPS: 19.99
+ - Sensitivity: 57
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:v2.20.8-2533
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.0 seconds ago
+
+Total Violations: 5
+ - Combat Violations: 5
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 16
+ - Since Riptide Ticks: 200
+ - Flying Delay: 57
+ - Since Velocity Ticks: 0
+ - Since Firework Ticks: 72431
+ - Ticks Existed: 148152
+ - Since Vehicle Ticks: 72331
+ - Since Liquid Ticks: 8917
+ - Queued Transactions: 0
+ - Joined: 7400 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, display-name=§c§lCORREDOR MORTAL, enchants={DAMAGE_ALL=5, DURABILITY=6, FIRE_ASPECT=5, LOOT_BONUS_MOBS=1}, internal=H4sIAAAAAAAA/+NiYOBi4Kl0L00tKkrU9SxJzeVA5TIwF2fmMjAAAJJU6AIoAAAA}}
+
+All Violations:
+ - Auto Clicker (Type C) [VL: 2] (Rounded CPS values.)
+ - Auto Clicker (Type J) [VL: 5] (Impossible consistency.)
+ - Kill Aura (Type J) [VL: 5] (Attack frequency.)
+ - Kill Aura (Type L) [VL: 4] (Impossible strafe.)
+
+Blocks Nearby: [WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=LOPESBOLADO}]
+Potion Effects: [SPEED:786t-x1, INCREASE_DAMAGE:786t-x1, ABSORPTION:2121t-x0, REGENERATION:321t-x4, DAMAGE_RESISTANCE:5721t-x0, FIRE_RESISTANCE:5721t-x0, INVISIBILITY:(9989452t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ PinkDolphinn was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 22:15:58
+
+Location:
+ - World: Plotmes
+ - X: 179.68154703912228
+ - Y: 65.5
+ - Z: -50.850175257070674
+
+Information:
+ - UUID: 9186baf0-0dd6-44ca-b004-8a998bdf02d3
+ - Keep Alive Ping: 34
+ - Transaction Ping: 42
+ - Server TPS: 19.98
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 429.5 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 8501
+ - Since Riptide Ticks: 200
+ - Flying Delay: 15
+ - Since Velocity Ticks: 8590
+ - Since Firework Ticks: 7519
+ - Ticks Existed: 8590
+ - Since Vehicle Ticks: 7419
+ - Since Liquid Ticks: 31
+ - Queued Transactions: 0
+ - Joined: 428 seconds ago
+ - Holding Item: ItemStack{SUGAR_CANE x 30}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [BEDROCK, QUARTZ_BLOCK, QUARTZ_BLOCK, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, BEDROCK, QUARTZ_BLOCK, QUARTZ_BLOCK, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, BEDROCK, QUARTZ_BLOCK, QUARTZ_BLOCK, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(970790t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ PinkDolphinn was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 22:18:56
+
+Location:
+ - World: Plotmes
+ - X: 180.58561243606187
+ - Y: 65.0
+ - Z: -72.92821302960681
+
+Information:
+ - UUID: 9186baf0-0dd6-44ca-b004-8a998bdf02d3
+ - Keep Alive Ping: 25
+ - Transaction Ping: 21
+ - Server TPS: 19.98
+ - Sensitivity: 60
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 135.35 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 2543
+ - Since Riptide Ticks: 200
+ - Flying Delay: 48
+ - Since Velocity Ticks: 2707
+ - Since Firework Ticks: 513
+ - Ticks Existed: 2707
+ - Since Vehicle Ticks: 413
+ - Since Liquid Ticks: 413
+ - Queued Transactions: 0
+ - Joined: 134 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [GRASS, GRASS, GRASS, SUGAR_CANE_BLOCK, SUGAR_CANE_BLOCK, SUGAR_CANE_BLOCK, SUGAR_CANE_BLOCK, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(968092t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ zGabrielTK_ was punished for Fast Break (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 22:34:09
+
+Location:
+ - World: Plotmes
+ - X: -131.57382384174522
+ - Y: 64.0
+ - Z: 23.873221717036117
+
+Information:
+ - UUID: d574c7d8-28f2-49fb-8311-8cbdb4b8e63c
+ - Keep Alive Ping: 19
+ - Transaction Ping: 17
+ - Server TPS: 19.98
+ - Sensitivity: 102
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 241.95 seconds ago
+
+Total Violations: 15
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 15
+
+Misc Information:
+ - Since Teleport Ticks: 2648
+ - Since Riptide Ticks: 200
+ - Flying Delay: 51
+ - Since Velocity Ticks: 4839
+ - Since Firework Ticks: 15694
+ - Ticks Existed: 31576
+ - Since Vehicle Ticks: 15594
+ - Since Liquid Ticks: 11616
+ - Queued Transactions: 0
+ - Joined: 1572 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Fast Break (Type A) [VL: 15] (Breaking blocks too quickly.)
+
+Blocks Nearby: [GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, DIRT, GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftFirework]
+Potion Effects: [NIGHT_VISION:(929137t-x1), ABSORPTION:2236t-x0, REGENERATION:436t-x4, DAMAGE_RESISTANCE:5836t-x0, FIRE_RESISTANCE:5836t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ lolmatt was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 23:12:28
+
+Location:
+ - World: Plotmes
+ - X: -1768.6498562711117
+ - Y: 162.0
+ - Z: -15089.151124038415
+
+Information:
+ - UUID: 184c944e-b35c-35e5-9bba-42e4f749fb16
+ - Keep Alive Ping: 13
+ - Transaction Ping: 14
+ - Server TPS: 19.98
+ - Sensitivity: 102
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 124.0 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 406
+ - Since Riptide Ticks: 200
+ - Flying Delay: 15
+ - Since Velocity Ticks: 2480
+ - Since Firework Ticks: 845
+ - Ticks Existed: 2480
+ - Since Vehicle Ticks: 745
+ - Since Liquid Ticks: 745
+ - Queued Transactions: 0
+ - Joined: 122 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, WOOD, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, WOOD, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, WOOD, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(997564t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ lolmatt was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 23:13:01
+
+Location:
+ - World: Plotmes
+ - X: -294.5535330808904
+ - Y: 81.0
+ - Z: -15557.383013380233
+
+Information:
+ - UUID: 184c944e-b35c-35e5-9bba-42e4f749fb16
+ - Keep Alive Ping: 14
+ - Transaction Ping: 15
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 13.2 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 249
+ - Since Riptide Ticks: 200
+ - Flying Delay: 57
+ - Since Velocity Ticks: 264
+ - Since Firework Ticks: 246
+ - Ticks Existed: 264
+ - Since Vehicle Ticks: 146
+ - Since Liquid Ticks: 146
+ - Queued Transactions: 0
+ - Joined: 12 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+ - Timer (Type A) [VL: 1] (Increased game speed.)
+
+Blocks Nearby: [SMOOTH_STAIRS, STONE, SMOOTH_STAIRS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, SMOOTH_STAIRS, SMOOTH_STAIRS, SMOOTH_STAIRS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(997324t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ lolmatt was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 23:13:34
+
+Location:
+ - World: Plotmes
+ - X: -289.11082468176465
+ - Y: 80.5
+ - Z: -15557.311625427115
+
+Information:
+ - UUID: 184c944e-b35c-35e5-9bba-42e4f749fb16
+ - Keep Alive Ping: 12
+ - Transaction Ping: 15
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 13.8 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 236
+ - Since Riptide Ticks: 200
+ - Flying Delay: 47
+ - Since Velocity Ticks: 276
+ - Since Firework Ticks: 275
+ - Ticks Existed: 276
+ - Since Vehicle Ticks: 175
+ - Since Liquid Ticks: 175
+ - Queued Transactions: 0
+ - Joined: 12 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [STONE, STONE, STONE, STEP, STEP, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STEP, STEP, STEP, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(997080t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ zGabrielTK_ was punished for Fast Break (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 23:15:00
+
+Location:
+ - World: Plotmes
+ - X: -132.5592153377568
+ - Y: 62.0
+ - Z: 22.0285528763324
+
+Information:
+ - UUID: d574c7d8-28f2-49fb-8311-8cbdb4b8e63c
+ - Keep Alive Ping: 23
+ - Transaction Ping: 17
+ - Server TPS: 20
+ - Sensitivity: 102
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 2261.25 seconds ago
+
+Total Violations: 15
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 15
+
+Misc Information:
+ - Since Teleport Ticks: 1570
+ - Since Riptide Ticks: 200
+ - Flying Delay: 47
+ - Since Velocity Ticks: 45225
+ - Since Firework Ticks: 32714
+ - Ticks Existed: 49249
+ - Since Vehicle Ticks: 32614
+ - Since Liquid Ticks: 5428
+ - Queued Transactions: 0
+ - Joined: 2442 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Fast Break (Type A) [VL: 15] (Breaking blocks too quickly.)
+
+Blocks Nearby: [DIRT, AIR, DIRT, DIRT, AIR, DIRT, AIR, DIRT, DIRT, GRASS, GRASS, GRASS, DIRT, DIRT, DIRT, AIR, AIR, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, DIRT, DIRT, AIR, DIRT, DIRT, GRASS, AIR, GRASS, AIR, AIR, AIR]
+Entities Nearby: [CraftItem, CraftItem, CraftItem, CraftItem, CraftItem, CraftItem]
+Potion Effects: [NIGHT_VISION:(880044t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ lolmatt was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 23:15:57
+
+Location:
+ - World: Spawn
+ - X: -1764.4588834630674
+ - Y: 162.0
+ - Z: -15089.069720616606
+
+Information:
+ - UUID: 184c944e-b35c-35e5-9bba-42e4f749fb16
+ - Keep Alive Ping: 16
+ - Transaction Ping: 33
+ - Server TPS: 20
+ - Sensitivity: 102
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 133.2 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 2087
+ - Since Riptide Ticks: 200
+ - Flying Delay: 49
+ - Since Velocity Ticks: 2664
+ - Since Firework Ticks: 760
+ - Ticks Existed: 2664
+ - Since Vehicle Ticks: 660
+ - Since Liquid Ticks: 660
+ - Queued Transactions: 0
+ - Joined: 132 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, WOOD, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, WOOD, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, WOOD, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(994432t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ lolmatt was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 23:17:56
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 184c944e-b35c-35e5-9bba-42e4f749fb16
+ - Keep Alive Ping: 5
+ - Transaction Ping: 17
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 3.45 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 56
+ - Since Riptide Ticks: 200
+ - Flying Delay: 49
+ - Since Velocity Ticks: 69
+ - Since Firework Ticks: 206
+ - Ticks Existed: 69
+ - Since Vehicle Ticks: 106
+ - Since Liquid Ticks: 106
+ - Queued Transactions: 0
+ - Joined: 2 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(994373t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ meiasete was punished for Kill Aura (Type D) ]--------------
+
+Date & Time:
+ - Date: 08-27-2025
+ - Time: 23:56:24
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: e410d759-e90a-408a-a960-7a0fad3de850
+ - Keep Alive Ping: 27
+ - Transaction Ping: 72
+ - Server TPS: 19.97
+ - Sensitivity: 12
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 0.05 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 1
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 1
+ - Since Riptide Ticks: 200
+ - Flying Delay: 16
+ - Since Velocity Ticks: 1
+ - Since Firework Ticks: 32877
+ - Ticks Existed: 85473
+ - Since Vehicle Ticks: 32777
+ - Since Liquid Ticks: 32777
+ - Queued Transactions: 0
+ - Joined: 4271 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Auto Clicker (Type R) [VL: 1] (Impossible consistency.)
+ - Auto Clicker (Type T) [VL: 6] (Too low kurtosis)
+ - Kill Aura (Type D) [VL: 1] (Attacked two entities at once.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=0000}, CraftPlayer{name=Eyvorr}]
+Potion Effects: [NIGHT_VISION:(999999t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ AffonsoGames was punished for Fast Break (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 00:55:25
+
+Location:
+ - World: Plotmes
+ - X: 278.8070196260281
+ - Y: 65.0
+ - Z: -71.4797598255843
+
+Information:
+ - UUID: 693d1460-03ee-4e30-9141-1498dc443511
+ - Keep Alive Ping: 12
+ - Transaction Ping: 15
+ - Server TPS: 20
+ - Sensitivity: 70
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:cc82ad3/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1972.0 seconds ago
+
+Total Violations: 15
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 15
+
+Misc Information:
+ - Since Teleport Ticks: 39003
+ - Since Riptide Ticks: 200
+ - Flying Delay: 51
+ - Since Velocity Ticks: 39440
+ - Since Firework Ticks: 6084
+ - Ticks Existed: 39440
+ - Since Vehicle Ticks: 5984
+ - Since Liquid Ticks: 5984
+ - Queued Transactions: 0
+ - Joined: 1987 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Fast Break (Type A) [VL: 15] (Breaking blocks too quickly.)
+
+Blocks Nearby: [GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftItem, CraftItem]
+Potion Effects: [NIGHT_VISION:(952272t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ srcapel was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 07:39:28
+
+Location:
+ - World: Plotmes
+ - X: 172.5
+ - Y: 66.0
+ - Z: -45.5
+
+Information:
+ - UUID: 17eb165a-2f25-4024-ac90-5c660d03e517
+ - Keep Alive Ping: 21
+ - Transaction Ping: 44
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:v2.20.8-2533
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 7.35 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 45
+ - Since Velocity Ticks: 147
+ - Since Firework Ticks: 279
+ - Ticks Existed: 147
+ - Since Vehicle Ticks: 179
+ - Since Liquid Ticks: 179
+ - Queued Transactions: 0
+ - Joined: 6 seconds ago
+ - Holding Item: ItemStack{CACTUS x 1}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(996385t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ srcapel was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 07:39:41
+
+Location:
+ - World: Plotmes
+ - X: 172.5
+ - Y: 66.0
+ - Z: -45.5
+
+Information:
+ - UUID: 17eb165a-2f25-4024-ac90-5c660d03e517
+ - Keep Alive Ping: 8
+ - Transaction Ping: 78
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:v2.20.8-2533
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 4.95 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 62
+ - Since Velocity Ticks: 99
+ - Since Firework Ticks: 232
+ - Ticks Existed: 99
+ - Since Vehicle Ticks: 132
+ - Since Liquid Ticks: 132
+ - Queued Transactions: 0
+ - Joined: 4 seconds ago
+ - Holding Item: ItemStack{DIAMOND_AXE x 1}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STEP, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(996296t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ eeiPeeh was punished for Fast Place (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 10:31:36
+
+Location:
+ - World: Plotmes
+ - X: 94.69999998807906
+ - Y: 35.31029369157841
+ - Z: -303.73402340601064
+
+Information:
+ - UUID: 37078b95-7c8d-3b5e-9d5c-812e28176270
+ - Keep Alive Ping: 17
+ - Transaction Ping: 17
+ - Server TPS: 20
+ - Sensitivity: 78
+ - Gamemode: SURVIVAL
+ - Client Brand: Cmclient:438d08c:acdisabled
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 11745.35 seconds ago
+
+Total Violations: 5
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 5
+
+Misc Information:
+ - Since Teleport Ticks: 4400
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 234907
+ - Since Firework Ticks: 84266
+ - Ticks Existed: 234907
+ - Since Vehicle Ticks: 84166
+ - Since Liquid Ticks: 7009
+ - Queued Transactions: 0
+ - Joined: 11766 seconds ago
+ - Holding Item: ItemStack{STAINED_GLASS x 63}
+
+All Violations:
+ - Fast Place (Type A) [VL: 5] (Placing blocks too quickly.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(463591t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ flwr8 was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 12:23:15
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 0e67bd4e-e98d-45aa-b020-e62b25fe80f3
+ - Keep Alive Ping: 0
+ - Transaction Ping: 0
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Optifine
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.6 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 32
+ - Since Firework Ticks: 204
+ - Ticks Existed: 32
+ - Since Vehicle Ticks: 104
+ - Since Liquid Ticks: 104
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{DIAMOND_PICKAXE x 1}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(996984t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ flwr8 was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 12:23:31
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 0e67bd4e-e98d-45aa-b020-e62b25fe80f3
+ - Keep Alive Ping: 0
+ - Transaction Ping: 0
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Optifine
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.55 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 51
+ - Since Velocity Ticks: 31
+ - Since Firework Ticks: 204
+ - Ticks Existed: 31
+ - Since Vehicle Ticks: 104
+ - Since Liquid Ticks: 104
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{DIAMOND_PICKAXE x 1}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(996956t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ OtalDoPeidin was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 14:18:28
+
+Location:
+ - World: Spawn
+ - X: 0.0
+ - Y: 0.0
+ - Z: 0.0
+
+Information:
+ - UUID: b6fa04de-7a1c-41ed-85a9-073f6d57ebe8
+ - Keep Alive Ping: 0
+ - Transaction Ping: 0
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:5160d5b/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.05 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 121
+ - Since Riptide Ticks: 200
+ - Flying Delay: 52
+ - Since Velocity Ticks: 21
+ - Since Firework Ticks: 200
+ - Ticks Existed: 21
+ - Since Vehicle Ticks: 100
+ - Since Liquid Ticks: 100
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{DIAMOND_AXE x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={DIG_SPEED=5, DURABILITY=3, LOOT_BONUS_BLOCKS=3}, repair-cost=3}}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Potion Effects: [NIGHT_VISION:(994603t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ OtalDoPeidin was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 14:18:44
+
+Location:
+ - World: Spawn
+ - X: 0.0
+ - Y: 0.0
+ - Z: 0.0
+
+Information:
+ - UUID: b6fa04de-7a1c-41ed-85a9-073f6d57ebe8
+ - Keep Alive Ping: 0
+ - Transaction Ping: 0
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:5160d5b/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.05 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 121
+ - Since Riptide Ticks: 200
+ - Flying Delay: 53
+ - Since Velocity Ticks: 21
+ - Since Firework Ticks: 200
+ - Ticks Existed: 21
+ - Since Vehicle Ticks: 100
+ - Since Liquid Ticks: 100
+ - Queued Transactions: 0
+ - Joined: 0 seconds ago
+ - Holding Item: ItemStack{DIAMOND_AXE x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={DIG_SPEED=5, DURABILITY=3, LOOT_BONUS_BLOCKS=3}, repair-cost=3}}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Potion Effects: [NIGHT_VISION:(994603t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ OtalDoPeidin was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 14:30:49
+
+Location:
+ - World: Plotmes
+ - X: -288.8582547433462
+ - Y: 80.5
+ - Z: -15557.21169181431
+
+Information:
+ - UUID: b6fa04de-7a1c-41ed-85a9-073f6d57ebe8
+ - Keep Alive Ping: 15
+ - Transaction Ping: 73
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:5160d5b/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 6.65 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 106
+ - Since Riptide Ticks: 200
+ - Flying Delay: 30
+ - Since Velocity Ticks: 133
+ - Since Firework Ticks: 251
+ - Ticks Existed: 133
+ - Since Vehicle Ticks: 151
+ - Since Liquid Ticks: 151
+ - Queued Transactions: 0
+ - Joined: 5 seconds ago
+ - Holding Item: ItemStack{DIAMOND_AXE x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={DIG_SPEED=5, DURABILITY=3, LOOT_BONUS_BLOCKS=3}, repair-cost=3}}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [AIR, STONE, STONE, STEP, STEP, STEP, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, DIRT, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(994512t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ OtalDoPeidin was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 14:32:12
+
+Location:
+ - World: Spawn
+ - X: 0.0
+ - Y: 0.0
+ - Z: 0.0
+
+Information:
+ - UUID: b6fa04de-7a1c-41ed-85a9-073f6d57ebe8
+ - Keep Alive Ping: 0
+ - Transaction Ping: 0
+ - Server TPS: 19.99
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:5160d5b/dev
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.05 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 121
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 21
+ - Since Firework Ticks: 200
+ - Ticks Existed: 21
+ - Since Vehicle Ticks: 100
+ - Since Liquid Ticks: 100
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{DIAMOND_AXE x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={DIG_SPEED=5, DURABILITY=3, LOOT_BONUS_BLOCKS=3}, repair-cost=3}}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Potion Effects: [NIGHT_VISION:(994512t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ olealfps was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 16:25:56
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: a588fa2d-5484-357b-ba39-e0869e3ace48
+ - Keep Alive Ping: 0
+ - Transaction Ping: 39
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Optifine
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.65 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 23
+ - Since Riptide Ticks: 200
+ - Flying Delay: 51
+ - Since Velocity Ticks: 33
+ - Since Firework Ticks: 207
+ - Ticks Existed: 33
+ - Since Vehicle Ticks: 107
+ - Since Liquid Ticks: 107
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(999983t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ olealfps was punished for Bad Packets (Type H) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 16:26:45
+
+Location:
+ - World: Spawn
+ - X: -283.3141244386535
+ - Y: 81.0
+ - Z: -15551.77711804864
+
+Information:
+ - UUID: a588fa2d-5484-357b-ba39-e0869e3ace48
+ - Keep Alive Ping: 23
+ - Transaction Ping: 18
+ - Server TPS: 20
+ - Sensitivity: 99
+ - Gamemode: SURVIVAL
+ - Client Brand: Optifine
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 34.4 seconds ago
+
+Total Violations: 3
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 3
+
+Misc Information:
+ - Since Teleport Ticks: 683
+ - Since Riptide Ticks: 200
+ - Flying Delay: 53
+ - Since Velocity Ticks: 688
+ - Since Firework Ticks: 456
+ - Ticks Existed: 688
+ - Since Vehicle Ticks: 356
+ - Since Liquid Ticks: 356
+ - Queued Transactions: 0
+ - Joined: 33 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Flight (Type F) [VL: 1] (Invalid Y-Axis movement.)
+ - Bad Packets (Type H) [VL: 3] (Invalid attack packet order.)
+
+Blocks Nearby: [AIR, WALL_BANNER, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WALL_BANNER, WOOL, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WALL_BANNER, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftPlayer{name=Chain}]
+Potion Effects: [NIGHT_VISION:(999298t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ olealfps was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 16:29:48
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: a588fa2d-5484-357b-ba39-e0869e3ace48
+ - Keep Alive Ping: 0
+ - Transaction Ping: 45
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Optifine
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.4 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 68
+ - Since Velocity Ticks: 28
+ - Since Firework Ticks: 204
+ - Ticks Existed: 28
+ - Since Vehicle Ticks: 104
+ - Since Liquid Ticks: 104
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{IRON_PICKAXE x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, enchants={DIG_SPEED=2, DURABILITY=2, LOOT_BONUS_BLOCKS=2}}}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(995807t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ MeroemHD was punished for Bad Packets (Type J) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 18:24:15
+
+Location:
+ - World: Plotmes
+ - X: -69.58708133027915
+ - Y: 72.48691939106521
+ - Z: 134.9074625622351
+
+Information:
+ - UUID: 207dc1ce-e576-340d-900f-2b20d1b54557
+ - Keep Alive Ping: 12
+ - Transaction Ping: 15
+ - Server TPS: 20
+ - Sensitivity: 55
+ - Gamemode: SURVIVAL
+ - Client Brand: Fml,forge
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 268.35 seconds ago
+
+Total Violations: 8
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 8
+
+Misc Information:
+ - Since Teleport Ticks: 642
+ - Since Riptide Ticks: 200
+ - Flying Delay: 44
+ - Since Velocity Ticks: 5367
+ - Since Firework Ticks: 2189
+ - Ticks Existed: 5367
+ - Since Vehicle Ticks: 2089
+ - Since Liquid Ticks: 2089
+ - Queued Transactions: 0
+ - Joined: 267 seconds ago
+ - Holding Item: ItemStack{SAND x 64}
+
+All Violations:
+ - Bad Packets (Type J) [VL: 3] (Sent HeldItemSlot while placing.)
+ - Bad Packets (Type M) [VL: 1] (Post BlockPlace packets.)
+ - Bad Packets (Type P) [VL: 3] (Post EntityAction packets.)
+ - Bad Packets (Type X) [VL: 1] (Post ArmAnimation packets.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(954721t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ ChicoFarmer was punished for Bad Packets (Type P) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 18:47:30
+
+Location:
+ - World: Plotmes
+ - X: -103.71031964446415
+ - Y: 72.0
+ - Z: 149.4614757698641
+
+Information:
+ - UUID: fe0a6491-7b91-3e52-9034-346bb4fcacdc
+ - Keep Alive Ping: 13
+ - Transaction Ping: 18
+ - Server TPS: 20
+ - Sensitivity: 55
+ - Gamemode: SURVIVAL
+ - Client Brand: Fml,forge
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 207.2 seconds ago
+
+Total Violations: 11
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 11
+
+Misc Information:
+ - Since Teleport Ticks: 1033
+ - Since Riptide Ticks: 200
+ - Flying Delay: 50
+ - Since Velocity Ticks: 4144
+ - Since Firework Ticks: 2240
+ - Ticks Existed: 4144
+ - Since Vehicle Ticks: 2140
+ - Since Liquid Ticks: 558
+ - Queued Transactions: 0
+ - Joined: 207 seconds ago
+ - Holding Item: ItemStack{DIRT x 13}
+
+All Violations:
+ - Flight (Type F) [VL: 5] (Invalid Y-Axis movement.)
+ - Bad Packets (Type J) [VL: 1] (Sent HeldItemSlot while placing.)
+ - Bad Packets (Type P) [VL: 10] (Post EntityAction packets.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, DIRT, DIRT, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(227223t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ ChicoFarmer was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 18:53:11
+
+Location:
+ - World: Plotmes
+ - X: -105.40062192998626
+ - Y: 58.0
+ - Z: 148.59694116187796
+
+Information:
+ - UUID: fe0a6491-7b91-3e52-9034-346bb4fcacdc
+ - Keep Alive Ping: 17
+ - Transaction Ping: 27
+ - Server TPS: 19.99
+ - Sensitivity: 55
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 202.05 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 2561
+ - Since Riptide Ticks: 200
+ - Flying Delay: 46
+ - Since Velocity Ticks: 4041
+ - Since Firework Ticks: 1391
+ - Ticks Existed: 4041
+ - Since Vehicle Ticks: 1291
+ - Since Liquid Ticks: 488
+ - Queued Transactions: 0
+ - Joined: 204 seconds ago
+ - Holding Item: ItemStack{WOOD x 47}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(223185t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ Perere244 was punished for Kill Aura (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:17:49
+
+Location:
+ - World: Spawn
+ - X: -1289.9114084756152
+ - Y: 164.0
+ - Z: -17102.606270837183
+
+Information:
+ - UUID: d934e191-e7f5-36c3-b852-9769fecafebd
+ - Keep Alive Ping: 14
+ - Transaction Ping: 15
+ - Server TPS: 20
+ - Sensitivity: 90
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.25 seconds ago
+
+Total Violations: 3
+ - Combat Violations: 3
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 1833
+ - Since Riptide Ticks: 200
+ - Flying Delay: 45
+ - Since Velocity Ticks: 25
+ - Since Firework Ticks: 2521
+ - Ticks Existed: 4042
+ - Since Vehicle Ticks: 2421
+ - Since Liquid Ticks: 2421
+ - Queued Transactions: 0
+ - Joined: 201 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, display-name=§c§lCORREDOR MORTAL, enchants={DAMAGE_ALL=5, DURABILITY=6, FIRE_ASPECT=5, LOOT_BONUS_MOBS=1}, internal=H4sIAAAAAAAA/+NiYOBi4Kl0L00tKkrU9SxJzeVA5TIwF2fmMjAAAJJU6AIoAAAA}}
+
+All Violations:
+ - Auto Clicker (Type N) [VL: 1] (Low deviation difference.)
+ - Auto Clicker (Type O) [VL: 1] (Impossible spike in CPS.)
+ - Auto Clicker (Type Q) [VL: 1] (Too low average deviation.)
+ - Auto Clicker (Type R) [VL: 3] (Impossible consistency.)
+ - Kill Aura (Type B) [VL: 3] (Invalid acceleration.)
+
+Blocks Nearby: [WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, SMOOTH_BRICK, SMOOTH_BRICK, SMOOTH_BRICK, STONE, STONE, SMOOTH_BRICK, STONE, SMOOTH_BRICK, IRON_FENCE, SMOOTH_BRICK, SMOOTH_BRICK, IRON_FENCE]
+Entities Nearby: [CraftPlayer{name=0000}]
+Potion Effects: [SPEED:978t-x1, INCREASE_DAMAGE:978t-x1, ABSORPTION:1956t-x0, REGENERATION:156t-x4, DAMAGE_RESISTANCE:5556t-x0, FIRE_RESISTANCE:5556t-x0, INVISIBILITY:(9998168t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ marcasdopassado was punished for Improbable (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:21:01
+
+Location:
+ - World: Spawn
+ - X: -298.51221017674817
+ - Y: 80.60408037809304
+ - Z: -15586.683687474193
+
+Information:
+ - UUID: ba7a478f-3be9-3aea-acc1-3400dc10e84b
+ - Keep Alive Ping: 47
+ - Transaction Ping: 53
+ - Server TPS: 20
+ - Sensitivity: 108
+ - Gamemode: SURVIVAL
+ - Client Brand: Unresolved
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 25.65 seconds ago
+
+Total Violations: 35
+ - Combat Violations: 0
+ - Movement Violations: 34
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 503
+ - Since Riptide Ticks: 200
+ - Flying Delay: 65
+ - Since Velocity Ticks: 513
+ - Since Firework Ticks: 600
+ - Ticks Existed: 513
+ - Since Vehicle Ticks: 500
+ - Since Liquid Ticks: 500
+ - Queued Transactions: 0
+ - Joined: 25 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Flight (Type B) [VL: 3] (Invalid Y-Axis movement.)
+ - Flight (Type F) [VL: 4] (Invalid Y-Axis movement.)
+ - Speed (Type A) [VL: 1] (Invalid friction.)
+ - Speed (Type B) [VL: 8] (Moving too quickly on the ground.)
+ - Speed (Type C) [VL: 8] (Moving too quickly in the air.)
+ - Speed (Type D) [VL: 8] (Moving too quickly on the ground.)
+ - Speed (Type E) [VL: 3] (Invalid friction.)
+ - Strafe (Type A) [VL: 6] (Moving incorrectly in the air.)
+ - Improbable (Type B) [VL: 1] (Too many combined movement violations.)
+
+Blocks Nearby: [STONE, DIRT, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, DIRT, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(999493t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ marcasdopassado was punished for Ground Spoof (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:22:28
+
+Location:
+ - World: Spawn
+ - X: -301.94881273250314
+ - Y: 83.35999989509583
+ - Z: -15540.144636445717
+
+Information:
+ - UUID: ba7a478f-3be9-3aea-acc1-3400dc10e84b
+ - Keep Alive Ping: 50
+ - Transaction Ping: 21119
+ - Server TPS: 19.99
+ - Sensitivity: 108
+ - Gamemode: SURVIVAL
+ - Client Brand: Unresolved
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 79.8 seconds ago
+
+Total Violations: 33
+ - Combat Violations: 0
+ - Movement Violations: 28
+ - Player Violations: 5
+
+Misc Information:
+ - Since Teleport Ticks: 965
+ - Since Riptide Ticks: 200
+ - Flying Delay: 59
+ - Since Velocity Ticks: 1596
+ - Since Firework Ticks: 1082
+ - Ticks Existed: 1596
+ - Since Vehicle Ticks: 982
+ - Since Liquid Ticks: 452
+ - Queued Transactions: 0
+ - Joined: 80 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Flight (Type A) [VL: 4] (Invalid Y-Axis movement.)
+ - Flight (Type B) [VL: 1] (Invalid Y-Axis movement.)
+ - Flight (Type E) [VL: 3] (Invalid Y-Axis movement.)
+ - Flight (Type F) [VL: 3] (Invalid Y-Axis movement.)
+ - Jump (Type A) [VL: 2] (Invalid jump motion.)
+ - Jump (Type B) [VL: 4] (Invalid jump motion.)
+ - Motion (Type A) [VL: 1] (Repeated vertical motions.)
+ - Speed (Type B) [VL: 6] (Moving too quickly on the ground.)
+ - Speed (Type C) [VL: 3] (Moving too quickly in the air.)
+ - Speed (Type D) [VL: 3] (Moving too quickly on the ground.)
+ - Speed (Type E) [VL: 5] (Invalid friction.)
+ - Strafe (Type A) [VL: 1] (Moving incorrectly in the air.)
+ - Ground Spoof (Type B) [VL: 5] (Spoofed OnGround value.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(997907t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ UltimoPadre_ was punished for Improbable (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:22:35
+
+Location:
+ - World: Spawn
+ - X: -288.206279179162
+ - Y: 95.00133597911214
+ - Z: -15539.472871174274
+
+Information:
+ - UUID: 83044c94-8027-3c93-822b-9ce9ee211ac1
+ - Keep Alive Ping: 30
+ - Transaction Ping: 325
+ - Server TPS: 19.98
+ - Sensitivity: 52
+ - Gamemode: SURVIVAL
+ - Client Brand: LMC
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 71.5 seconds ago
+
+Total Violations: 41
+ - Combat Violations: 0
+ - Movement Violations: 40
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 1426
+ - Since Riptide Ticks: 200
+ - Flying Delay: 46
+ - Since Velocity Ticks: 1430
+ - Since Firework Ticks: 379
+ - Ticks Existed: 1430
+ - Since Vehicle Ticks: 279
+ - Since Liquid Ticks: 279
+ - Queued Transactions: 0
+ - Joined: 71 seconds ago
+ - Holding Item: ItemStack{DIAMOND_PICKAXE x 1}
+
+All Violations:
+ - Flight (Type F) [VL: 4] (Invalid Y-Axis movement.)
+ - Jump (Type A) [VL: 5] (Invalid jump motion.)
+ - Jump (Type B) [VL: 7] (Invalid jump motion.)
+ - Motion (Type A) [VL: 1] (Repeated vertical motions.)
+ - Speed (Type A) [VL: 1] (Invalid friction.)
+ - Speed (Type B) [VL: 7] (Moving too quickly on the ground.)
+ - Speed (Type C) [VL: 7] (Moving too quickly in the air.)
+ - Speed (Type D) [VL: 7] (Moving too quickly on the ground.)
+ - Speed (Type E) [VL: 3] (Invalid friction.)
+ - Strafe (Type A) [VL: 5] (Moving incorrectly in the air.)
+ - Improbable (Type B) [VL: 1] (Too many combined movement violations.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(944279t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ UltimoPadre_ was punished for Invalid (Type E) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:23:16
+
+Location:
+ - World: Spawn
+ - X: -313.65625
+ - Y: 80.0
+ - Z: -15587.0
+
+Information:
+ - UUID: 83044c94-8027-3c93-822b-9ce9ee211ac1
+ - Keep Alive Ping: 22
+ - Transaction Ping: 45
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: LMC
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 25.8 seconds ago
+
+Total Violations: 26
+ - Combat Violations: 0
+ - Movement Violations: 18
+ - Player Violations: 8
+
+Misc Information:
+ - Since Teleport Ticks: 365
+ - Since Riptide Ticks: 200
+ - Flying Delay: 6
+ - Since Velocity Ticks: 516
+ - Since Firework Ticks: 350
+ - Ticks Existed: 516
+ - Since Vehicle Ticks: 250
+ - Since Liquid Ticks: 0
+ - Queued Transactions: 0
+ - Joined: 25 seconds ago
+ - Holding Item: ItemStack{DIAMOND_PICKAXE x 1}
+
+All Violations:
+ - Speed (Type B) [VL: 9] (Moving too quickly on the ground.)
+ - Speed (Type D) [VL: 9] (Moving too quickly on the ground.)
+ - Speed (Type E) [VL: 4] (Invalid friction.)
+ - Invalid (Type E) [VL: 8] (Too large X/Z-Axis movement.)
+ - Invalid (Type J) [VL: 6] (Moving too quickly.)
+
+Blocks Nearby: [GRASS, DIRT, STATIONARY_WATER, LONG_GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, DIRT, STATIONARY_WATER, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, DIRT, STATIONARY_WATER, AIR, AIR, AIR, AIR, AIR, AIR, WALL_SIGN, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(943778t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ zFrostxz was punished for Improbable (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:25:34
+
+Location:
+ - World: Spawn
+ - X: -284.9957612405756
+ - Y: 80.71241199778366
+ - Z: -15553.979361330388
+
+Information:
+ - UUID: f48511de-5b34-3172-b1ce-c6e45a8c4155
+ - Keep Alive Ping: 60
+ - Transaction Ping: 38
+ - Server TPS: 19.97
+ - Sensitivity: 30
+ - Gamemode: SURVIVAL
+ - Client Brand: Unresolved
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 114.8 seconds ago
+
+Total Violations: 32
+ - Combat Violations: 0
+ - Movement Violations: 31
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 2284
+ - Since Riptide Ticks: 200
+ - Flying Delay: 45
+ - Since Velocity Ticks: 2296
+ - Since Firework Ticks: 645
+ - Ticks Existed: 2296
+ - Since Vehicle Ticks: 545
+ - Since Liquid Ticks: 545
+ - Queued Transactions: 0
+ - Joined: 114 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Jump (Type A) [VL: 2] (Invalid jump motion.)
+ - Speed (Type A) [VL: 6] (Invalid friction.)
+ - Speed (Type B) [VL: 1] (Moving too quickly on the ground.)
+ - Speed (Type C) [VL: 9] (Moving too quickly in the air.)
+ - Speed (Type E) [VL: 34] (Invalid friction.)
+ - Strafe (Type A) [VL: 13] (Moving incorrectly in the air.)
+ - Improbable (Type B) [VL: 1] (Too many combined movement violations.)
+ - Invalid (Type J) [VL: 1] (Moving too quickly.)
+
+Blocks Nearby: [STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STONE, STONE, STONE, AIR, AIR, WALL_BANNER, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(997717t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ flwr8 was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:40:53
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 81.0
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: 0e67bd4e-e98d-45aa-b020-e62b25fe80f3
+ - Keep Alive Ping: 0
+ - Transaction Ping: 127
+ - Server TPS: 19.96
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Optifine
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.55 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 23
+ - Since Riptide Ticks: 200
+ - Flying Delay: 24
+ - Since Velocity Ticks: 31
+ - Since Firework Ticks: 204
+ - Ticks Existed: 31
+ - Since Vehicle Ticks: 104
+ - Since Liquid Ticks: 104
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{DIAMOND_PICKAXE x 1}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, TRAP_DOOR, STAINED_GLASS, TRAP_DOOR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOD, TRAP_DOOR, WOOD, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Potion Effects: [NIGHT_VISION:(996648t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ zGabrielTK_ was punished for Fast Break (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:50:49
+
+Location:
+ - World: Plotmes
+ - X: -124.5679407635485
+ - Y: 65.0
+ - Z: 19.804935631732484
+
+Information:
+ - UUID: d574c7d8-28f2-49fb-8311-8cbdb4b8e63c
+ - Keep Alive Ping: 16
+ - Transaction Ping: 16
+ - Server TPS: 20
+ - Sensitivity: 102
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 95.9 seconds ago
+
+Total Violations: 15
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 15
+
+Misc Information:
+ - Since Teleport Ticks: 1688
+ - Since Riptide Ticks: 200
+ - Flying Delay: 47
+ - Since Velocity Ticks: 1918
+ - Since Firework Ticks: 20396
+ - Ticks Existed: 53099
+ - Since Vehicle Ticks: 20296
+ - Since Liquid Ticks: 20296
+ - Queued Transactions: 0
+ - Joined: 2661 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Fast Break (Type A) [VL: 15] (Breaking blocks too quickly.)
+
+Blocks Nearby: [GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, GRASS, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, GRASS, AIR, GRASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: [CraftItem, CraftItem]
+Potion Effects: [NIGHT_VISION:(946938t-x1), SPEED:283t-x1, INCREASE_DAMAGE:283t-x1, DAMAGE_RESISTANCE:3223t-x0, FIRE_RESISTANCE:3223t-x0]
+---------------------------------------------------------------------------
+
+
+--------------[ Autoritario was punished for Kill Aura (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:51:42
+
+Location:
+ - World: Spawn
+ - X: -1292.699753343944
+ - Y: 164.0
+ - Z: -17108.919370214604
+
+Information:
+ - UUID: 1a356741-13d3-4250-b9d1-7fe4f52a02ca
+ - Keep Alive Ping: 23
+ - Transaction Ping: 21
+ - Server TPS: 19.99
+ - Sensitivity: 49
+ - Gamemode: SURVIVAL
+ - Client Brand: Vanilla
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.3 seconds ago
+
+Total Violations: 3
+ - Combat Violations: 3
+ - Movement Violations: 0
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 5834
+ - Since Riptide Ticks: 200
+ - Flying Delay: 51
+ - Since Velocity Ticks: 26
+ - Since Firework Ticks: 5661
+ - Ticks Existed: 7583
+ - Since Vehicle Ticks: 5561
+ - Since Liquid Ticks: 5561
+ - Queued Transactions: 0
+ - Joined: 378 seconds ago
+ - Holding Item: ItemStack{DIAMOND_SWORD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, display-name=§c§lCORREDOR MORTAL, enchants={DAMAGE_ALL=5, DURABILITY=6, FIRE_ASPECT=5, LOOT_BONUS_MOBS=1}, internal=H4sIAAAAAAAA/+NiYOBi4Kl0L00tKkrU9SxJzeVA5TIwF2fmMjAAAJJU6AIoAAAA}}
+
+All Violations:
+ - Auto Clicker (Type B) [VL: 1] (Too low standard deviation.)
+ - Auto Clicker (Type G) [VL: 2] (Too low outliers.)
+ - Auto Clicker (Type R) [VL: 4] (Impossible consistency.)
+ - Kill Aura (Type B) [VL: 3] (Invalid acceleration.)
+
+Blocks Nearby: [WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, WOOL, WOOL, WOOL, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [SPEED:1364t-x1, INCREASE_DAMAGE:1364t-x1, ABSORPTION:1926t-x0, REGENERATION:126t-x4, DAMAGE_RESISTANCE:5526t-x0, FIRE_RESISTANCE:5526t-x0, INVISIBILITY:(9994166t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ zangwq was punished for Flight (Type E) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:57:12
+
+Location:
+ - World: Spawn
+ - X: -274.80926064938984
+ - Y: 70.41599979400604
+ - Z: -15557.271225045759
+
+Information:
+ - UUID: 2f2ebe8f-e202-45cb-8c3b-8f6a2d1493c7
+ - Keep Alive Ping: 9
+ - Transaction Ping: 11
+ - Server TPS: 20
+ - Sensitivity: 70
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 8.15 seconds ago
+
+Total Violations: 30
+ - Combat Violations: 0
+ - Movement Violations: 30
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 108
+ - Since Riptide Ticks: 200
+ - Flying Delay: 52
+ - Since Velocity Ticks: 163
+ - Since Firework Ticks: 9647
+ - Ticks Existed: 15305
+ - Since Vehicle Ticks: 9547
+ - Since Liquid Ticks: 9547
+ - Queued Transactions: 0
+ - Joined: 764 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Flight (Type E) [VL: 30] (Invalid Y-Axis movement.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: []
+---------------------------------------------------------------------------
+
+
+--------------[ zRisadinha was punished for Flight (Type E) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 19:57:12
+
+Location:
+ - World: Spawn
+ - X: -299.5026953820435
+ - Y: 69.63199977874723
+ - Z: -15557.452586385456
+
+Information:
+ - UUID: f087057a-22b0-4680-a050-8f7b8c76c0e5
+ - Keep Alive Ping: 41
+ - Transaction Ping: 47
+ - Server TPS: 20
+ - Sensitivity: 71
+ - Gamemode: SURVIVAL
+ - Client Brand: Badlion
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 7.95 seconds ago
+
+Total Violations: 30
+ - Combat Violations: 0
+ - Movement Violations: 30
+ - Player Violations: 0
+
+Misc Information:
+ - Since Teleport Ticks: 116
+ - Since Riptide Ticks: 200
+ - Flying Delay: 31
+ - Since Velocity Ticks: 159
+ - Since Firework Ticks: 8068
+ - Ticks Existed: 14036
+ - Since Vehicle Ticks: 7968
+ - Since Liquid Ticks: 7968
+ - Queued Transactions: 0
+ - Joined: 701 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Auto Clicker (Type R) [VL: 1] (Impossible consistency.)
+ - Auto Clicker (Type T) [VL: 2] (Too low kurtosis)
+ - Flight (Type E) [VL: 30] (Invalid Y-Axis movement.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: []
+---------------------------------------------------------------------------
+
+
+--------------[ liquitas293841 was punished for Bad Packets (Type B) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 20:15:02
+
+Location:
+ - World: Spawn
+ - X: 5.0
+ - Y: 72.0
+ - Z: 0.0
+
+Information:
+ - UUID: 7da54249-b00f-4d69-a71c-960a078bbb76
+ - Keep Alive Ping: 0
+ - Transaction Ping: 787
+ - Server TPS: 20
+ - Sensitivity: 0
+ - Gamemode: SURVIVAL
+ - Client Brand: Feather Fabric
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 1.95 seconds ago
+
+Total Violations: 1
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 1
+
+Misc Information:
+ - Since Teleport Ticks: 21
+ - Since Riptide Ticks: 200
+ - Flying Delay: 38
+ - Since Velocity Ticks: 39
+ - Since Firework Ticks: 201
+ - Ticks Existed: 39
+ - Since Vehicle Ticks: 101
+ - Since Liquid Ticks: 101
+ - Queued Transactions: 0
+ - Joined: 1 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Bad Packets (Type B) [VL: 1] (More than 20 flying packets in a row.)
+
+Blocks Nearby: [SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE, SPONGE]
+Potion Effects: [NIGHT_VISION:(999999t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ byKaa1ox was punished for Fast Break (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 20:37:55
+
+Location:
+ - World: Plotmes
+ - X: 592.32441239523
+ - Y: 32.0
+ - Z: 403.1999552702346
+
+Information:
+ - UUID: 8337d706-45a8-31ad-aabc-652d1089ac07
+ - Keep Alive Ping: 23
+ - Transaction Ping: 13
+ - Server TPS: 20
+ - Sensitivity: 76
+ - Gamemode: SURVIVAL
+ - Client Brand: Fml,forge
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 237.6 seconds ago
+
+Total Violations: 15
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 15
+
+Misc Information:
+ - Since Teleport Ticks: 343
+ - Since Riptide Ticks: 200
+ - Flying Delay: 54
+ - Since Velocity Ticks: 4752
+ - Since Firework Ticks: 2321
+ - Ticks Existed: 4752
+ - Since Vehicle Ticks: 2221
+ - Since Liquid Ticks: 206
+ - Queued Transactions: 0
+ - Joined: 239 seconds ago
+ - Holding Item: ItemStack{AIR x 0}
+
+All Violations:
+ - Fast Break (Type A) [VL: 15] (Breaking blocks too quickly.)
+
+Blocks Nearby: [BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, BEDROCK, DIRT, DIRT, DIRT, AIR, AIR, AIR, AIR, AIR, AIR, AIR, DIRT, DIRT, DIRT, DIRT, DIRT, DIRT, DIRT, DIRT, DIRT, DIRT, DIRT, DIRT, DIRT, DIRT]
+Entities Nearby: [CraftItem, CraftItem]
+Potion Effects: [NIGHT_VISION:(957259t-x1)]
+---------------------------------------------------------------------------
+
+
+--------------[ Zidan__ was punished for Fast Place (Type A) ]--------------
+
+Date & Time:
+ - Date: 08-28-2025
+ - Time: 22:12:33
+
+Location:
+ - World: Plotmes
+ - X: 27.334919108572294
+ - Y: 143.52936763998758
+ - Z: -338.6733277186173
+
+Information:
+ - UUID: e03d0e7b-ef66-4a98-925a-52c1d152fc73
+ - Keep Alive Ping: 14
+ - Transaction Ping: 15
+ - Server TPS: 20
+ - Sensitivity: 8
+ - Gamemode: SURVIVAL
+ - Client Brand: Lunarclient:74b55a3/fix/intermediary-runtime
+ - Vehicle: null
+ - Version: 1.8
+ - Last Damage: 400.1 seconds ago
+
+Total Violations: 5
+ - Combat Violations: 0
+ - Movement Violations: 0
+ - Player Violations: 5
+
+Misc Information:
+ - Since Teleport Ticks: 1246
+ - Since Riptide Ticks: 200
+ - Flying Delay: 49
+ - Since Velocity Ticks: 8002
+ - Since Firework Ticks: 26472
+ - Ticks Existed: 53808
+ - Since Vehicle Ticks: 26372
+ - Since Liquid Ticks: 26372
+ - Queued Transactions: 0
+ - Joined: 2748 seconds ago
+ - Holding Item: ItemStack{STAINED_GLASS x 26}
+
+All Violations:
+ - Fast Place (Type A) [VL: 5] (Placing blocks too quickly.)
+
+Blocks Nearby: [AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, STAINED_GLASS, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR, AIR]
+Entities Nearby: []
+Potion Effects: [NIGHT_VISION:(992002t-x1)]
+---------------------------------------------------------------------------
+
+

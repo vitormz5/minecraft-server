@@ -1,0 +1,25 @@
+name: local
+command: l
+permission: nchat.channel.local
+distance: 50.0
+delay-message: 5.0
+loggable: false
+mentionable: false
+destaque: false
+prevent-capslock: true
+format:
+  default: '&e[{channel_logo}] {magnata} {ytempoonline_horas} {rank_tag} {prefix} {sender}&e: {message}'
+  spy: ''
+balance:
+  min-balance: 0.0
+  message-cost: 0.0
+  show-message-cost: false
+proxy:
+  enabled: false
+  servers: []
+tags:
+  channel_logo:
+    hover: '&7Canal: &fLocal'
+    suggest: '/{channel_cmd} '
+  [item]:
+    suggest: '/tell {server}, '

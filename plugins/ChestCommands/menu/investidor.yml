@@ -1,0 +1,94 @@
+##############################
+#+                          +#
+#   CONFIGURAA��A?ES DO MENU    #
+#+                          +#
+##############################
+
+menu-settings:
+
+  # Nome - A�� o titulo do menu - OBRIGATA�gRIO
+  name: '&8Kits - Vips'
+
+  # Linhas - O nAomero de linhas que tera o seu menu - OBRIGATA�gRIO
+  # O nAomero de linhas sera ignorado caso o tipo nao for CHEST!
+  rows: 4
+  
+  # Tipo - O tipo do inventario que sera aberto(bau, dispenser etc..) - OBRIGATA�gRIO
+  # Para ver a lista dos tipos validos acesse o arquivo ajuda.yml
+  type: CHEST
+
+  # Comando - Comando usado para abrir o menu. - OPCIONAL
+  # Para nao queira usar um comando para abrir o menu deixe apenas as duas aspas em brancos. Exemplo: ''
+  # Caso voce queira criar aliases para o comando coloque um ; depois do comando. Exemplo: 'menu; abrirmenu; abre;'
+  command: 'kit2'
+
+  # Atualizacao automatica - OPCIONAL
+  # Isto serve para atualizar os itens do menu automaticamente a cada X segundos.
+  auto-refresh: 4
+
+  # Comandos ao abrir - Comandos ou tarefas executadas ao abrir o menu - OPCIONAL
+  # Util caso voce queira colocar um SOM ao abrir o MENU ou caso voce queira colocar uma mensagem.
+  open-action: 'sound: note pling; tell: &eVoce abriu o menu dos kits VIPS!'
+
+  # Abrir menu com - Item que ao ser clicado abre o menu - OPCIONAL
+  # Este menu sera aberto quando o player clicar com o botao direito segurando uma la laranja [35:1]
+  open-with-item:
+    id: wool:1
+    left-click: false
+    right-click: true
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+
+5:
+  LEFT-CLICK-COMMAND: 'kit investd'
+  RIGHT-CLICK-COMMAND: 'verkit investd'
+  NAME: '&9Investidor Diario'
+  LORE:
+    - '&7Tempo: &c1 dia'
+    - ''
+    - '&7Exclusivo para &9Investidor'
+  ID: 388
+  DATA-VALUE: 0
+  SLOT: 12
+  KEEP-OPEN: true,
+9:
+  LEFT-CLICK-COMMAND: 'kit invests'
+  RIGHT-CLICK-COMMAND: 'verkit invests'
+  NAME: '&9Investidor Semanal'
+  LORE:
+    - '&7Tempo: &c7 dias'
+    - ''
+    - '&7Exclusivo para &9Investidor'
+  ID: 129
+  DATA-VALUE: 6
+  SLOT: 13
+  KEEP-OPEN: true
+13:
+  LEFT-CLICK-COMMAND: 'kit invest'
+  RIGHT-CLICK-COMMAND: 'verkit invest'
+  NAME: '&9Investidor Mensal'
+  LORE:
+    - '&7Tempo: &c30 dias'
+    - ''
+    - '&7Exclusivo para &9Investidor'
+  ID: 133
+  DATA-VALUE: 6
+  SLOT: 14
+  KEEP-OPEN: true
+14:
+  LEFT-CLICK-COMMAND: 'open:kitsvips.yml'
+  RIGHT-CLICK-COMMAND: 'open:kitsvips.yml'
+  NAME: '&bVoltar'
+  LORE:
+    - '&7Voltar para a pagina anterior'
+  ID: 262
+  SLOT: 31
+  KEEP-OPEN: true
+  
